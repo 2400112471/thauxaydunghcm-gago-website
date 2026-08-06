@@ -1,0 +1,44 @@
+<div id="collection" class="layout-collectionPage">
+	{%- paginate collection.products by settings.pagination_limit -%}
+	<section class="section-parallax section-breadcrumb">
+		<div class="headtitle-block">
+			<div class="container"><h1>{%- if collection.handle == 'all' -%}Tất cả sản phẩm{%- else -%}{{collection.title}}{%- endif -%}</h1></div>
+			{%include 'breadcrumb'%}
+		</div> 	
+	</section>
+	<div class="wrapper-mainCollection">
+		<div class="container">
+			<div class="collection-list-product">
+				<div id="loader"></div>
+				<div id="collection-body">
+					<div class="wrapper-list-collection">
+						<div class="row listProduct-row">
+							{%- if collection.products.size == 0 -%}
+							<div class="col-12 product-noloop"><div class="collection-alert-no"><p>Chưa có sản phẩm nào trong danh mục này</p></div></div>
+							{%- else -%}
+							{%- for product in collection.products -%}
+							<div class="col-6 col-md-4 col-lg-4 product-loop">
+								{%- include 'product-loop' with collection.handle  -%}
+							</div>
+							{%- endfor -%}	
+							{%- endif -%}
+						</div>
+						{%- if collection.products.size > 0 -%}
+						<div class="row collection-pagination pagination-filter justify-content-center">
+							<div class="col-12">
+								{%- include 'pagination-default' -%}
+							</div>
+						</div>
+						{%- endif -%}
+					</div>
+				</div>
+			</div>
+		</div>
+		<input type="text" class="d-none" id="coll-handle" value="{% if collection.handle == 'all' %}(collectionid:product>=0){% else %}(collectionid:product={{collection.id}}){% endif %}" />
+	</div>
+	{%- endpaginate -%}
+</div>
+
+
+
+

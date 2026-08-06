@@ -1,0 +1,71 @@
+<nav id="main-nav-linklist" class="main-nav text-center">
+	<ul class="nav-linklist list-unstyled">
+		{%- for link in linklists[settings.mainmenu_link].links -%}
+		{%- if linklists[link.handle].links == empty -%}
+		<li class="nav-bar-item{% if link.active %} active{% endif %}">
+			<a href="{{link.url}}" class="nav-bar-link" title="{{ link.title }}"> 
+				{{ link.title }}
+			</a>
+		</li>
+		{%- else-%}
+		<li class="nav-bar-item dropdown-item-lv1 {% if link.active %} active{% endif %}">
+			<a href="{{ link.url }}" class="nav-bar-link" title="{{ link.title }}"> 
+				{{ link.title }}
+				<svg class="icon--arrow-bottom" viewBox="0 0 12 8">
+					<path stroke="currentColor" stroke-width="2" d="M10 2L6 6 2 2" fill="none" stroke-linecap="square"></path>
+				</svg>
+			</a>
+			<ul class="dropdown-desktop-menu">
+				{%- for link_vl_1 in linklists[link.handle].links -%}
+				{%- if linklists[link_vl_1.handle].links == empty -%}
+				<li class="nav-bar-item nav-dropdown-item">
+					<a href="{{ link_vl_1.url }}" class="nav-dropdown-link" title="{{ link_vl_1.title }}"> 
+						{{ link_vl_1.title }}
+					</a>
+				</li>
+				{% else %}
+				<li class="nav-bar-item nav-dropdown-item dropdown-item-lv2">
+					<a href="{{ link_vl_1.url }}" class="nav-dropdown-link" title="{{ link_vl_1.title }}"> 
+						{{ link_vl_1.title }}
+						<svg class="icon--arrow-right" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+							<path d="M8 16a.999.999 0 0 1-.707-1.707L11.586 10 7.293 5.707a.999.999 0 1 1 1.414-1.414l5 5a.999.999 0 0 1 0 1.414l-5 5A.997.997 0 0 1 8 16" fill-rule="evenodd" stroke-linecap="square"/>
+						</svg>
+					</a>
+					<ul class="dropdown-desktop-menu">
+						{%- for link_vl_2 in linklists[link_vl_1.handle].links -%}
+						{%- if linklists[link_vl_2.handle].links == empty -%}
+						<li class="nav-bar-item nav-dropdown-item">
+							<a href="{{ link_vl_2.url }}" class="nav-dropdown-link" title="{{ link_vl_2.title }}"> 
+								{{ link_vl_2.title }}
+							</a>
+						</li>
+						{%- else -%}
+						<li class="nav-bar-item nav-dropdown-item dropdown-item-lv3">
+							<a href="{{ link_vl_2.url }}" class="nav-dropdown-link" title="{{ link_vl_2.title }}"> 
+								{{ link_vl_2.title }}
+								<svg class="icon--arrow-right" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+									<path d="M8 16a.999.999 0 0 1-.707-1.707L11.586 10 7.293 5.707a.999.999 0 1 1 1.414-1.414l5 5a.999.999 0 0 1 0 1.414l-5 5A.997.997 0 0 1 8 16" fill-rule="evenodd" stroke-linecap="square"/>
+								</svg>
+							</a>
+							<ul class="dropdown-desktop-menu">
+								{%- for link_vl_3 in linklists[link_vl_2.handle].links -%}
+								<li class="nav-bar-item nav-dropdown-item">
+									<a href="{{ link_vl_3.url }}" class="nav-dropdown-link" title="{{ link_vl_3.title }}"> 
+										{{ link_vl_3.title }}	
+									</a>
+								</li>
+								{%- endfor -%}
+							</ul>
+						</li>
+						{%- endif -%}
+						{%- endfor -%}
+					</ul>
+				</li>
+				{%- endif -%}
+				{%- endfor -%}
+			</ul>
+		</li>
+		{%- endif -%}
+		{%- endfor -%}
+	</ul>
+</nav>

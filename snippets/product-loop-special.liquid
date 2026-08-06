@@ -1,0 +1,69 @@
+{%- assign on_sale = false -%}
+{%- if product.available and product.variants.first.compare_at_price > product.variants.first.price -%}
+{%- assign on_sale = true -%}
+{%- endif -%}
+{%- if product.variants.first.compare_at_price > product.variants.first.price -%}
+{%- assign price_sale = 0 -%}
+{%- assign price_sale = product.variants.first.compare_at_price | minus: product.variants.first.price | divided_by:product.variants.first.compare_at_price | times : 100 | round : 0 -%}
+{%- endif -%}
+{%- assign sold_out = true -%}
+{%- if product.available -%}
+{%- assign sold_out = false -%}
+{%- endif -%} 
+<div class="product-loop-special d-flex justify-content-center align-items-center">
+	<div class="product-col-left">
+		<a href="{{product.url}}" title="{{product.title}}" aria-label="{{product.title}}" class="aspect-ratio">
+			<picture>
+				<source media="(max-width: 480px)" data-srcset="{%if product.images.size > 0%}{{ product.featured_image.src | product_img_url: 'medium' }}{%else%}{{'no_image.jpg' | asset_url}}{%endif%}"
+								srcset="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+				<source media="(min-width: 481px) and (max-width: 767px)" data-srcset="{%if product.images.size > 0%}{{ product.featured_image.src | product_img_url: 'large' }}{%else%}{{'no_image.jpg' | asset_url}}{%endif%}"
+								srcset="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+				<source media="(min-width: 768px)" data-srcset="{%if product.images.size > 0%}{{ product.featured_image.src | product_img_url: 'large' }}{%else%}{{'no_image.jpg' | asset_url}}{%endif%}"
+								srcset="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=">
+				<img class="image-loop lazyload" data-sizes="auto"
+						 data-src="{%if product.images.size > 0%}{{ product.featured_image.src | product_img_url: 'large' }}{%else%}{{'no_image.jpg' | asset_url}}{%endif%}"
+						 data-lowsrc="{%if product.images.size > 0%}{{ product.featured_image.src | product_img_url: 'large' }}{%else%}{{'no_image.jpg' | asset_url}}{%endif%}"
+						 src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+						 alt="{% if product.featured_image.alt.size >0 %}{{ product.featured_image.alt | escape }}{% else%} {{product.title}} {% endif %}">
+			</picture>
+		</a>
+	</div>
+	<div class="product-col-right">
+		<div class="product-width">
+			<div class="product-img-sub">
+				<a href="{{product.url}}" title="{{product.title}}" aria-label="{{product.title}}" class="aspect-ratio">
+					<img class="image-hover lazyload"
+							 data-src="{%if product.images.size > 1%}{{ product.images[1] | product_img_url: 'large' }}{%else%}{%if product.images.size > 0%}{{ product.featured_image.src | product_img_url: 'large' }}{%else%}{{'no_image.jpg' | asset_url}}{%endif%}{%endif%}"
+							 src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+							 alt="{% if product.featured_image.alt.size > 1 %}{{ product.featured_image.alt | escape }}{% else%} {{product.title}} {% endif %}">
+				</a>
+			</div>
+			<div class="product-detail">
+				<h3 class="pro-name">
+					<a href="{{product.url}}" title="{{product.title}}">
+						<span>{{ product.title }}</span>
+					</a>
+				</h3>
+				<div class="box-pro-prices">	
+					<p class="block-pro-price {% if on_sale %}highlight{% endif %}">
+						{%- if product.variants.first.price == 0 -%}
+						<span class="pro-price-contact">Liên hệ</span>
+						{%- else -%}
+						<span class="pro-price">{{ product.variants.first.price | money }}</span>
+						{%- if on_sale -%}
+						<span class="pro-price-del">
+							<del class="compare-price">
+								{{ product.variants.first.compare_at_price | money }}
+							</del>
+						</span>
+						{%- endif -%}
+						{%- endif -%}
+					</p>
+				</div>
+			</div>
+			<div class="action text-center">
+				<a class="btn-box dark" href="{{product.url}}" title="{{product.title}}">Xem chi tiết</a>
+			</div>
+		</div>
+	</div>
+</div>

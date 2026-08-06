@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gago — Xây Dựng Tốt Hơn. Nhanh Hơn. Cùng Nhau.</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+	--primary: #1e8a7d;
+	--primary-dark: #176c62;
+	--dark: #0f2438;
+	--text: #33394a;
+	--muted: #6b7385;
+	--border: #e7e9ee;
+	--bg: #f6f7f9;
+	--radius: 10px;
+	--shadow: 0 4px 18px rgba(15, 36, 56, 0.08);
+	--container: 1240px;
+	--font: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--font); color: var(--text); background: #fff; line-height: 1.6; font-size: 16px; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--primary); text-decoration: none; transition: color .15s ease; }
+a:hover { color: var(--primary-dark); }
+ul { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3, h4 { font-weight: 700; color: var(--dark); margin: 0 0 .5em; line-height: 1.25; }
+.container { max-width: var(--container); margin: 0 auto; padding: 0 20px; }
+
+.placeholder {
+	width: 100%; height: 100%; min-height: 120px;
+	background: repeating-linear-gradient(45deg, #eef0f3, #eef0f3 10px, #e4e7ec 10px, #e4e7ec 20px);
+	border-radius: inherit; display: flex; align-items: center; justify-content: center;
+	color: var(--muted); font-size: 12.5px; text-align: center; padding: 10px;
+}
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 26px; border-radius: 8px; font-weight: 700; font-size: 15px; white-space: nowrap; }
+.btn-primary { background: var(--primary); color: #fff !important; }
+.btn-primary:hover { background: var(--primary-dark); }
+.btn-ghost { background: transparent; color: var(--dark) !important; border: 2px solid var(--dark); }
+.btn-ghost:hover { background: var(--dark); color: #fff !important; }
+.btn-white { background: #fff; color: var(--primary) !important; }
+.btn-white:hover { background: #eafaf7; }
+
+/* Header */
+.header { background: var(--dark); position: sticky; top: 0; z-index: 100; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 24px; }
+.site-title { font-size: 20px; font-weight: 800; color: #fff; }
+.nav { flex: 1; display: flex; justify-content: center; }
+.nav-menu { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.nav-menu a { display: block; padding: 10px 14px; color: #d9dee6; font-weight: 500; font-size: 14.5px; border-radius: 6px; }
+.nav-menu a:hover { color: #fff; }
+.header-cta { display: inline-block; background: var(--primary); color: #fff !important; padding: 10px 20px; border-radius: 6px; font-weight: 700; font-size: 14px; }
+.header-cta:hover { background: var(--primary-dark); }
+.menu-toggle { display: none; }
+
+/* Section titles */
+.section-title { font-size: 26px; position: relative; padding-bottom: 12px; margin-bottom: 28px; }
+.section-title::after { content: ''; position: absolute; left: 0; bottom: 0; width: 46px; height: 3px; background: var(--primary); }
+.section-title-center { text-align: center; }
+.section-title-center::after { left: 50%; transform: translateX(-50%); }
+.section-heading-row { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 24px; }
+.section-heading-row .section-title { margin-bottom: 0; }
+.link-arrow { font-weight: 600; white-space: nowrap; }
+
+/* Hero */
+.hero { background: linear-gradient(180deg, #eef7f5 0%, #ffffff 100%); padding: 64px 0 40px; }
+.hero-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; }
+.hero-headline { font-size: 42px; line-height: 1.15; margin-bottom: 18px; }
+.hero-subtext { font-size: 16.5px; color: var(--muted); max-width: 480px; margin-bottom: 26px; }
+.hero-btns { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 34px; }
+.hero-trust-label { display: block; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .4px; margin-bottom: 12px; }
+.hero-trust-logos { display: flex; gap: 22px; flex-wrap: wrap; align-items: center; opacity: .8; font-weight: 700; color: var(--muted); }
+.hero-media { border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); aspect-ratio: 16/11; }
+
+/* Features */
+.features-strip { padding: 34px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.features-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+.feature-item { display: flex; flex-direction: column; gap: 6px; }
+.feature-icon { width: 30px; height: 30px; color: var(--primary); }
+.feature-icon svg { width: 100%; height: 100%; }
+.feature-title { font-size: 14.5px; color: var(--dark); }
+.feature-desc { font-size: 13px; color: var(--muted); }
+
+/* Sectors */
+.sectors-section { padding: 64px 0; }
+.sectors-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+.sector-card { display: block; color: inherit; }
+.sector-thumb { position: relative; aspect-ratio: 4/3; border-radius: 8px; overflow: hidden; background: var(--bg); }
+.sector-icon { position: absolute; left: 10px; bottom: 10px; width: 34px; height: 34px; padding: 7px; background: var(--primary); color: #fff; border-radius: 6px; box-shadow: var(--shadow); }
+.sector-icon svg { width: 100%; height: 100%; }
+.sector-body { padding: 12px 2px 0; }
+.sector-body h3 { font-size: 15px; margin-bottom: 4px; }
+.sector-body p { font-size: 12.5px; color: var(--muted); margin: 0; }
+.section-more { text-align: center; margin-top: 32px; }
+
+/* Case studies */
+.cases-section { padding: 64px 0; background: var(--bg); }
+.cases-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.case-card { display: block; background: #fff; border-radius: var(--radius); overflow: hidden; color: inherit; box-shadow: var(--shadow); transition: transform .2s ease; }
+.case-card:hover { transform: translateY(-4px); }
+.case-thumb { aspect-ratio: 3/2; background: var(--bg); }
+.case-body { padding: 18px 20px 22px; }
+.case-cat { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .5px; color: var(--primary); margin-bottom: 8px; }
+.case-body h3 { font-size: 18px; margin-bottom: 8px; }
+.case-body p { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+.case-meta { display: flex; gap: 16px; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 12px; }
+
+/* Stats */
+.stats-banner { background: var(--dark); padding: 44px 0; }
+.stats-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; text-align: center; }
+.stat-number { display: block; font-size: 32px; color: #fff; font-weight: 800; }
+.stat-label { display: block; font-size: 13px; color: #9aa7bb; margin-top: 4px; }
+
+/* Process */
+.process-section { padding: 64px 0; }
+.process-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.process-step { display: flex; flex-direction: column; align-items: center; text-align: center; width: 150px; }
+.process-icon { width: 56px; height: 56px; padding: 15px; border-radius: 50%; background: var(--primary); color: #fff; margin-bottom: 14px; }
+.process-icon svg { width: 100%; height: 100%; }
+.process-title { font-size: 14.5px; color: var(--dark); margin-bottom: 4px; }
+.process-desc { font-size: 12.5px; color: var(--muted); }
+.process-connector { flex: 1; height: 2px; background: repeating-linear-gradient(90deg, var(--border) 0 6px, transparent 6px 12px); margin-top: 28px; min-width: 20px; }
+
+/* FAQ + Team */
+.faq-team-section { padding: 64px 0; background: var(--bg); }
+.faq-team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+.faq-accordion { display: flex; flex-direction: column; gap: 10px; }
+.faq-item { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 4px 18px; }
+.faq-item summary { cursor: pointer; padding: 14px 0; font-weight: 600; color: var(--dark); font-size: 15px; list-style: none; position: relative; padding-right: 24px; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: '+'; position: absolute; right: 0; top: 12px; font-size: 20px; color: var(--primary); font-weight: 400; }
+.faq-item[open] summary::after { content: '\2212'; }
+.faq-answer { padding: 0 0 16px; font-size: 14px; color: var(--muted); }
+.team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.team-card { text-align: center; }
+.team-photo { aspect-ratio: 1/1; border-radius: 8px; overflow: hidden; background: var(--bg); margin-bottom: 10px; }
+.team-name { display: block; font-size: 14px; color: var(--dark); }
+.team-position { display: block; font-size: 12px; color: var(--muted); margin: 2px 0 6px; }
+.team-linkedin { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; background: var(--primary); color: #fff !important; border-radius: 4px; font-size: 11px; font-weight: 700; }
+
+/* Final CTA */
+.final-cta { background: var(--primary); padding: 40px 0; }
+.final-cta-inner { display: flex; align-items: center; gap: 24px; }
+.final-cta-icon { flex: none; width: 56px; height: 56px; padding: 14px; background: rgba(255,255,255,.15); border-radius: 12px; color: #fff; }
+.final-cta-icon svg { width: 100%; height: 100%; }
+.final-cta-copy { flex: 1; }
+.final-cta-copy h2 { color: #fff; margin-bottom: 4px; font-size: 22px; }
+.final-cta-copy p { color: rgba(255,255,255,.9); margin: 0; font-size: 14.5px; }
+
+/* Footer */
+.footer { background: var(--dark); color: #9aa7bb; padding-top: 56px; }
+.footer-grid { display: grid; grid-template-columns: 1.5fr repeat(6, 1fr); gap: 24px; padding-bottom: 30px; }
+.footer-contact-row { display: flex; flex-wrap: wrap; gap: 10px 26px; padding-bottom: 30px; font-size: 13.5px; color: #9aa7bb; border-top: 1px solid rgba(255,255,255,.08); padding-top: 22px; }
+.footer-contact-row a { color: #9aa7bb; }
+.footer-contact-row a:hover { color: #fff; }
+.footer-col h3 { color: #fff; font-size: 14.5px; margin-bottom: 16px; }
+.footer-menu li { margin-bottom: 10px; }
+.footer-menu a { color: #9aa7bb; font-size: 14px; }
+.footer-menu a:hover { color: #fff; }
+.footer-about p { font-size: 14px; color: #8b96aa; margin-bottom: 16px; }
+.footer-sitename { color: #fff; font-size: 20px; display: block; margin-bottom: 10px; }
+.footer-social { display: flex; gap: 10px; }
+.footer-social a { width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; background: rgba(255,255,255,.08); border-radius: 6px; color: #fff !important; font-size: 12px; font-weight: 700; }
+.footer-contact-list li { margin-bottom: 10px; font-size: 14px; color: #9aa7bb; }
+.footer-contact-list a { color: #9aa7bb; }
+.footer-contact-list a:hover { color: #fff; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.08); padding: 18px 0; margin-top: 8px; }
+.footer-bottom-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px; }
+.footer-bottom-inner a { color: #8b96aa; }
+.footer-bottom-inner a:hover { color: #fff; }
+
+/* Hero quick quotes + promos */
+.hero-quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 40px; }
+.hero-quote-btn { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 16px 14px; background: #fff; border: 1px solid var(--border); border-radius: 10px; font-weight: 700; font-size: 14.5px; color: var(--dark) !important; box-shadow: var(--shadow); }
+.hero-quote-btn svg { flex: none; width: 18px; height: 18px; color: var(--primary); }
+.hero-quote-btn:hover { border-color: var(--primary); color: var(--primary) !important; }
+.hero-promos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.hero-promo .placeholder { aspect-ratio: 21/8; border-radius: 10px; }
+
+/* Brand banner (Hệ thống GAGO) */
+.brand-banner { position: relative; padding: 100px 0; text-align: center; overflow: hidden; }
+.brand-banner .placeholder { position: absolute; inset: 0; border-radius: 0; background: repeating-linear-gradient(45deg, #0f2438, #0f2438 10px, #12293f 10px, #12293f 20px); color: rgba(255,255,255,.6); }
+.brand-banner-copy { position: relative; z-index: 1; max-width: 640px; margin: 0 auto; }
+.brand-banner-copy h2 { color: #fff; font-size: 30px; margin-bottom: 10px; }
+.brand-banner-copy p { color: rgba(255,255,255,.85); margin: 0; font-size: 15px; }
+
+/* News / partner news grids */
+.news-section, .partners-news-section { padding: 64px 0; }
+.news-section { background: var(--bg); }
+.news-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.news-card { display: block; color: inherit; }
+.news-thumb { aspect-ratio: 4/3; border-radius: 8px; overflow: hidden; background: var(--bg); }
+.news-body { padding-top: 12px; }
+.news-date { font-size: 12px; color: var(--muted); font-weight: 600; }
+.news-body h3 { font-size: 15px; margin: 6px 0 0; line-height: 1.4; }
+
+/* Reviews carousel */
+.reviews-section { padding: 64px 0; background: var(--dark); }
+.reviews-section .section-title { color: #fff; }
+.reviews-section .section-title::after { left: 50%; transform: translateX(-50%); }
+.reviews-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.review-thumb { aspect-ratio: 1/1; border-radius: 8px; overflow: hidden; }
+
+/* Management gallery */
+.management-section { padding: 64px 0; }
+.management-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+.management-item { text-align: center; }
+.management-photo { aspect-ratio: 1/1; border-radius: 8px; overflow: hidden; margin-bottom: 8px; }
+.management-item span { font-size: 12.5px; color: var(--muted); }
+
+/* Logo grids (Talent Awards / Đối tác chiến lược) */
+.logos-section { padding: 56px 0; background: var(--bg); }
+.logos-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; align-items: center; }
+.logo-item .placeholder { aspect-ratio: 2/1; min-height: 60px; border-radius: 8px; font-size: 11px; }
+.franchise-banner { margin-top: 30px; aspect-ratio: 6/1; border-radius: 10px; }
+
+/* App section */
+.app-section { padding: 64px 0; }
+.app-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 44px; align-items: center; }
+.app-screens .placeholder { aspect-ratio: 16/9; border-radius: 12px; }
+.app-copy p { color: var(--muted); margin-bottom: 20px; }
+
+/* Model homes carousel */
+.models-section { padding: 64px 0; background: var(--bg); }
+.models-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.model-item { text-align: center; }
+.model-thumb { aspect-ratio: 3/4; border-radius: 8px; overflow: hidden; margin-bottom: 8px; }
+.model-item span { display: block; font-size: 13.5px; font-weight: 600; color: var(--dark); }
+
+/* Video + events */
+.video-events-section { padding: 64px 0; }
+.video-events-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 30px; }
+.video-feature .placeholder { aspect-ratio: 16/9; border-radius: 12px; }
+.events-list h3 { font-size: 17px; margin-bottom: 14px; }
+.events-list ul { display: flex; flex-direction: column; gap: 12px; }
+.events-list li { display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--text); }
+.event-thumb { flex: none; width: 70px; aspect-ratio: 4/3; border-radius: 6px; overflow: hidden; }
+
+/* Responsive */
+@media (max-width: 1100px) {
+	.sectors-grid { grid-template-columns: repeat(3, 1fr); }
+	.features-grid { grid-template-columns: repeat(3, 1fr); }
+	.stats-grid { grid-template-columns: repeat(3, 1fr); }
+	.process-row { justify-content: center; }
+	.process-connector { display: none; }
+	.news-grid, .logos-grid, .management-grid, .models-grid { grid-template-columns: repeat(3, 1fr); }
+	.reviews-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 1024px) {
+	.cases-grid { grid-template-columns: repeat(2, 1fr); }
+	.footer-grid { grid-template-columns: repeat(4, 1fr); }
+	.hero-grid { grid-template-columns: 1fr; }
+	.hero-media { order: -1; }
+	.faq-team-grid { grid-template-columns: 1fr; gap: 40px; }
+	.app-grid, .video-events-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 900px) {
+	.nav-menu { display: none; }
+	.header-cta { display: none; }
+	.menu-toggle { display: flex; flex-direction: column; justify-content: center; gap: 5px; width: 40px; height: 40px; background: none; border: 1px solid rgba(255,255,255,.25); border-radius: 8px; }
+	.menu-toggle span { width: 18px; height: 2px; background: #fff; margin: 0 auto; }
+	.sectors-grid { grid-template-columns: repeat(2, 1fr); }
+	.features-grid { grid-template-columns: repeat(2, 1fr); }
+	.stats-grid { grid-template-columns: repeat(2, 1fr); }
+	.hero-headline { font-size: 32px; }
+	.hero-quotes { grid-template-columns: 1fr; }
+	.footer-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 640px) {
+	.cases-grid { grid-template-columns: 1fr; }
+	.sectors-grid, .features-grid, .stats-grid, .team-grid { grid-template-columns: repeat(2, 1fr); }
+	.footer-grid { grid-template-columns: repeat(2, 1fr); }
+	.header-inner { height: 64px; }
+	.final-cta-inner { flex-direction: column; text-align: center; }
+	.news-grid, .logos-grid, .management-grid, .models-grid, .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+	.hero-promos { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<!-- 
+<header class="header">
+	<div class="container header-inner">
+		<a href="#" class="site-title">Gago</a>
+		<nav class="nav">
+			<ul class="nav-menu">
+				<li><a href="#">Giải Pháp</a></li>
+				<li><a href="#">Lĩnh Vực</a></li>
+				<li><a href="#">Dự Án</a></li>
+				<li><a href="#">Về Chúng Tôi</a></li>
+				<li><a href="#">Tài Nguyên</a></li>
+				<li><a href="#">Liên Hệ</a></li>
+			</ul>
+		</nav>
+		<a class="header-cta" href="#">Nhận Báo Giá</a>
+		<button class="menu-toggle" aria-label="Mở menu"><span></span><span></span><span></span></button>
+	</div>
+</header>
+-->
+<!-- HERO -->
+<section class="hero">
+
+	<div class="container">
+		<div class="hero-quotes">
+			<a class="hero-quote-btn" href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M4 21V6l8-3 8 3v15M9 21v-5h6v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Báo Giá Thiết Kế</a>
+			<a class="hero-quote-btn" href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M3 21h18M5 21V10l7-6 7 6v11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Báo Giá Phần Thô</a>
+			<a class="hero-quote-btn" href="#"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 9h8M8 13h8M8 17h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg> Báo Giá Hoàn Thiện</a>
+		</div>
+		<div class="hero-promos">
+			<div class="hero-promo"><div class="placeholder">Banner ưu đãi 1 — thêm hình khuyến mãi</div></div>
+			<div class="hero-promo"><div class="placeholder">Banner ưu đãi 2 — thêm hình khuyến mãi</div></div>
+		</div>
+	</div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-strip">
+	<div class="container features-grid">
+		<div class="feature-item"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong class="feature-title">Nhanh Hơn 50-60%</strong><span class="feature-desc">Rút ngắn một nửa thời gian thi công</span></div>
+		<div class="feature-item"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M8 12.5l2.5 2.5L16 9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong class="feature-title">Chi Phí Rõ Ràng</strong><span class="feature-desc">Giá cố định, không phát sinh</span></div>
+		<div class="feature-item"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M20 4S9 3 6 10c-2 4.7 0 9 0 9s5-1 8-5c3-4 6-10 6-10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 19c2-3 5-6 10-10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><strong class="feature-title">Xây Dựng Bền Vững</strong><span class="feature-desc">Ít chất thải, giảm phát thải carbon</span></div>
+		<div class="feature-item"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong class="feature-title">Độ Bền Vượt Trội</strong><span class="feature-desc">Thiết kế theo tiêu chuẩn cao nhất</span></div>
+		<div class="feature-item"><span class="feature-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 15a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M2 15h20v2a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-2zM12 3v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong class="feature-title">An Toàn Thi Công</strong><span class="feature-desc">Giảm rủi ro, hạn chế gián đoạn</span></div>
+	</div>
+</section>
+
+<!-- HỆ THỐNG GAGO -->
+<section class="brand-banner">
+	<div class="placeholder">Banner hệ thống GAGO — hình ảnh trụ sở / công trình tiêu biểu</div>
+	<div class="container brand-banner-copy">
+		<h2>20+ Năm Tổng Thầu Xây Dựng Nhà Ở</h2>
+		<p>Hệ thống GAGO hiện diện tại nhiều tỉnh thành trên cả nước, đồng hành cùng hàng nghìn gia đình Việt trong hành trình xây tổ ấm mơ ước.</p>
+	</div>
+</section>
+
+<!-- SECTORS -->
+<section class="sectors-section">
+	<div class="container">
+		<h2 class="section-title section-title-center">Giải Pháp Cho Mọi Lĩnh Vực</h2>
+		<div class="sectors-grid">
+			<a class="sector-card" href="#"><div class="sector-thumb"><div class="placeholder"></div><span class="sector-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 21V6l8-3 8 3v15M4 21h16M9 21v-5h6v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="sector-body"><h3>Giáo Dục</h3><p>Trường học, ký túc xá &amp; cơ sở giáo dục</p></div></a>
+			<a class="sector-card" href="#"><div class="sector-thumb"><div class="placeholder"></div><span class="sector-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-9.5-8.5C.7 8.8 2.4 5 6 5c2 0 3.3 1 4 2 .7-1 2-2 4-2 3.6 0 5.3 3.8 3.5 7.5C19 16.65 12 21 12 21z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span></div><div class="sector-body"><h3>Y Tế</h3><p>Phòng khám, bệnh viện &amp; không gian y tế</p></div></a>
+			<a class="sector-card" href="#"><div class="sector-thumb"><div class="placeholder"></div><span class="sector-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" stroke="currentColor" stroke-width="1.6"/></svg></span></div><div class="sector-body"><h3>Thương Mại</h3><p>Văn phòng, bán lẻ &amp; không gian làm việc</p></div></a>
+			<a class="sector-card" href="#"><div class="sector-thumb"><div class="placeholder"></div><span class="sector-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 21V11l5 3v-3l5 3v-3l5 3V21H3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span></div><div class="sector-body"><h3>Công Nghiệp</h3><p>Nhà xưởng, phòng lab &amp; sản xuất</p></div></a>
+			<a class="sector-card" href="#"><div class="sector-thumb"><div class="placeholder"></div><span class="sector-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 21V9l9-6 9 6v12" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span></div><div class="sector-body"><h3>Khách Sạn</h3><p>Khách sạn, lưu trú &amp; nghỉ dưỡng</p></div></a>
+			<a class="sector-card" href="#"><div class="sector-thumb"><div class="placeholder"></div><span class="sector-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 10l8-5 8 5M5 10v9M19 10v9M9 10v9M15 10v9M3 19h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="sector-body"><h3>Công Trình Công</h3><p>Công trình công cộng &amp; hạ tầng đô thị</p></div></a>
+		</div>
+		<div class="section-more"><a class="link-arrow" href="#">Xem Tất Cả Lĩnh Vực &rarr;</a></div>
+	</div>
+</section>
+
+<!-- THÔNG TIN GAGO -->
+<section class="news-section">
+	<div class="container">
+		<div class="section-heading-row"><h2 class="section-title">Thông Tin GAGO</h2><a class="link-arrow" href="#">Xem Tất Cả Tin Tức &rarr;</a></div>
+		<div class="news-grid">
+			<a class="news-card" href="#"><div class="news-thumb"><div class="placeholder"></div></div><div class="news-body"><span class="news-date">28/07/2026</span><h3>GAGO khai trương chi nhánh mới tại Cần Thơ</h3></div></a>
+			<a class="news-card" href="#"><div class="news-thumb"><div class="placeholder"></div></div><div class="news-body"><span class="news-date">21/07/2026</span><h3>5 xu hướng thiết kế nhà phố được ưa chuộng năm 2026</h3></div></a>
+			<a class="news-card" href="#"><div class="news-thumb"><div class="placeholder"></div></div><div class="news-body"><span class="news-date">14/07/2026</span><h3>GAGO ký kết hợp tác cung ứng vật liệu xanh</h3></div></a>
+			<a class="news-card" href="#"><div class="news-thumb"><div class="placeholder"></div></div><div class="news-body"><span class="news-date">05/07/2026</span><h3>Kinh nghiệm chọn nhà thầu xây dựng uy tín</h3></div></a>
+		</div>
+	</div>
+</section>
+
+<!-- KẾT NỐI DOANH NGHIỆP - ĐỐI TÁC -->
+<section class="partners-news-section">
+	<div class="container">
+		<div class="section-heading-row"><h2 class="section-title">Kết Nối Doanh Nghiệp - Đối Tác</h2><a class="link-arrow" href="#">Xem Thêm &rarr;</a></div>
+		<div class="news-grid">
+			<a class="news-card" href="#"><div class="news-thumb"><div class="placeholder"></div></div><div class="news-body"><span class="news-date">25/07/2026</span><h3>GAGO hợp tác cùng doanh nghiệp nội thất ABC</h3></div></a>
+			<a class="news-card" href="#"><div class="news-thumb"><div class="placeholder"></div></div><div class="news-body"><span class="news-date">18/07/2026</span><h3>Ký kết chiến lược với đối tác cung ứng thép XYZ</h3></div></a>
+			<a class="news-card" href="#"><div class="news-thumb"><div class="placeholder"></div></div><div class="news-body"><span class="news-date">10/07/2026</span><h3>Hội thảo kết nối doanh nghiệp ngành xây dựng</h3></div></a>
+			<a class="news-card" href="#"><div class="news-thumb"><div class="placeholder"></div></div><div class="news-body"><span class="news-date">02/07/2026</span><h3>GAGO đồng hành cùng chương trình an cư 2026</h3></div></a>
+		</div>
+	</div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="cases-section">
+	<div class="container">
+		<div class="section-heading-row"><h2 class="section-title">Dự Án Tiêu Biểu</h2><a class="link-arrow" href="#">Xem Tất Cả Dự Án &rarr;</a></div>
+		<div class="cases-grid">
+			<a class="case-card" href="#"><div class="case-thumb"><div class="placeholder"></div></div><div class="case-body"><span class="case-cat">GIÁO DỤC</span><h3>Ký Túc Xá Đại Học</h3><p>Khu ký túc xá lắp ghép 4 tầng, hoàn thành trong 6 tuần.</p><div class="case-meta"><span>TP.HCM</span><span>6 Tuần</span></div></div></a>
+			<a class="case-card" href="#"><div class="case-thumb"><div class="placeholder"></div></div><div class="case-body"><span class="case-cat">Y TẾ</span><h3>Phòng Khám Đa Khoa</h3><p>Phòng khám 1.200m² nâng cao chất lượng khám chữa bệnh.</p><div class="case-meta"><span>Đà Nẵng</span><span>20 Tuần</span></div></div></a>
+			<a class="case-card" href="#"><div class="case-thumb"><div class="placeholder"></div></div><div class="case-body"><span class="case-cat">THƯƠNG MẠI</span><h3>Tòa Nhà Văn Phòng</h3><p>Văn phòng 3 tầng hiện đại, nội thất cao cấp, không gian mở.</p><div class="case-meta"><span>Hà Nội</span><span>24 Tuần</span></div></div></a>
+		</div>
+	</div>
+</section>
+
+<!-- STATS -->
+<section class="stats-banner">
+	<div class="container stats-grid">
+		<div><strong class="stat-number">2.000+</strong><span class="stat-label">Module Đã Bàn Giao</span></div>
+		<div><strong class="stat-number">1.5tr+</strong><span class="stat-label">M² Đã Xây Dựng</span></div>
+		<div><strong class="stat-number">98%</strong><span class="stat-label">Đúng Tiến Độ</span></div>
+		<div><strong class="stat-number">30+</strong><span class="stat-label">Tỉnh Thành Đã Phục Vụ</span></div>
+		<div><strong class="stat-number">15+</strong><span class="stat-label">Năm Kinh Nghiệm</span></div>
+	</div>
+</section>
+
+<!-- KHÁCH HÀNG NHẬN XÉT -->
+<section class="reviews-section">
+	<div class="container">
+		<h2 class="section-title section-title-center">Khách Hàng Nhận Xét</h2>
+		<div class="reviews-grid">
+			<div class="review-thumb"><div class="placeholder">Ảnh phản hồi 1</div></div>
+			<div class="review-thumb"><div class="placeholder">Ảnh phản hồi 2</div></div>
+			<div class="review-thumb"><div class="placeholder">Ảnh phản hồi 3</div></div>
+			<div class="review-thumb"><div class="placeholder">Ảnh phản hồi 4</div></div>
+			<div class="review-thumb"><div class="placeholder">Ảnh phản hồi 5</div></div>
+			<div class="review-thumb"><div class="placeholder">Ảnh phản hồi 6</div></div>
+		</div>
+	</div>
+</section>
+
+<!-- PROCESS -->
+<section class="process-section">
+	<div class="container">
+		<h2 class="section-title section-title-center">Quy Trình Thực Hiện</h2>
+		<div class="process-row">
+			<div class="process-step"><span class="process-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v10H8l-4 4V5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><strong class="process-title">1. Tư Vấn</strong><span class="process-desc">Tìm hiểu nhu cầu &amp; mục tiêu</span></div>
+			<span class="process-connector"></span>
+			<div class="process-step"><span class="process-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="13" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M7 21h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><strong class="process-title">2. Thiết Kế</strong><span class="process-desc">Thiết kế tối ưu, phù hợp</span></div>
+			<span class="process-connector"></span>
+			<div class="process-step"><span class="process-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3l3 3L8 19H5v-3L14.7 6.3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><strong class="process-title">3. Sản Xuất</strong><span class="process-desc">Chế tạo chính xác trong nhà máy</span></div>
+			<span class="process-connector"></span>
+			<div class="process-step"><span class="process-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 7h11v9H3zM14 11h4l3 3v2h-7z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><strong class="process-title">4. Vận Chuyển</strong><span class="process-desc">Giao hàng an toàn, đúng lịch</span></div>
+			<span class="process-connector"></span>
+			<div class="process-step"><span class="process-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v10M8 9l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong class="process-title">5. Lắp Đặt</strong><span class="process-desc">Lắp đặt nhanh tại công trình</span></div>
+			<span class="process-connector"></span>
+			<div class="process-step"><span class="process-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M8 12l2.5 2.5L16 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong class="process-title">6. Hoàn Thành</strong><span class="process-desc">Bàn giao, sẵn sàng sử dụng</span></div>
+		</div>
+	</div>
+</section>
+
+<!-- NƠI TÔI CHỌN — BAN QUẢN LÝ -->
+<section class="management-section">
+	<div class="container">
+		<h2 class="section-title section-title-center">Nơi Tôi Chọn — Ban Quản Lý</h2>
+		<div class="management-grid">
+			<div class="management-item"><div class="management-photo"><div class="placeholder"></div></div><span>Chi Nhánh TP.HCM</span></div>
+			<div class="management-item"><div class="management-photo"><div class="placeholder"></div></div><span>Chi Nhánh Hà Nội</span></div>
+			<div class="management-item"><div class="management-photo"><div class="placeholder"></div></div><span>Chi Nhánh Đà Nẵng</span></div>
+			<div class="management-item"><div class="management-photo"><div class="placeholder"></div></div><span>Chi Nhánh Cần Thơ</span></div>
+			<div class="management-item"><div class="management-photo"><div class="placeholder"></div></div><span>Chi Nhánh Bình Dương</span></div>
+			<div class="management-item"><div class="management-photo"><div class="placeholder"></div></div><span>Chi Nhánh Vũng Tàu</span></div>
+		</div>
+	</div>
+</section>
+
+<!-- HỆ THỐNG THƯƠNG HIỆU · TALENT AWARDS -->
+<section class="logos-section">
+	<div class="container">
+		<h2 class="section-title section-title-center">Hệ Thống Thương Hiệu &middot; Talent Awards</h2>
+		<div class="logos-grid">
+			<div class="logo-item"><div class="placeholder">Logo 1</div></div>
+			<div class="logo-item"><div class="placeholder">Logo 2</div></div>
+			<div class="logo-item"><div class="placeholder">Logo 3</div></div>
+			<div class="logo-item"><div class="placeholder">Logo 4</div></div>
+			<div class="logo-item"><div class="placeholder">Logo 5</div></div>
+			<div class="logo-item"><div class="placeholder">Logo 6</div></div>
+		</div>
+	</div>
+</section>
+
+<!-- FAQ + TEAM -->
+<section class="faq-team-section">
+	<div class="container faq-team-grid">
+		<div>
+			<h2 class="section-title">Câu Hỏi Thường Gặp</h2>
+			<div class="faq-accordion">
+				<details class="faq-item" open><summary>Thi công nhà lắp ghép có gì khác biệt?</summary><div class="faq-answer">Toàn bộ cấu kiện được sản xuất sẵn trong nhà máy rồi vận chuyển đến công trình để lắp đặt, giúp rút ngắn thời gian và kiểm soát chất lượng tốt hơn.</div></details>
+				<details class="faq-item"><summary>Công trình lắp ghép có bền không?</summary><div class="faq-answer">Có. Vật liệu và kết cấu được thiết kế theo tiêu chuẩn xây dựng hiện hành, đảm bảo độ bền tương đương công trình truyền thống.</div></details>
+				<details class="faq-item"><summary>Có thể tùy chỉnh thiết kế theo yêu cầu không?</summary><div class="faq-answer">Hoàn toàn có thể. Mỗi dự án đều được thiết kế riêng theo nhu cầu, công năng và ngân sách của khách hàng.</div></details>
+				<details class="faq-item"><summary>Thời gian thi công một dự án mất bao lâu?</summary><div class="faq-answer">Tùy quy mô, thời gian thi công thường ngắn hơn 50-60% so với xây dựng truyền thống.</div></details>
+				<details class="faq-item"><summary>Đơn vị phục vụ những khu vực nào?</summary><div class="faq-answer">Hiện đã triển khai dự án tại hơn 30 tỉnh thành trên cả nước.</div></details>
+			</div>
+		</div>
+		<div>
+			<h2 class="section-title">Đội Ngũ Lãnh Đạo</h2>
+			<div class="team-grid">
+				<div class="team-card"><div class="team-photo"><div class="placeholder"></div></div><strong class="team-name">Nguyễn Văn A</strong><span class="team-position">Tổng Giám Đốc</span></div>
+				<div class="team-card"><div class="team-photo"><div class="placeholder"></div></div><strong class="team-name">Trần Thị B</strong><span class="team-position">Giám Đốc Vận Hành</span></div>
+				<div class="team-card"><div class="team-photo"><div class="placeholder"></div></div><strong class="team-name">Lê Văn C</strong><span class="team-position">Trưởng Phòng Thi Công</span></div>
+				<div class="team-card"><div class="team-photo"><div class="placeholder"></div></div><strong class="team-name">Phạm Thị D</strong><span class="team-position">Trưởng Phòng Kinh Doanh</span></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- APP CHO NGƯỜI LẦN ĐẦU XÂY NHÀ -->
+<section class="app-section">
+	<div class="container app-grid">
+		<div class="app-screens"><div class="placeholder">Screenshots ứng dụng GAGO — theo dõi tiến độ, chi phí, hình ảnh công trình</div></div>
+		<div class="app-copy">
+			<h2 class="section-title">Ứng Dụng Dành Cho Người Lần Đầu Xây Nhà</h2>
+			<p>Theo dõi tiến độ thi công, chi phí và trao đổi trực tiếp với đội ngũ kỹ thuật mọi lúc, mọi nơi ngay trên điện thoại của bạn.</p>
+			<a class="btn btn-primary" href="#">Tải App Ngay</a>
+		</div>
+	</div>
+</section>
+
+<!-- MẪU NHÀ ĐẸP -->
+<section class="models-section">
+	<div class="container">
+		<h2 class="section-title section-title-center">Mẫu Nhà Đẹp</h2>
+		<div class="models-grid">
+			<div class="model-item"><div class="model-thumb"><div class="placeholder"></div></div><span>Phong Cách Hiện Đại</span></div>
+			<div class="model-item"><div class="model-thumb"><div class="placeholder"></div></div><span>Phong Cách Tân Cổ Điển</span></div>
+			<div class="model-item"><div class="model-thumb"><div class="placeholder"></div></div><span>Phong Cách Địa Trung Hải</span></div>
+			<div class="model-item"><div class="model-thumb"><div class="placeholder"></div></div><span>Phong Cách Tối Giản</span></div>
+			<div class="model-item"><div class="model-thumb"><div class="placeholder"></div></div><span>Phong Cách Nhà Vườn</span></div>
+		</div>
+	</div>
+</section>
+
+<!-- CÔNG TRÌNH MÀU XANH -->
+
+<!-- VIDEO YOUTUBE + SỰ KIỆN -->
+<section class="video-events-section">
+	<div class="container video-events-grid">
+		<div class="video-feature"><div class="placeholder">Video nổi bật (nhúng YouTube)</div></div>
+		<div class="events-list">
+			<h3>Sự Kiện &amp; Playlist</h3>
+			<ul>
+				<li><div class="event-thumb placeholder"></div><span>Lễ khởi công dự án khu dân cư An Phú</span></li>
+				<li><div class="event-thumb placeholder"></div><span>Bàn giao nhà cho khách hàng tháng 6/2026</span></li>
+				<li><div class="event-thumb placeholder"></div><span>Hội thảo "Xây nhà thông minh cùng GAGO"</span></li>
+				<li><div class="event-thumb placeholder"></div><span>Chia sẻ kinh nghiệm từ khách hàng thực tế</span></li>
+			</ul>
+		</div>
+	</div>
+</section>
+
+<!-- ĐỐI TÁC CHIẾN LƯỢC -->
+<section class="logos-section">
+	<div class="container">
+		<h2 class="section-title section-title-center">Đối Tác Chiến Lược</h2>
+		<div class="logos-grid">
+			<div class="logo-item"><div class="placeholder">Logo 1</div></div>
+			<div class="logo-item"><div class="placeholder">Logo 2</div></div>
+			<div class="logo-item"><div class="placeholder">Logo 3</div></div>
+			<div class="logo-item"><div class="placeholder">Logo 4</div></div>
+			<div class="logo-item"><div class="placeholder">Logo 5</div></div>
+			<div class="logo-item"><div class="placeholder">Logo 6</div></div>
+		</div>
+		<div class="franchise-banner placeholder">Banner nhượng quyền GAGO — Cùng Phát Triển, Cùng Thành Công</div>
+	</div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+	<div class="container final-cta-inner">
+		<div class="final-cta-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 21V6l8-3 8 3v15M4 21h16M9 21v-5h6v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+		<div class="final-cta-copy"><h2>Sẵn Sàng Xây Dựng Thông Minh Hơn?</h2><p>Hãy để chúng tôi hiện thực hóa ý tưởng của bạn với giải pháp lắp ghép tiết kiệm thời gian, chi phí.</p></div>
+		<a class="btn btn-white" href="#">Nhận Báo Giá Miễn Phí <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+	</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+	<div class="container footer-grid">
+		<div class="footer-col footer-about">
+			<strong class="footer-sitename">Gago</strong>
+			<p>Cung cấp giải pháp nhà lắp ghép &amp; tiền chế chất lượng cao với sự đổi mới, chính xác và tận tâm.</p>
+			<div class="footer-social"><a href="#">FB</a></div>
+		</div>
+		<div class="footer-col"><h3>Giới Thiệu</h3><ul class="footer-menu"><li><a href="#">Về GAGO</a></li><li><a href="#">Lịch Sử Phát Triển</a></li><li><a href="#">Hệ Thống Chi Nhánh</a></li><li><a href="#">Tuyển Dụng</a></li></ul></div>
+		<div class="footer-col"><h3>Kiến Trúc</h3><ul class="footer-menu"><li><a href="#">Thiết Kế Nhà Phố</a></li><li><a href="#">Thiết Kế Biệt Thự</a></li><li><a href="#">Mẫu Nhà Đẹp</a></li><li><a href="#">Báo Giá Thiết Kế</a></li></ul></div>
+		<div class="footer-col"><h3>Xây Dựng</h3><ul class="footer-menu"><li><a href="#">Xây Nhà Phần Thô</a></li><li><a href="#">Xây Nhà Trọn Gói</a></li><li><a href="#">Sửa Chữa Cải Tạo</a></li><li><a href="#">Báo Giá Xây Dựng</a></li></ul></div>
+		<div class="footer-col"><h3>Nội Thất</h3><ul class="footer-menu"><li><a href="#">Thiết Kế Nội Thất</a></li><li><a href="#">Thi Công Nội Thất</a></li><li><a href="#">Nội Thất Trọn Gói</a></li><li><a href="#">Báo Giá Nội Thất</a></li></ul></div>
+		<div class="footer-col"><h3>Tin Tức</h3><ul class="footer-menu"><li><a href="#">Tin Tức GAGO</a></li><li><a href="#">Kiến Thức Xây Nhà</a></li><li><a href="#">Sự Kiện</a></li><li><a href="#">Blog</a></li></ul></div>
+		<div class="footer-col"><h3>Đánh Giá</h3><ul class="footer-menu"><li><a href="#">Khách Hàng Nhận Xét</a></li><li><a href="#">Dự Án Tiêu Biểu</a></li><li><a href="#">Talent Awards</a></li><li><a href="#">FAQ</a></li></ul></div>
+	</div>
+	<div class="container footer-contact-row">
+		<a href="tel:0908000880">0908 000 880</a>
+		<a href="mailto:info@gago.vn">info@gago.vn</a>
+		<span>05 đường số 7, phường Long Thạnh Mỹ, TP. Thủ Đức, TP. HCM (gần ngã ba Mỹ Thành)</span>
+	</div>
+	<div class="footer-bottom">
+		<div class="container footer-bottom-inner">
+			<span>&copy; 2026 Gago. Bảo lưu mọi quyền.</span>
+			<a href="#">Chính Sách Bảo Mật</a>
+		</div>
+	</div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,2342 @@
+{
+
+"current": {
+
+
+"use_logo": true,
+
+
+"customer_layout": "theme",
+
+
+"logo": "https://file.hstatic.net/1000088429/file/logo_dfb01b70731f4332a05d2fe9c91a3833.png",
+
+
+"favicon": "https://file.hstatic.net/1000406611/file/favicon_696bb70236d241df9cf2e26c24aaed67.png",
+
+
+"shop_text_color": "#333333",
+
+
+"shop_title_color": "#333333",
+
+
+"btn_bg_shop": "#17577a",
+
+
+"shop_text_hover_color": "#6d6f6e",
+
+
+"mainmenu_link": "main-menu",
+
+
+"share_fb_home": "https://file.hstatic.net/1000088429/file/share-fb-home_434f286540a24a1c9c7f4d4170a5b3f9.jpg",
+
+
+"slide_1": true,
+
+
+"slideshow_1": "https://file.hstatic.net/1000088429/file/home_slide_1_d0c4e0a9521b46d698d5747cf0b6b264.jpg",
+
+
+"slide_1_alt": "Welcome to GAGO",
+
+
+"slide_1_title": "Cung cấp nhiều mỹ phẩm tốt nhất ",
+
+
+"slide_1_desc": "",
+
+
+"slide_1_button": "Mua ngay",
+
+
+"slide_1_link": "/collections/all",
+
+
+"slide_2": true,
+
+
+"slideshow_2": "https://file.hstatic.net/1000088429/file/home_slide_2_744715ac3f51439ba436552c791acf4e.jpg",
+
+
+"slide_2_alt": "Mang đến cho khách hàng những sản phẩm và dịch vụ tốt nhất",
+
+
+"slide_2_title": "Sản phẩm làm đẹp",
+
+
+"slide_2_desc": "",
+
+
+"slide_2_button": "Mua ngay",
+
+
+"slide_2_link": "/collections/all",
+
+
+"slide_3": true,
+
+
+"slideshow_3": "https://file.hstatic.net/1000088429/file/home_slide_3_8fd76b1273524842a165f670c2fe8d86.jpg",
+
+
+"slide_3_alt": "slide 3",
+
+
+"slide_3_title": "Kem tự nhiên cho làn da mềm mại",
+
+
+"slide_3_desc": "",
+
+
+"slide_3_button": "Mua ngay",
+
+
+"slide_3_link": "",
+
+
+"slide_4": false,
+
+
+"slideshow_4": "",
+
+
+"slide_4_alt": "",
+
+
+"slide_4_title": "",
+
+
+"slide_4_desc": "",
+
+
+"slide_4_button": "",
+
+
+"slide_4_link": "",
+
+
+"slideshow_1_mb": "https://file.hstatic.net/1000088429/file/home_slide_1_mobile_c78c25c8e1ad405da41a9ff254099e5b.jpg",
+
+
+"slideshow_2_mb": "https://file.hstatic.net/1000088429/file/home_slide_2_mobile_d3fa970b3a4641f5b59390a3b715d843.jpg",
+
+
+"slideshow_3_mb": "https://file.hstatic.net/1000088429/file/home_slide_3_mobile_395e2dabe12641a2a28bc2c5e40ca4ce.jpg",
+
+
+"slideshow_4_mb": "",
+
+
+"use_collection_products": true,
+
+
+"heading_collection_home": "Sản phẩm tốt cho sức khỏe",
+
+
+"description_collection_home": "Cung cấp các sẩn phẩm có chất lượng cao",
+
+
+"collection_home": "hot-products",
+
+
+"limit_one_size": "8",
+
+
+"display_banner_center_home": true,
+
+
+"img_banner_center": "https://file.hstatic.net/1000088429/file/banner_home_79a55d5d9a2242ac8db2846fcd2f39b9.jpg",
+
+
+"title_banner_center": "Kem khoáng Deadsea",
+
+
+"desc_banner_center": "Kem khoáng Deadsea Multi-Vitamin kem SPF-20 khoáng chất (Sức khỏe & Làm đẹp) bao gồm một phức hợp các vitamin C và  kết hợp với dầu hoa anh thảo, cây hắc mai biển, trà xanh, lô hội, cũng như các bộ lọc tia UVA và UVB. ",
+
+
+"button_banner_center": "Xem ngay",
+
+
+"link_bnt_banner_center": "/collections/all",
+
+
+"display_banner_blog_home": true,
+
+
+"heading_blog_home": "Tin tức",
+
+
+"description_blog_home": "Cập nhập những tin tức mới nhất ",
+
+
+"blog_home": "news",
+
+
+"show_footer1": true,
+
+
+"footer1_title": "Giới thiệu",
+
+
+"footer1_information": "Trang mua sắm trực tuyến các sản phẩm chăm sóc da uy tín",
+
+
+"footer_link1_show": true,
+
+
+"footer_link1_title": "Liên kết",
+
+
+"footer_link1_menu": "footer",
+
+
+"show_footer2": true,
+
+
+"footer2_title": "Liên kết",
+
+
+"footer-address": "Tầng 4, tòa nhà Flemington, số 182, đường Lê Đại Hành, phường 15, quận 11, Tp. Hồ Chí Minh.",
+
+
+"footer-tell": " 1900.636.099",
+
+
+"footer-fax": "1900.636.099",
+
+
+"footer-email": "hi@haravan.com",
+
+
+"show_footer3": true,
+
+
+"footer3_title": "Thông tin liên hệ",
+
+
+"fanpage_faceook": "https://www.facebook.com/haravan.official",
+
+
+"footer4_title": "Fanpage",
+
+
+"show_social_icon_footer": true,
+
+
+"link_social_facebook": "https://www.facebook.com/xaydunggago?locale=vi_VN",
+
+
+"link_social_youtube": "",
+
+
+"link_social_pinterest": "",
+
+
+"link_social_twitter": "",
+
+
+"link_social_instagram": "",
+
+
+"show_logo_bct": "1",
+
+
+"logo_bct": "https://file.hstatic.net/1000088429/file/logo-bct_38921d34df3e4a1687ad989a4a58a249.png",
+
+
+"link_logo_bct": "/",
+
+
+"title_help_menu_mb": "Liên hệ với chúng tôi",
+
+
+"hotline_mb": "0966821112",
+
+
+"email_mb": "kinhdoanh.gago@gmail.com",
+
+
+"pagination_blog_limit": "4",
+
+
+"news_recent_show": true,
+
+
+"news_recent_title": "Bài viết mới nhất",
+
+
+"show_blog_menu": true,
+
+
+"title_blog_menu": "Danh mục",
+
+
+"blog_menu": "main-menu",
+
+
+"show_footer4": false,
+
+
+"show_blog_tags": true,
+
+
+"title_blog_tags": "Tags",
+
+
+"show_blog_follow": true,
+
+
+"title_blog_follow": "Mạng xã hội",
+
+
+"show_follow_facebook": "/",
+
+
+"show_follow_youtube": "/",
+
+
+"show_follow_pinterest": "/",
+
+
+"show_follow_twitter": "/",
+
+
+"show_follow_instagram": "/",
+
+
+"show_background_image_blog": true,
+
+
+"backgound_image_blog": "https://file.hstatic.net/1000088429/file/blog-image-background_878118910a264ed7a58939d5bc3be54d.jpg",
+
+
+"alt_backgound_image_blog": "Tin tức mới nhất",
+
+
+"show_page_menu": true,
+
+
+"title_page_menu": "Danh mục trang",
+
+
+"page_menu": "left",
+
+
+"footer_phone": "1900.636.099",
+
+
+"footer_address": "Tầng 4, tòa nhà Flemington, số 182, đường Lê Đại Hành, phường 15, quận 11, Tp. Hồ Chí Minh.",
+
+
+"footer_email": "hi@haravan.com",
+
+
+"footer_time": "Thứ 2 đến Thứ 6 từ 8h đến 18h; Thứ 7 và Chủ nhật từ 8h00 đến 17h00",
+
+
+"show_social_icon_contact": false,
+
+
+"link_social_facebook_contact": "/",
+
+
+"link_social_youtube_contact": "",
+
+
+"link_social_pinterest_contact": "/",
+
+
+"link_social_twitter_contact": "/",
+
+
+"link_social_instagram_contact": "/",
+
+
+"show_google_maps": true,
+
+
+"google_maps_code": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.3650291508543!2d106.78663567451726!3d10.78332925906745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3175250061adb531%3A0xf66a147ffc4bd8e!2zR0FHTyBWSeG7hlQgTkFN!5e0!3m2!1svi!2s!4v1750747810269!5m2!1svi!2s\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>",
+
+
+"description_page_contact": "Nếu bạn có gì thắc mắc hãy liên hệ với chúng tôi qua địa chỉ",
+
+
+"show_background_image_page_cart": "1",
+
+
+"backgound_image_page_cart": "https://file.hstatic.net/1000088429/file/blog-image-background_878118910a264ed7a58939d5bc3be54d.jpg",
+
+
+"alt_backgound_image_page_cart": "banner cart",
+
+
+"policy_cart_title": "Chính sách mua hàng",
+
+
+"policy_cart_1": "Sản phẩm được đổi 1 lần duy nhất, không hỗ trợ trả.",
+
+
+"policy_cart_2": "Sản phẩm còn đủ tem mác, chưa qua sử dụng",
+
+
+"policy_cart_3": "Sản phẩm nguyên giá được đổi trong 30 ngày trên toàn hệ thống",
+
+
+"policy_cart_4": "Sản phẩm sale chỉ hỗ trợ đổi size (nếu cửa hàng còn) trong 7 ngày trên toàn hệ thống",
+
+
+"show_collection_image": true,
+
+
+"banner_image_collection": "https://file.hstatic.net/1000088429/file/banner_collection_ea4d98f8263d45e8a65be10eb72c8e37.jpg",
+
+
+"pagination_limit": "12",
+
+
+"addthis_iconList_show": true,
+
+
+"addthis_icon1_show": true,
+
+
+"addthis_icon1_color1": "#e8434c",
+
+
+"addthis_icon1_color2": "#d61114",
+
+
+"addthis_icon1_tootlip": "Gọi ngay cho chúng tôi",
+
+
+"addthis_icon1_action": "0966821112",
+
+
+"addthis_icon2_show": true,
+
+
+"addthis_icon2_color1": "#3985f7",
+
+
+"addthis_icon2_color2": "#1272e8",
+
+
+"addthis_icon2_tootlip": "Chat với chúng tôi qua Zalo",
+
+
+"addthis_icon2_action": "//zalo.me/0966821112",
+
+
+"addthis_icon3_show": true,
+
+
+"addthis_icon3_color1": "#70f3ff",
+
+
+"addthis_icon3_color2": "#00dcf0",
+
+
+"addthis_icon3_tootlip": "Đăng kí thông tin và để lại lời nhắn",
+
+
+"addthis_icon3_title": "Để lại lời nhắn cho chúng tôi",
+
+
+"addthis_icon3_title2": "Đăng kí thông tin thành công",
+
+
+"addthis_icon3_content": "Cảm ơn bạn đã để lại thông tin <br> Chúng tôi sẽ liên hệ với bạn trong thời gian sớm nhất\t",
+
+
+"addthis_icon4_show": true,
+
+
+"addthis_icon4_color1": "#f5ae16",
+
+
+"addthis_icon4_color2": "#d99009",
+
+
+"addthis_icon4_tootlip": "Xem địa chỉ doanh nghiệp",
+
+
+"addthis_icon4_action": "/pages/lien-he",
+
+
+"use_chatbot": true,
+
+
+"code_messenger_mb": "108520260558644",
+
+
+"link_follow_facebook_blog": "/",
+
+
+"link_follow_youtube_blog": "/",
+
+
+"link_follow_pinterest_blog": "/",
+
+
+"link_follow_twitter_blog": "/",
+
+
+"link_follow_instagram_blog": "/",
+
+
+"collection_filter_show": true,
+
+
+"collection_filter_title": "Bộ lọc",
+
+
+"use_vendor_filter": true,
+
+
+"vendor_title": "Thương hiệu",
+
+
+"vendor_limit": "1",
+
+
+"use_color_filter": "1",
+
+
+"color_title": "Màu sắc",
+
+
+"use_color_filter_1": "1",
+
+
+"color_name_new_1": "Đỏ",
+
+
+"color_code_new_1": "#ff0000",
+
+
+"use_color_filter_2": "1",
+
+
+"color_name_new_2": "Vàng",
+
+
+"color_code_new_2": "#ffff05",
+
+
+"use_color_filter_3": "1",
+
+
+"color_name_new_3": "Cam",
+
+
+"color_code_new_3": "#f5b505",
+
+
+"use_color_filter_4": "1",
+
+
+"color_name_new_4": "Xanh dương",
+
+
+"color_code_new_4": "#5100ff",
+
+
+"use_color_filter_5": "1",
+
+
+"color_name_new_5": "Xanh lá",
+
+
+"color_code_new_5": "#3cfa08",
+
+
+"use_color_filter_6": true,
+
+
+"color_name_new_6": "Nâu",
+
+
+"color_code_new_6": "#753a3a",
+
+
+"use_color_filter_7": true,
+
+
+"color_name_new_7": "Xanh",
+
+
+"color_code_new_7": "#267a0b",
+
+
+"use_color_filter_8": false,
+
+
+"color_name_new_8": "Tím",
+
+
+"color_code_new_8": "#b5129a",
+
+
+"use_color_filter_9": "1",
+
+
+"color_name_new_9": "Hồng",
+
+
+"color_code_new_9": "#db999b",
+
+
+"use_color_filter_10": false,
+
+
+"color_name_new_10": "Đen",
+
+
+"color_code_new_10": "#000000",
+
+
+"use_color_filter_11": false,
+
+
+"color_name_new_11": "Đen",
+
+
+"color_code_new_11": "#000000",
+
+
+"use_color_filter_12": false,
+
+
+"color_name_new_12": "Đen",
+
+
+"color_code_new_12": "#000000",
+
+
+"use_color_filter_13": false,
+
+
+"color_name_new_13": "Đen",
+
+
+"color_code_new_13": "#000000",
+
+
+"use_color_filter_14": false,
+
+
+"color_name_new_14": "Đen",
+
+
+"color_code_new_14": "#000000",
+
+
+"use_color_filter_15": false,
+
+
+"color_name_new_15": "Đen",
+
+
+"color_code_new_15": "#000000",
+
+
+"use_color_filter_16": false,
+
+
+"color_name_new_16": "Nâu",
+
+
+"color_code_new_16": "#753a3a",
+
+
+"use_color_filter_17": false,
+
+
+"color_name_new_17": "Xám",
+
+
+"color_code_new_17": "#cccaca",
+
+
+"use_color_filter_18": false,
+
+
+"color_name_new_18": "Tím",
+
+
+"color_code_new_18": "#b5129a",
+
+
+"use_color_filter_19": false,
+
+
+"color_name_new_19": "Hồng",
+
+
+"color_code_new_19": "#db999b",
+
+
+"use_color_filter_20": false,
+
+
+"color_name_new_20": "Đen",
+
+
+"color_code_new_20": "#000000",
+
+
+"use_color_filter_21": false,
+
+
+"color_name_new_21": "Đỏ",
+
+
+"color_code_new_21": "#ff0000",
+
+
+"use_color_filter_22": false,
+
+
+"color_name_new_22": "Vàng",
+
+
+"color_code_new_22": "#ffff05",
+
+
+"use_color_filter_23": false,
+
+
+"color_name_new_23": "Cam",
+
+
+"color_code_new_23": "#f5b505",
+
+
+"use_color_filter_24": false,
+
+
+"color_name_new_24": "Xanh dương",
+
+
+"color_code_new_24": "#5100ff",
+
+
+"use_color_filter_25": false,
+
+
+"color_name_new_25": "Xanh lá",
+
+
+"color_code_new_25": "#3cfa08",
+
+
+"use_color_filter_26": false,
+
+
+"color_name_new_26": "Nâu",
+
+
+"color_code_new_26": "#753a3a",
+
+
+"use_color_filter_27": false,
+
+
+"color_name_new_27": "Xám",
+
+
+"color_code_new_27": "#cccaca",
+
+
+"use_color_filter_28": false,
+
+
+"color_name_new_28": "Tím",
+
+
+"color_code_new_28": "#b5129a",
+
+
+"use_color_filter_29": false,
+
+
+"color_name_new_29": "Hồng",
+
+
+"color_code_new_29": "#db999b",
+
+
+"use_color_filter_30": false,
+
+
+"color_name_new_30": "Đen",
+
+
+"color_code_new_30": "#000000",
+
+
+"use_tag_custom_2": true,
+
+
+"tag_title_custom_2": "Kích thước",
+
+
+"enter_tag_2": "30ml,40ml,50ml,60ml",
+
+
+"use_price_filter": "1",
+
+
+"title_tag_3": "Lọc giá",
+
+
+"1_price_to": "1000000",
+
+
+"2_price_from": "1000000",
+
+
+"2_price_to": "2000000",
+
+
+"3_price_from": "2000000",
+
+
+"3_price_to": "3000000",
+
+
+"4_price_from": "3000000",
+
+
+"4_price_to": "4000000",
+
+
+"5_price_from": "5000000",
+
+
+"btn_bg_addcart_shop": "#ff1b0b",
+
+
+"use_product_style": "style-03",
+
+
+"display_tab_product_1": true,
+
+
+"title_tab_product_1": "Mô tả",
+
+
+"display_tab_product_2": false,
+
+
+"title_tab_product_2": "Chính sách đổi trả",
+
+
+"page_content_tab_2": "chinh-sach-doi-tra",
+
+
+"display_tab_product_3": true,
+
+
+"title_tab_product_3": "Chính sách bảo mật",
+
+
+"page_content_tab_3": "chinh-sach-bao-mat",
+
+
+"shares_facebook_social": true,
+
+
+"productspg_related_products": true,
+
+
+"productspg_related_title": "Sản phẩm liên quan",
+
+
+"productspg_featured_quantity": "8",
+
+
+"productspg_review_products": true,
+
+
+"product_review_title": "Danh mục blog",
+
+
+"hotline_contact_product": "1900.636.099",
+
+
+"product_deliverly_show": true,
+
+
+"product_deliverly_1_show": true,
+
+
+"product_deliverly_1_ico": "https://file.hstatic.net/1000397797/file/delivery-ico1_f26631929e1b41dab022d9960006297c.svg",
+
+
+"product_deliverly_1_text": "Cam kết 100% chính hãng",
+
+
+"product_deliverly_2_show": true,
+
+
+"product_deliverly_2_ico": "https://file.hstatic.net/1000397797/file/delivery-ico2_5ea2de2f279b4dbfa10fcb9b9c448b4d.svg",
+
+
+"product_deliverly_2_text": "Giao hàng dự kiến:\n<br>\n<strong>Thứ 6 - Thứ 4 từ 9h00 - 20h00</strong>",
+
+
+"product_deliverly_3_show": true,
+
+
+"product_deliverly_3_ico": "https://file.hstatic.net/1000397797/file/delivery-ico3_dd589d9c49584441a9ef0c2f9300649f.svg",
+
+
+"product_deliverly_3_text": "Sản phẩm không nhận đổi trả",
+
+
+"header_style_select": "header-3",
+
+
+"header_01_color_text": "#ffffff",
+
+
+"header_01_color_bkg": "#1e2d3b",
+
+
+"header_02_color_text": "#ffffff",
+
+
+"header_02_color_hover_text": "#dea43e",
+
+
+"header_02_color_bkg": "#1e2d3b",
+
+
+"header_03_color_text": "#ffffff",
+
+
+"header_03_color_bkg": "#1e2d3b",
+
+
+"show_product_sharing": true,
+
+
+"product_deliverly_1_icon": "https://file.hstatic.net/1000397797/file/delivery-ico1_f26631929e1b41dab022d9960006297c.svg",
+
+
+"product_deliverly_2_icon": "https://file.hstatic.net/1000397797/file/delivery-ico2_5ea2de2f279b4dbfa10fcb9b9c448b4d.svg",
+
+
+"product_deliverly_3_icon": "https://file.hstatic.net/1000397797/file/delivery-ico3_dd589d9c49584441a9ef0c2f9300649f.svg",
+
+
+"price_title": "Giá tiền",
+
+
+"top_bar_content": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ XÂY DỰNG GAGO",
+
+
+"header_01_top_bar_text": "#ffffff",
+
+
+"header_01_top_bar_bg": "#333333",
+
+
+"header_02_top_bar_text": "#ffffff",
+
+
+"header_02_top_bar_bg": "#333333",
+
+
+"header_03_top_bar_text": "#ffffff",
+
+
+"header_03_top_bar_bg": "#333333",
+
+
+"banner_page_href": "/collections/all",
+
+
+"banner_image_page": "https://file.hstatic.net/1000088429/file/banner-img-page_8c6758378b3e438db137be4e08a0d7a9.jpg",
+
+
+"show_banner_image_page": true,
+
+
+"show_social_page_contact": false,
+
+
+"popup_contact_show": true,
+
+
+"popup_contact_select": "popupForm",
+
+
+"popup_contact_time": "5",
+
+
+"popup_contact_banner": "https://file.hstatic.net/1000088429/file/popup-banner-img_694e227666ff46a6a922dc6dfcb4e967.jpg",
+
+
+"popup_contact_alt": "Các ưu đãi của chúng tôi",
+
+
+"popup_contact_link": "/collections/all",
+
+
+"popup_contact_bkg": "https://file.hstatic.net/1000088429/file/popup-banner-img_694e227666ff46a6a922dc6dfcb4e967.jpg",
+
+
+"popup_contact_title": "Tư vấn chi tiết",
+
+
+"popup_contact_content": "GAGO sẽ tư vấn và khảo sát miễn phí cho bạn!",
+
+
+"popup_contact_description_1": "",
+
+
+"popup_contact_description_2": "",
+
+
+"popup_contact_description_3": "",
+
+
+"use_collection_products_two": true,
+
+
+"heading_collection_home_two": "Sản phẩm khuyến mãi",
+
+
+"description_collection_home_two": "Cung cấp các sẩn phẩm khuyến mãi mới nhât",
+
+
+"collection_two": "onsale",
+
+
+"collection_home_two": "onsale",
+
+
+"slideshow_1.jpg": "",
+
+
+"slideshow_1_mb.jpg": "",
+
+
+"slideshow_2.jpg": "",
+
+
+"slideshow_2_mb.jpg": "",
+
+
+"slideshow_3.jpg": "",
+
+
+"slideshow_3_mb.jpg": "",
+
+
+"slideshow_4.jpg": "",
+
+
+"slideshow_4_mb.jpg": "",
+
+
+"img_banner_center.jpg": "",
+
+
+"logo_bct.jpg": "",
+
+
+"banner_image_collection.jpg": "",
+
+
+"product_deliverly_1_icon.jpg": "",
+
+
+"product_deliverly_2_icon.jpg": "https://file.hstatic.net/1000088429/file/icon-shipped-devc_731f3c74261c40d6ac6c1af5c44e4c77.png",
+
+
+"product_deliverly_3_icon.jpg": "",
+
+
+"backgound_image_blog.jpg": "",
+
+
+"banner_image_page.jpg": "",
+
+
+"logo.png": "",
+
+
+"favicon.png": "",
+
+
+"share_fb_home.png": "",
+
+
+"popup_contact_banner.jpg": "",
+
+
+"popup_contact_bkg.jpg": "",
+
+
+"product_deliverly_1_ico.png": "",
+
+
+"product_deliverly_2_ico.png": "",
+
+
+"product_deliverly_3_ico.png": "",
+
+
+"product_deliverly_1_icons.png": "",
+
+
+"product_deliverly_2_icons.png": "",
+
+
+"product_deliverly_3_icons.png": "",
+
+
+"use_collection_one_products": true,
+
+
+"use_collection_two_products": true,
+
+
+"banner_blog_home_heading": "Tin tức",
+
+
+"banner_blog_home_description": "Cập nhập những tin tức mới nhất ",
+
+
+"banner_blog_home": "news",
+
+
+"banner_center_home_title": "LÃNH ĐẠO VỀ CHẤT LƯỢNG XÂY DỰNG VÀ HẠ TẦNG",
+
+
+"banner_center_home_desc": "Kem khoáng Deadsea Multi-Vitamin kem SPF-20 khoáng chất (Sức khỏe & Làm đẹp) bao gồm một phức hợp các vitamin C và  kết hợp với dầu hoa anh thảo, cây hắc mai biển, trà xanh, lô hội, cũng như các bộ lọc tia UVA và UVB.",
+
+
+"banner_center_home_button": "Xem ngay",
+
+
+"banner_center_home_button_link": "/collections/all",
+
+
+"banner_center_home_image.jpg": "",
+
+
+"show_banner_image_blog": true,
+
+
+"banner_image_blog.jpg": "",
+
+
+"banner_image_blog_alt": "Tin tức mới nhất",
+
+
+"page_contact_description": "Liên hệ với GAGO để được tư vấn và khảo sát miễn phí!",
+
+
+"page_contact_phone": "Số điện thoại <br> 0966821112",
+
+
+"page_contact_address": "179 A, Đ. Võ Chí Công, Phường Phú Hữu, Quận 2, Hồ Chí Minh, Việt Nam",
+
+
+"page_contact_email": "Email <br> kinhdoanh.gago@gmail.com",
+
+
+"page_contact_time": "Thứ 2 đến Thứ 6 từ 8h30 đến 18h; Thứ 7 và Chủ nhật từ 8h00 đến 17h00",
+
+
+"page_menu_title": "Danh mục trang",
+
+
+"about_style_selected": "about_style_3",
+
+
+"about02_banner_show": true,
+
+
+"about02_banner_bkg.jpg": "",
+
+
+"about02_banner_txtcolor": "#333333",
+
+
+"about02_infor_show": true,
+
+
+"about02_infor_title": "Constrex Constructions",
+
+
+"about02_infor_desc": "Công trình của công ty thực hiện trên khắp cả nước luôn là những công trình nổi bật, phức tạp, đòi hỏi công nghệ xây dựng cập nhật nhất hiện nay.",
+
+
+"about02_infor_1_show": true,
+
+
+"about02_infor_1_ico.png": "",
+
+
+"about02_infor_1_text": "Trách nhiệm",
+
+
+"about02_infor_1_desc": "Cam kết sản phẩm, dịch vụ với chất lượng tốt nhất, tuân thủ chặt chẽ các luật định, quy định và tiêu chuẩn áp dụng\n",
+
+
+"about02_infor_2_show": true,
+
+
+"about02_infor_2_ico.png": "",
+
+
+"about02_infor_2_text": "Chuyên nghiệp",
+
+
+"about02_infor_2_desc": "Thiết lập và Coi trọng các quy trình, quy chuẩn của hệ thống.",
+
+
+"about02_infor_3_show": true,
+
+
+"about02_infor_3_ico.png": "",
+
+
+"about02_infor_3_text": "Sáng tạo",
+
+
+"about02_infor_3_desc": "Kiên trì và bền bỉ tìm ra các giải pháp sáng tạo và linh hoạt để đạt được mục tiêu đề ra.",
+
+
+"about02_team_show": true,
+
+
+"about02_team_title": "Đội ngũ nhân viên",
+
+
+"about02_team_desc": "Chúng tôi tạo dựng môi trường làm việc thân thiện cho nhân viên, các cấp quản lý luôn lắng nghe, thấu hiểu, hỗ trợ cho nhân viên mình có thể phát huy mọi tiềm năng .",
+
+
+"about02_team_1_show": true,
+
+
+"about02_team_1_img.jpg": "",
+
+
+"about02_team_1_name": "Tổng thầu xây dựng",
+
+
+"about02_team_1_postion": "Một nhà thầu có năng lực quản lý, thi công nhiều dự án tầm cỡ khu vực. Một nhà thầu được không ít chủ đầu tư tin yêu và giao phó, không ai khác chính là Constrex Constructinons.\n\n",
+
+
+"about02_team_2_show": true,
+
+
+"about02_team_2_img.jpg": "",
+
+
+"about02_team_2_name": "Đầu tư bất động sản",
+
+
+"about02_team_2_postion": "Một chủ đầu tư bất động sản với năng lực sẵn có của một nhà tổng thầu chuyên nghiệp. Những dự án “vàng” đã khẳng định hướng phát triển đúng đắn của Constrex Constructions.",
+
+
+"about02_team_3_show": true,
+
+
+"about02_team_3_img.jpg": "",
+
+
+"about02_team_3_name": "Tư vấn thiết kế",
+
+
+"about02_team_3_postion": "Đội ngũ chuyên gia có tâm, có tầm mang đến sự tư vấn tỉ mỉ nhất. Khách hàng sẽ có được thiết kế tối ưu về mỹ thuật, kỹ thuật cũng như về hiệu quả kinh tế.",
+
+
+"about02_team_4_show": true,
+
+
+"about02_team_4_img.jpg": "",
+
+
+"about02_team_4_name": "Vật liệu xây dựng",
+
+
+"about02_team_4_postion": "Đi tiên phong trong việc phát triển công nghệ mới. Những vật liệu tiên tiến được Constrex Constructions sản xuất được sử dụng trong nhiều công trình lớn hiện nay",
+
+
+"about02_services_show": true,
+
+
+"about02_services_title": "Tại sao chọn chúng tôi",
+
+
+"about02_services_desc": "Vì sứ mệnh tạo nên những giá trị thương hiệu, chúng tôi đã, đang và sẽ luôn nỗ lực hết mình vì sự phát triển – khẳng định thương hiệu Việt, mang lại những giá trị lâu dài cho doanh nghiệp.",
+
+
+"about02_services_1_show": true,
+
+
+"about02_services_1_ico.png": "",
+
+
+"about02_services_1_text": "Giá trị cốt lõi",
+
+
+"about02_services_1_desc": "Với cốt lõi luôn xem khách hàng là bạn hàng. Chúng tôi mong muốn đem đến cho các khách hàng, đối tác của mình những sản phẩm, dịch vụ với chất lượng vượt trội.",
+
+
+"about02_services_2_show": true,
+
+
+"about02_services_2_ico.png": "",
+
+
+"about02_services_2_text": "Tầm nhìn và Sứ mệnh",
+
+
+"about02_services_2_desc": "Với phương châm “Chất lượng thật - Giá trị thật”, chúng tôi luôn nỗ lực không ngừng nhằm nâng cao chất lượng dịch vụ để khách hàng được hưởng các dịch vụ tốt nhất",
+
+
+"about02_services_3_show": true,
+
+
+"about02_services_3_ico.png": "",
+
+
+"about02_services_3_text": "Thế mạnh của chúng tôi?",
+
+
+"about02_services_3_desc": "Cam kết đem lại giá trị thực sự cho khách hàng ",
+
+
+"about02_services_4_show": true,
+
+
+"about02_services_4_ico.png": "",
+
+
+"about02_services_4_text": "Hỗ trợ khách hàng 24/7",
+
+
+"about02_services_4_desc": "Trong trường hợp Quý Khách hàng có ý kiến đóng góp/khiếu nại liên quan đến chất lượng sản phẩm, Quý Khách hàng vui lòng liên hệ đường dây chăm sóc khách hàng của chúng tôi.",
+
+
+"about02_services_5_show": true,
+
+
+"about02_services_5_ico.png": "",
+
+
+"about02_services_5_text": "Đổi trả, hoàn tiền",
+
+
+"about02_services_5_desc": "Nếu nhận được sản phẩm bị lỗi ngoại quan (có dấu hiệu bị trầy xước, hư hỏng bên ngoài, bể vỡ ) , quý khách vui lòng liên hệ trong vòng 48h kể từ khi nhận hàng thành công.",
+
+
+"about02_services_6_show": true,
+
+
+"about02_services_6_ico.png": "",
+
+
+"about02_services_6_text": "Chính sách bảo mật",
+
+
+"about02_services_6_desc": "Chúng tôi coi trọng việc bảo mật thông tin và sử dụng các biện pháp tốt nhất để bảo vệ thông tin cũng như việc thanh toán của khách hàng.",
+
+
+"about03_banner_show": true,
+
+
+"about03_banner_bkg.jpg": "",
+
+
+"about03_banner_txtcolor": "#333333",
+
+
+"about03_infor_show": true,
+
+
+"about03_infor_title": "Selenia - Cửa hàng online",
+
+
+"about03_infor_desc": "Selenia  tự hào là một trong những chuỗi cửa hàng mỹ phẩm lớn và đáng tin cậy nhất tại Sài Gòn, nơi có thể thỏa mãn niềm đam mê trong cuộc chơi phấn son của hàng triệu tín đồ yêu shopping từ Nam ra Bắc.",
+
+
+"about03_infor_1_show": true,
+
+
+"about03_infor_1_ico.png": "",
+
+
+"about03_infor_1_text": "Chất lượng thật - Giá trị thật",
+
+
+"about03_infor_1_desc": "Số lượng sản phẩm và dịch vụ tốt nhất với chủng loại đa dạng, phong phú sẽ đáp ứng tất cả nhu cầu mua sắm của bạn.",
+
+
+"about03_infor_2_show": true,
+
+
+"about03_infor_2_ico.png": "",
+
+
+"about03_infor_2_text": "Tích điểm đếm 10% hóa đơn",
+
+
+"about03_infor_2_desc": "Tất cả các khách hàng đã mua sắm tại Eva Cosmetic có tổng hóa đơn mua sắm tích lũy từ 1000 điểm sẽ được một phần quà giá trị tương đương.",
+
+
+"about03_infor_3_show": true,
+
+
+"about03_infor_3_ico.png": "",
+
+
+"about03_infor_3_text": "Hỗ trợ giao hàng toàn quốc",
+
+
+"about03_infor_3_desc": "Miễn phí vận chuyển nội thành thành phố Hồ Chí Minh cho các đơn hàng từ 90.000đ trở lên. Các đơn hàng dưới 90.000đ bạn chỉ mất 10.000đ phí vận chuyển.",
+
+
+"about03_team_show": true,
+
+
+"about03_team_1_show": true,
+
+
+"about03_team_1_img.jpg": "",
+
+
+"about03_team_1_name": "Mỹ phẩm chăm sóc da ",
+
+
+"about03_team_1_postion": "Có chiết xuất hoàn toàn từ thiên nhiên với nguyên liệu được tuyển chọn từ các vùng nguyên liệu của chúng tôi. Được trồng và chăm sóc theo đúng quy trình để đảm bảo nguồn nguyên liệu giữ được phẩm chất tốt nhất và dược tính cao nhất. Đảm bảo được chất lượng khi sản xuất là đồng nhất.",
+
+
+"about03_team_2_show": true,
+
+
+"about03_team_2_img.jpg": "",
+
+
+"about03_team_2_name": "Chỉ tiêu sản phẩm của chúng tôi",
+
+
+"about03_team_2_postion": "Bất cứ sản phẩm nào không đạt được tiêu chuẩn sẽ được loại bỏ khỏi dây chuyền và tiêu hủy lập tức. Với dây chuyền công nghệ hiện đại cùng hệ thông quản lý thông minh đem lại sản phẩm hoàn thiện đồng nhất đảm bảo chất lượng đưa tới tay người tiêu dùng.",
+
+
+"about03_team_3_show": true,
+
+
+"about03_team_3_img.jpg": "",
+
+
+"about03_team_3_name": "Sản phẩm được sản xuất 100% từ thiên nhiên",
+
+
+"about03_team_3_postion": "Tất cả sản phẩm của chúng tôi đều được đảm bảo thích ứng tốt với da người Việt Nam, không gây các tác dụng phụ hay ảnh hưởng đến sức khỏe khi sử dụng lâu dài. Mọi tác động đến sức khỏe có nguyên nhân từ sản phẩm của chúng tôi đều được công ty chịu hoàn toàn trách nhiệm.",
+
+
+"about03_team_4_show": true,
+
+
+"about03_team_4_img.jpg": "",
+
+
+"about03_team_4_name": "Đón hè như ý, chăm da hết ý",
+
+
+"about03_team_4_postion": "Mùa hè là thời điểm tạo điều kiện cho mụn sinh sôi nảy nở, đặc biệt là với những làn da dầu, nhiều mụn. Những tia nắng gay gắt có thể sẽ góp phần tàn phá làn da vốn đã bị tổn thương trước đó nếu bạn không biết cách chăm sóc da mặt đúng cách. Vì vậy việc chăm sóc da đúng cách vào mùa hè nắng nóng là cực kỳ quan trọng.",
+
+
+"about03_services_show": true,
+
+
+"about03_services_title": "Tại sao chọn chúng tôi",
+
+
+"about03_services_desc": "Vì sứ mệnh tạo nên những giá trị thương hiệu, chúng tôi đã, đang và sẽ luôn nỗ lực hết mình vì sự phát triển – khẳng định thương hiệu Việt, mang lại những giá trị lâu dài cho doanh nghiệp.\n\n",
+
+
+"about03_services_1_show": true,
+
+
+"about03_services_1_ico.png": "",
+
+
+"about03_services_1_text": "Trách nhiệm",
+
+
+"about03_services_1_desc": "Cam kết sản phẩm, dịch vụ với chất lượng tốt nhất, tuân thủ chặt chẽ các luật định, quy định và tiêu chuẩn áp dụng",
+
+
+"about03_services_2_show": true,
+
+
+"about03_services_2_ico.png": "",
+
+
+"about03_services_2_text": "Chuyên nghiệp",
+
+
+"about03_services_2_desc": "Thiết lập và Coi trọng các quy trình, quy chuẩn của hệ thống.",
+
+
+"about03_services_3_show": true,
+
+
+"about03_services_3_ico.png": "",
+
+
+"about03_services_3_text": "Sáng tạo",
+
+
+"about03_services_3_desc": "Kiên trì và bền bỉ tìm ra các giải pháp sáng tạo và linh hoạt để đạt được mục tiêu đề ra.",
+
+
+"about03_services_4_show": true,
+
+
+"about03_services_4_ico.png": "",
+
+
+"about03_services_4_text": "Hỗ trợ khách hàng 24/7",
+
+
+"about03_services_4_desc": "Trong trường hợp Quý Khách hàng có ý kiến đóng góp/khiếu nại liên quan đến chất lượng sản phẩm, Quý Khách hàng vui lòng liên hệ đường dây chăm sóc khách hàng của chúng tôi.",
+
+
+"about03_services_5_show": true,
+
+
+"about03_services_5_ico.png": "",
+
+
+"about03_services_5_text": "Đổi trả, hoàn tiền",
+
+
+"about03_services_5_desc": "Nếu nhận được sản phẩm bị lỗi ngoại quan (có dấu hiệu bị trầy xước, hư hỏng bên ngoài, bể vỡ ) , quý khách vui lòng liên hệ trong vòng 48h kể từ khi nhận hàng thành công.",
+
+
+"about03_services_6_show": true,
+
+
+"about03_services_6_ico.png": "",
+
+
+"about03_services_6_text": "Chính sách bảo mật",
+
+
+"about03_services_6_desc": "Chúng tôi coi trọng việc bảo mật thông tin và sử dụng các biện pháp tốt nhất để bảo vệ thông tin cũng như việc thanh toán của khách hàng.",
+
+
+"about02_infor_1_icon.png": "",
+
+
+"about02_infor_2_icon.png": "",
+
+
+"about02_infor_3_icon.png": "",
+
+
+"about02_services_1_icon.png": "",
+
+
+"about02_services_2_icon.png": "",
+
+
+"about02_services_3_icon.png": "",
+
+
+"about02_services_4_icon.png": "",
+
+
+"about02_services_5_icon.png": "",
+
+
+"about02_services_6_icon.png": "",
+
+
+"about03_infor_1_icon.png": "",
+
+
+"about03_infor_2_icon.png": "",
+
+
+"about03_infor_3_icon.png": "",
+
+
+"about03_services_1_icon.png": "",
+
+
+"about03_services_2_icon.png": "",
+
+
+"about03_services_3_icon.png": "",
+
+
+"about03_services_4_icon.png": "",
+
+
+"about03_services_5_icon.png": "",
+
+
+"about03_services_6_icon.png": "",
+
+
+"about02_services_4_ico": "",
+
+
+"about02_services_5_ico": "",
+
+
+"about02_services_6_ico": "",
+
+
+"bg_banner_team_about": "#ffffff",
+
+
+"border_banner_team_about": "#f5f5f5",
+
+
+"bg_banner_services_about": "#ffffff",
+
+
+"border_banner_services_about": "#f5f5f5",
+
+
+"bg_banner_services_about_3": "#ffffff",
+
+
+"border_banner_services_about_3": "#f5f5f5",
+
+
+"product_viewed_show": true,
+
+
+"product_viewed_title": "Sản phẩm đã xem",
+
+
+"use_collection_style": "collection_style_02",
+
+
+"show_slider_home_banner": true,
+
+
+"footer_bg_color": "#383838",
+
+
+"footer_border_color": "#5b5b5b",
+
+
+"footer_title_color": "#ffffff",
+
+
+"footer_text_color": "#aeaeae",
+
+
+"footer_bg_color_copyright": "#ffffff",
+
+
+"footer_text_color_copyright": "#000000",
+
+
+"show_footer5": true,
+
+
+"footer5_title": "Danh mục",
+
+
+"footer_link2_menu": "left",
+
+
+"services_home": true,
+
+
+"services_home_heading": "BÁO GIÁ DỊCH VỤ",
+
+
+"services_home_1": false,
+
+
+"services_home_image_1.jpg": "",
+
+
+"services_home_title_1": "Xây dựng phần thô",
+
+
+"services_home_desc_1": "Giai đoạn đầu tiên trong quá trình xây dựng bao gồm việc hoàn thiện các hạng mục cấu trúc chính như móng, khung, tường, mái, và hệ thống cơ điện cơ bản (điện, nước,...",
+
+
+"services_home_link_1": "collections/all",
+
+
+"services_home_2": false,
+
+
+"services_home_image_2.jpg": "",
+
+
+"services_home_title_2": "Hoàn thiện nhà cơ bản",
+
+
+"services_home_desc_2": "Giai đoạn thứ hai sau khi hoàn thành phần kết cấu chính (phần thô), tập trung vào việc trang trí và lắp đặt các hạng mục giúp ngôi nhà hoàn chỉnh  bao gồm cán nền, láng nền, ốp lát gạch, sơn bả tường, lắp đặt hệ thống kỹ thuật điện, cấp thoát nước,…",
+
+
+"services_home_link_2": "collections/all",
+
+
+"services_home_3": false,
+
+
+"services_home_image_3.jpg": "",
+
+
+"services_home_title_3": "Hoàn thiện nội thất",
+
+
+"services_home_desc_3": "Giai đoạn cuối cùng của công trình xây dựng, bao gồm quá trình thi công, lắp đặt, bố trí các đồ nội thất bên trong một công trình xây dựng,....",
+
+
+"services_home_link_3": "collections/all",
+
+
+"services_home_1_show": true,
+
+
+"services_home_2_show": true,
+
+
+"services_home_3_show": true,
+
+
+"display_banner_center_home_show": true,
+
+
+"services_home_show": true,
+
+
+"about_us_home_show": true,
+
+
+"banner_about_us_image.jpg": "",
+
+
+"about_us_home_title": "Xây dựng Gago ",
+
+
+"about_us_home_link": "",
+
+
+"home_about_page": "trang-chu-ve-chung-toi",
+
+
+"about-txt11": "2023",
+
+
+"about-txt12": "Năm thành lập",
+
+
+"about-txt21": "206",
+
+
+"about-txt22": "Dự án đã hoàn thành",
+
+
+"about-txt31": "870",
+
+
+"about-txt32": "Nhà thầu được chỉ định",
+
+
+"about-txt41": "26",
+
+
+"about-txt42": "Giải thưởng giành được",
+
+
+"about_txt11": "100%",
+
+
+"about_txt12": "Miễn phí thiết kế",
+
+
+"about_txt21": "10+",
+
+
+"about_txt22": "Năm kinh nghiệm",
+
+
+"about_txt31": "200+",
+
+
+"about_txt32": "Dự án xây dựng",
+
+
+"about_txt41": "100+",
+
+
+"about_txt42": "Đúng tiến độ",
+
+
+"collection_product_home_title": "CÔNG TRÌNH TIÊU BIỂU",
+
+
+"collection_product_home_show": true,
+
+
+"collection_product_home_link": "",
+
+
+"collection_one": "hot-products",
+
+
+"collection_one_limit": "12",
+
+
+"client_home_show": false,
+
+
+"client_home_title": "KHÁCH HÀNG",
+
+
+"contact_home_show": true,
+
+
+"contact_home_title": "Thông tin liên hệ",
+
+
+"contact_home_address": "179 A, Đ. Võ Chí Công, Phường Phú Hữu,Thành phố Thủ Đức, Hồ Chí Minh, Việt Nam",
+
+
+"contact_home_email": "kinhdoanh.gago@gmail.com",
+
+
+"contact_home_phone": "0966821112",
+
+
+"contact_home_time": "Thứ 2 đến Thứ 7 từ 8h đến 17h",
+
+
+"contact_home_icon1": "<svg viewBox=\"0 0 103 41\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> <g clip-path=\"url(#brand-vsmart-clip0)\"> <path d=\"M7.83727 30.551C8.83979 32.246 9.75963 34.4061 10.2764 36.3181C10.5348 37.2793 10.6898 38.1785 10.6898 38.9226C10.6898 39.6254 10.6278 40.3179 10.5244 41L14.0901 35.3156C14.3898 34.8919 14.6482 34.4784 14.8859 34.0547L16.7463 31.0885C20.436 25.2904 16.4776 18.6758 16.0125 17.942C16.0125 17.942 10.3074 8.49559 10.2867 8.46458C9.40823 7.02798 8.78811 5.73607 8.36437 4.57852C7.74425 2.85253 8.168 1.67431 8.6951 0.940509C9.24286 0.289387 9.72862 0 9.72862 0C6.21463 0.857827 5.48083 4.15478 5.48083 4.15478C3.98221 8.39224 6.52469 12.9914 7.08279 13.9113L8.57107 16.2057L11.8163 21.2493C11.9507 21.4767 12.0851 21.7247 12.2298 22.0245C13.0876 23.4817 13.532 25.1457 13.532 26.8407C13.532 27.7709 13.3976 28.701 13.1289 29.6002L12.6225 31.2745C12.6225 31.2745 12.5605 30.8611 12.4985 30.4167C12.4365 29.8379 12.3434 29.2591 12.2091 28.6804C12.0644 28.0602 11.8577 27.4608 11.5993 26.8717C11.5786 26.82 11.558 26.7787 11.5373 26.727C11.496 26.634 11.4546 26.5513 11.4133 26.4583C11.3616 26.3549 11.3099 26.2516 11.2479 26.1482C11.2272 26.1069 11.2066 26.0655 11.1756 26.0242C11.1032 25.9002 11.0205 25.7658 10.9482 25.6418L5.6772 17.2909C5.59452 17.1669 5.05708 16.278 5.05708 16.278C3.72383 14.025 3.05204 12.0819 2.74198 10.511C2.60762 9.8185 2.69031 9.10537 3.03137 8.48525C3.11405 8.31989 3.1864 8.23721 3.1864 8.23721C1.49141 9.4361 0.93331 10.759 0.93331 10.759C0.871298 10.8727 0.809287 10.9864 0.75761 11.1104C-1.35078 15.5339 1.7498 20.7532 2.32857 21.7351C2.35958 21.7971 6.72106 28.67 7.83727 30.551Z\" fill=\"#DA5545\"></path> <path d=\"M21.4571 27.5435L21.6328 27.2644L22.6043 25.7555L23.3381 24.6083C24.8677 21.9211 24.8367 19.7921 23.3691 17.725L21.9842 15.782C21.9842 15.782 20.6509 14.0146 20.2995 13.0741C19.8861 11.9166 19.9068 11.1208 20.1238 10.573C20.1342 10.5317 20.1548 10.5007 20.1755 10.4696C20.1858 10.449 20.1962 10.4283 20.1962 10.4283C20.6716 9.47746 21.7568 9.39478 21.7568 9.39478C20.0618 8.79533 17.5193 9.38444 16.8475 11.7926C16.0724 14.5521 17.0336 16.7225 18.8009 19.3166L19.8964 20.8876C20.0308 21.0943 20.1342 21.301 20.2272 21.5284C21.8705 25.4144 18.4288 32.246 18.4288 32.246L18.5012 32.1427C18.5115 32.1324 18.5115 32.122 18.5218 32.1014L18.5942 31.998C18.6252 31.9463 18.6665 31.874 18.7182 31.812L18.9663 31.4192C18.9973 31.3675 19.0283 31.3159 19.0696 31.2642L19.1523 31.1402C19.1833 31.0885 19.2143 31.0472 19.2453 30.9955L19.4003 30.7474C19.4624 30.6441 19.5347 30.5407 19.6071 30.4374L20.3202 29.3418L20.3615 29.2798L21.2917 27.8329C21.3434 27.7192 21.3951 27.6262 21.4571 27.5435Z\" fill=\"#DA5545\"></path> <path d=\"M51.5224 30.768C52.0081 30.9954 52.5352 31.0988 53.083 31.0988C53.6721 31.0988 54.1785 31.0264 54.5816 30.8921C54.9847 30.7474 55.3361 30.5717 55.6048 30.3546C55.8735 30.1376 56.0906 29.8999 56.2353 29.6622C56.38 29.4141 56.4833 29.1868 56.5557 28.9594C56.628 28.7423 56.6693 28.546 56.6797 28.3909C56.7004 28.1739 56.7004 28.1326 56.7004 28.1326C56.7004 27.7088 56.6383 27.3367 56.5143 27.0267C56.3903 26.7166 56.2249 26.4582 56.0389 26.2412L56.0286 26.2309C55.8425 26.0138 55.6255 25.8485 55.3878 25.7244C55.1604 25.6004 54.9227 25.5074 54.7056 25.4247C54.4886 25.3524 54.2819 25.3007 54.1062 25.2697C53.9305 25.249 53.8168 25.2283 53.7548 25.218C53.4757 25.1663 53.238 25.1147 53.0107 25.0837C52.7936 25.0423 52.6179 24.9906 52.4732 24.9183C52.3285 24.8459 52.2252 24.7529 52.1425 24.6186C52.0598 24.4945 52.0185 24.3085 52.0185 24.0708C52.0185 23.7504 52.1528 23.492 52.4112 23.3163C52.6799 23.1303 53.052 23.0373 53.5378 23.0373C53.7755 23.0476 53.9925 23.0683 54.1992 23.1096C54.3749 23.151 54.5506 23.213 54.716 23.306C54.8813 23.3887 55.0054 23.5024 55.0984 23.6574L55.1397 23.7297L56.628 22.6135L56.5763 22.5515C56.2249 22.1588 55.8012 21.8487 55.3051 21.6213C54.809 21.394 54.2819 21.2803 53.7341 21.2803C53.145 21.2803 52.6386 21.3423 52.2355 21.4766C51.8324 21.611 51.481 21.7764 51.2123 21.9727C50.9436 22.1691 50.7266 22.3965 50.5819 22.6342C50.4372 22.8719 50.3235 23.0993 50.2511 23.2956C50.1788 23.5024 50.1374 23.6781 50.1271 23.8227C50.1064 23.9984 50.1064 24.0605 50.1064 24.0708C50.1064 24.4429 50.1685 24.7839 50.2821 25.0526C50.3958 25.3317 50.5509 25.5694 50.7266 25.7658C50.9023 25.9621 51.109 26.1275 51.326 26.2619C51.543 26.3859 51.7601 26.4892 51.9565 26.5719C52.1528 26.6546 52.3389 26.7063 52.5146 26.7476C52.7316 26.7993 52.8246 26.8096 52.8556 26.8096C53.1243 26.8613 53.3724 26.913 53.6101 26.9647C53.8375 27.0163 54.0442 27.0887 54.2095 27.192C54.3852 27.2851 54.5093 27.3988 54.6126 27.5538C54.716 27.6985 54.7573 27.8948 54.7573 28.1222C54.7573 28.4426 54.6333 28.7217 54.3646 28.9594C54.0959 29.1971 53.7238 29.3211 53.238 29.3211C52.9797 29.3211 52.7419 29.2901 52.5559 29.2281C52.3699 29.1661 52.2045 29.0937 52.0805 29.0214C51.9565 28.949 51.8634 28.8767 51.8014 28.8147L51.6464 28.6597L50.1891 29.7655L50.2408 29.8275C50.6129 30.2409 51.0366 30.551 51.5224 30.768Z\" fill=\"#333333\"></path> <path d=\"M68.0071 24.9078V29.817L69.8158 31.202V21.1768L64.7515 25.0215L59.6769 21.1768V31.202L61.4959 29.817V24.9078L64.7412 27.3676L68.0071 24.9078Z\" fill=\"#333333\"></path> <path d=\"M47.7086 16.3608L42.479 27.2955L37.2287 16.3608H34.9136L42.479 31.471L50.0237 16.3608H47.7086Z\" fill=\"#333333\"></path> <path d=\"M102.889 21.3008H94.4343V23.0474H97.7726V31.1089H99.5813V23.0474H102.889V21.3008Z\" fill=\"#333333\"></path> <path d=\"M76.9678 25.1356L78.4664 28.2155H75.4692L76.9678 25.1356ZM79.2312 29.7761L79.8823 31.1094H82.0734L76.9678 21.1875L71.8828 31.1094H74.0739L74.725 29.7761H79.2312Z\" fill=\"#333333\"></path> <path d=\"M86.1662 25.404V23.0579H89.7938C89.9902 23.0682 90.1556 23.1095 90.3106 23.2026C90.4346 23.2749 90.5586 23.3886 90.662 23.5436C90.7653 23.6986 90.817 23.926 90.817 24.2154C90.817 24.5151 90.7653 24.7425 90.662 24.9079C90.5483 25.0732 90.4346 25.1869 90.3003 25.2593C90.1556 25.342 89.9902 25.3936 89.8042 25.404H86.2902H86.1662ZM90.8584 31.109H92.8737L90.6517 27.1506L90.7964 27.0989C90.8377 27.0886 90.8894 27.0679 90.9514 27.0473H90.9617C91.1788 26.9646 91.4165 26.8199 91.6645 26.6029C91.9126 26.3858 92.1399 26.0861 92.3363 25.7037C92.5327 25.3213 92.636 24.8252 92.636 24.2361C92.636 23.8743 92.5947 23.5436 92.512 23.2646C92.4293 22.9855 92.326 22.7478 92.1916 22.5411C92.0676 22.3344 91.9022 22.1587 91.7369 22.0243C91.5612 21.89 91.3958 21.766 91.2201 21.6626C90.8067 21.4456 90.3313 21.3215 89.8042 21.2905H84.3575V31.109H86.1662V27.1713H88.6569L90.8584 31.109Z\" fill=\"#333333\"></path> </g> <defs> <clipPath id=\"brand-vsmart-clip0\"> <rect width=\"102.867\" height=\"41\" fill=\"white\" transform=\"translate(0.0217285)\"></rect> </clipPath> </defs> </svg>",
+
+
+"contact_home_icon2": "",
+
+
+"contact_home_icon3": "",
+
+
+"contact_home_icon4": "",
+
+
+"contact_home_icon5": "",
+
+
+"client_home_icon1": "<svg viewBox=\"0 0 103 41\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> <g clip-path=\"url(#brand-vsmart-clip0)\"> <path d=\"M7.83727 30.551C8.83979 32.246 9.75963 34.4061 10.2764 36.3181C10.5348 37.2793 10.6898 38.1785 10.6898 38.9226C10.6898 39.6254 10.6278 40.3179 10.5244 41L14.0901 35.3156C14.3898 34.8919 14.6482 34.4784 14.8859 34.0547L16.7463 31.0885C20.436 25.2904 16.4776 18.6758 16.0125 17.942C16.0125 17.942 10.3074 8.49559 10.2867 8.46458C9.40823 7.02798 8.78811 5.73607 8.36437 4.57852C7.74425 2.85253 8.168 1.67431 8.6951 0.940509C9.24286 0.289387 9.72862 0 9.72862 0C6.21463 0.857827 5.48083 4.15478 5.48083 4.15478C3.98221 8.39224 6.52469 12.9914 7.08279 13.9113L8.57107 16.2057L11.8163 21.2493C11.9507 21.4767 12.0851 21.7247 12.2298 22.0245C13.0876 23.4817 13.532 25.1457 13.532 26.8407C13.532 27.7709 13.3976 28.701 13.1289 29.6002L12.6225 31.2745C12.6225 31.2745 12.5605 30.8611 12.4985 30.4167C12.4365 29.8379 12.3434 29.2591 12.2091 28.6804C12.0644 28.0602 11.8577 27.4608 11.5993 26.8717C11.5786 26.82 11.558 26.7787 11.5373 26.727C11.496 26.634 11.4546 26.5513 11.4133 26.4583C11.3616 26.3549 11.3099 26.2516 11.2479 26.1482C11.2272 26.1069 11.2066 26.0655 11.1756 26.0242C11.1032 25.9002 11.0205 25.7658 10.9482 25.6418L5.6772 17.2909C5.59452 17.1669 5.05708 16.278 5.05708 16.278C3.72383 14.025 3.05204 12.0819 2.74198 10.511C2.60762 9.8185 2.69031 9.10537 3.03137 8.48525C3.11405 8.31989 3.1864 8.23721 3.1864 8.23721C1.49141 9.4361 0.93331 10.759 0.93331 10.759C0.871298 10.8727 0.809287 10.9864 0.75761 11.1104C-1.35078 15.5339 1.7498 20.7532 2.32857 21.7351C2.35958 21.7971 6.72106 28.67 7.83727 30.551Z\" fill=\"#DA5545\"></path> <path d=\"M21.4571 27.5435L21.6328 27.2644L22.6043 25.7555L23.3381 24.6083C24.8677 21.9211 24.8367 19.7921 23.3691 17.725L21.9842 15.782C21.9842 15.782 20.6509 14.0146 20.2995 13.0741C19.8861 11.9166 19.9068 11.1208 20.1238 10.573C20.1342 10.5317 20.1548 10.5007 20.1755 10.4696C20.1858 10.449 20.1962 10.4283 20.1962 10.4283C20.6716 9.47746 21.7568 9.39478 21.7568 9.39478C20.0618 8.79533 17.5193 9.38444 16.8475 11.7926C16.0724 14.5521 17.0336 16.7225 18.8009 19.3166L19.8964 20.8876C20.0308 21.0943 20.1342 21.301 20.2272 21.5284C21.8705 25.4144 18.4288 32.246 18.4288 32.246L18.5012 32.1427C18.5115 32.1324 18.5115 32.122 18.5218 32.1014L18.5942 31.998C18.6252 31.9463 18.6665 31.874 18.7182 31.812L18.9663 31.4192C18.9973 31.3675 19.0283 31.3159 19.0696 31.2642L19.1523 31.1402C19.1833 31.0885 19.2143 31.0472 19.2453 30.9955L19.4003 30.7474C19.4624 30.6441 19.5347 30.5407 19.6071 30.4374L20.3202 29.3418L20.3615 29.2798L21.2917 27.8329C21.3434 27.7192 21.3951 27.6262 21.4571 27.5435Z\" fill=\"#DA5545\"></path> <path d=\"M51.5224 30.768C52.0081 30.9954 52.5352 31.0988 53.083 31.0988C53.6721 31.0988 54.1785 31.0264 54.5816 30.8921C54.9847 30.7474 55.3361 30.5717 55.6048 30.3546C55.8735 30.1376 56.0906 29.8999 56.2353 29.6622C56.38 29.4141 56.4833 29.1868 56.5557 28.9594C56.628 28.7423 56.6693 28.546 56.6797 28.3909C56.7004 28.1739 56.7004 28.1326 56.7004 28.1326C56.7004 27.7088 56.6383 27.3367 56.5143 27.0267C56.3903 26.7166 56.2249 26.4582 56.0389 26.2412L56.0286 26.2309C55.8425 26.0138 55.6255 25.8485 55.3878 25.7244C55.1604 25.6004 54.9227 25.5074 54.7056 25.4247C54.4886 25.3524 54.2819 25.3007 54.1062 25.2697C53.9305 25.249 53.8168 25.2283 53.7548 25.218C53.4757 25.1663 53.238 25.1147 53.0107 25.0837C52.7936 25.0423 52.6179 24.9906 52.4732 24.9183C52.3285 24.8459 52.2252 24.7529 52.1425 24.6186C52.0598 24.4945 52.0185 24.3085 52.0185 24.0708C52.0185 23.7504 52.1528 23.492 52.4112 23.3163C52.6799 23.1303 53.052 23.0373 53.5378 23.0373C53.7755 23.0476 53.9925 23.0683 54.1992 23.1096C54.3749 23.151 54.5506 23.213 54.716 23.306C54.8813 23.3887 55.0054 23.5024 55.0984 23.6574L55.1397 23.7297L56.628 22.6135L56.5763 22.5515C56.2249 22.1588 55.8012 21.8487 55.3051 21.6213C54.809 21.394 54.2819 21.2803 53.7341 21.2803C53.145 21.2803 52.6386 21.3423 52.2355 21.4766C51.8324 21.611 51.481 21.7764 51.2123 21.9727C50.9436 22.1691 50.7266 22.3965 50.5819 22.6342C50.4372 22.8719 50.3235 23.0993 50.2511 23.2956C50.1788 23.5024 50.1374 23.6781 50.1271 23.8227C50.1064 23.9984 50.1064 24.0605 50.1064 24.0708C50.1064 24.4429 50.1685 24.7839 50.2821 25.0526C50.3958 25.3317 50.5509 25.5694 50.7266 25.7658C50.9023 25.9621 51.109 26.1275 51.326 26.2619C51.543 26.3859 51.7601 26.4892 51.9565 26.5719C52.1528 26.6546 52.3389 26.7063 52.5146 26.7476C52.7316 26.7993 52.8246 26.8096 52.8556 26.8096C53.1243 26.8613 53.3724 26.913 53.6101 26.9647C53.8375 27.0163 54.0442 27.0887 54.2095 27.192C54.3852 27.2851 54.5093 27.3988 54.6126 27.5538C54.716 27.6985 54.7573 27.8948 54.7573 28.1222C54.7573 28.4426 54.6333 28.7217 54.3646 28.9594C54.0959 29.1971 53.7238 29.3211 53.238 29.3211C52.9797 29.3211 52.7419 29.2901 52.5559 29.2281C52.3699 29.1661 52.2045 29.0937 52.0805 29.0214C51.9565 28.949 51.8634 28.8767 51.8014 28.8147L51.6464 28.6597L50.1891 29.7655L50.2408 29.8275C50.6129 30.2409 51.0366 30.551 51.5224 30.768Z\" fill=\"#333333\"></path> <path d=\"M68.0071 24.9078V29.817L69.8158 31.202V21.1768L64.7515 25.0215L59.6769 21.1768V31.202L61.4959 29.817V24.9078L64.7412 27.3676L68.0071 24.9078Z\" fill=\"#333333\"></path> <path d=\"M47.7086 16.3608L42.479 27.2955L37.2287 16.3608H34.9136L42.479 31.471L50.0237 16.3608H47.7086Z\" fill=\"#333333\"></path> <path d=\"M102.889 21.3008H94.4343V23.0474H97.7726V31.1089H99.5813V23.0474H102.889V21.3008Z\" fill=\"#333333\"></path> <path d=\"M76.9678 25.1356L78.4664 28.2155H75.4692L76.9678 25.1356ZM79.2312 29.7761L79.8823 31.1094H82.0734L76.9678 21.1875L71.8828 31.1094H74.0739L74.725 29.7761H79.2312Z\" fill=\"#333333\"></path> <path d=\"M86.1662 25.404V23.0579H89.7938C89.9902 23.0682 90.1556 23.1095 90.3106 23.2026C90.4346 23.2749 90.5586 23.3886 90.662 23.5436C90.7653 23.6986 90.817 23.926 90.817 24.2154C90.817 24.5151 90.7653 24.7425 90.662 24.9079C90.5483 25.0732 90.4346 25.1869 90.3003 25.2593C90.1556 25.342 89.9902 25.3936 89.8042 25.404H86.2902H86.1662ZM90.8584 31.109H92.8737L90.6517 27.1506L90.7964 27.0989C90.8377 27.0886 90.8894 27.0679 90.9514 27.0473H90.9617C91.1788 26.9646 91.4165 26.8199 91.6645 26.6029C91.9126 26.3858 92.1399 26.0861 92.3363 25.7037C92.5327 25.3213 92.636 24.8252 92.636 24.2361C92.636 23.8743 92.5947 23.5436 92.512 23.2646C92.4293 22.9855 92.326 22.7478 92.1916 22.5411C92.0676 22.3344 91.9022 22.1587 91.7369 22.0243C91.5612 21.89 91.3958 21.766 91.2201 21.6626C90.8067 21.4456 90.3313 21.3215 89.8042 21.2905H84.3575V31.109H86.1662V27.1713H88.6569L90.8584 31.109Z\" fill=\"#333333\"></path> </g> <defs> <clipPath id=\"brand-vsmart-clip0\"> <rect width=\"102.867\" height=\"41\" fill=\"white\" transform=\"translate(0.0217285)\"></rect> </clipPath> </defs> </svg>",
+
+
+"client_home_icon2": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1470.07 702.12\">\t\t\t\t\t\t \t\t\t\t\t\t\t\t\t\t\t<g> \t\t\t\t\t\t\t\t\t\t\t\t<g> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-1\" d=\"M849.65,392.19v53.48h68.77l-42.8-45.84s-1.52-9.17-26-7.64m-39.73-73.35V528.19l41.29-1.63V483.78l119.16,1.63,50.43,42.78h70.29L868,337.17s-18.33-18.33-35.14-18.33S814.12,319,809.92,318.84Zm-70.3,0V526.67h45.84V319.09Zm-233.81,0V526.66h45.5V437.1h118v89.57h42.78V318.84H667.8v86.65H551.31V318.84Zm-33.62,1.52v35.15H337.72s-47.37-12.22-45.84,56.55c0,42.78,0,76.4,48.9,79.46s82.61,3.05,82.61,3.05V438H334.67V406H469.14V529.72H313.27s-67.24-9.17-65.71-97.8,33.62-110,81-111.56S472.19,320.36,472.19,320.36ZM0,314.25V528.19H44.32V381.49L186.43,525.14l44.32,1.53V317.31H186.43V465.54L36.68,315.78ZM1.53,52.94S100.86-20.41,348.42,5.57,825.2,195.06,1089.56,389.13c100.86,70.3,194.08,64.19,239.93,65.71s114.6,42.79,140.58,71.83h-90.16l-79.46-52,21.4,53.48H1147.63s-191-177.26-287.28-246H814.5S430.93-83.07,1.53,52.94Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-1\" d=\"M1158,266.44h12c5.73,0,9.65-.88,11.75-2.58a8.79,8.79,0,0,0,1.62-11.7,9.07,9.07,0,0,0-4.18-3.2c-1.81-.72-5.11-1.06-10-1.06H1158ZM1148.07,301V239.59h21.09c7.23,0,12.44.54,15.67,1.68a15.32,15.32,0,0,1,7.72,5.94,15.82,15.82,0,0,1,2.86,9,16.34,16.34,0,0,1-4.8,11.71c-3.2,3.34-7.46,5.19-12.75,5.6a16.49,16.49,0,0,1,5.21,3.26q3.72,3.63,9.09,12.18l7.48,12h-12.1l-5.45-9.68c-4.29-7.59-7.72-12.37-10.35-14.28-1.81-1.42-4.46-2.11-8-2.11H1158V301Zm25-79.18a48.71,48.71,0,0,0-23.42,6.17,44.32,44.32,0,0,0-17.81,17.61,47.4,47.4,0,0,0-.1,47.5,44.7,44.7,0,0,0,17.66,17.63,47.49,47.49,0,0,0,47.34,0,44.51,44.51,0,0,0,17.61-17.63,47.75,47.75,0,0,0-.11-47.5A44,44,0,0,0,1196.47,228,48.8,48.8,0,0,0,1173.11,221.8Zm0-9.44a58.69,58.69,0,0,1,28.06,7.35,52.43,52.43,0,0,1,21.32,21.12,57.25,57.25,0,0,1,.1,57A52.87,52.87,0,0,1,1201.5,319a57.3,57.3,0,0,1-56.79,0,53.05,53.05,0,0,1-21.14-21.15,57.05,57.05,0,0,1,.1-57,52.57,52.57,0,0,1,21.38-21.12A58.61,58.61,0,0,1,1173.11,212.36Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M358.63,671.86q.87,6.15,3.42,9.2,4.67,5.54,16,5.54a34.12,34.12,0,0,0,11-1.47q8-2.8,8-10.41a7.66,7.66,0,0,0-3.94-6.88q-3.92-2.39-12.46-4.2l-9.72-2.13q-14.31-3.18-19.68-6.89-9.08-6.21-9.07-19.42a25.8,25.8,0,0,1,8.87-20q8.88-8,26.08-8,14.37,0,24.51,7.53t10.63,21.82h-18q-.51-8.09-7.25-11.51a24.8,24.8,0,0,0-11.17-2.25q-7.44,0-11.87,2.92a9.28,9.28,0,0,0-4.43,8.17,7.7,7.7,0,0,0,4.37,7.18q2.8,1.59,11.93,3.72l15.75,3.71q10.35,2.44,15.53,6.52,8,6.33,8,18.33a25.76,25.76,0,0,1-9.51,20.43q-9.51,8.14-26.87,8.13-17.73,0-27.88-8t-10.16-22Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M442.29,699.57H423.66V609.8h18.63Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M456.4,609.8h19.67l35.64,62.59V609.8h17.47v89.77H510.43l-36.55-63.7v63.7H456.4Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M552.24,619.18q10.85-11.08,27.59-11.08,22.41,0,32.78,14.85,5.71,8.35,6.14,16.75H600q-1.79-6.45-4.6-9.74-5-5.85-14.85-5.84a18.28,18.28,0,0,0-15.81,8.24Q559,640.61,559,655.72t6.1,22.62a19.14,19.14,0,0,0,15.52,7.53q9.66,0,14.72-6.46,2.81-3.48,4.65-10.42h18.63q-2.42,14.68-12.32,23.88t-25.39,9.2q-19.17,0-30.13-12.43t-11-34.23Q539.76,631.91,552.24,619.18Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M697,625.69H649.5v19.07h43.6v15.59H649.5v23.08h49.69v16.14h-68V609.8H697Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M741.37,638.67V626.86a76.89,76.89,0,0,0,11.48-1.1,16.28,16.28,0,0,0,8.51-4.63,15.29,15.29,0,0,0,3.4-6.34,14.76,14.76,0,0,0,.67-3.53h14.49v88.31H762.13v-60.9Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M810.88,619.33q8.18-8.79,21.28-8.8,20.16,0,27.65,17.85,4.26,10.11,4.26,26.61,0,16-4.08,26.74-7.8,20.4-28.62,20.39a29.14,29.14,0,0,1-17.84-5.87q-7.92-5.88-9.08-17.15h17.29a10.51,10.51,0,0,0,3.29,6.34,10.18,10.18,0,0,0,7.13,2.43q8.58,0,12.06-9.5,1.89-5.22,2.37-15.28a18.66,18.66,0,0,1-5.05,4.56,23,23,0,0,1-12,2.93,27.28,27.28,0,0,1-18.69-7.28q-8.18-7.27-8.16-21Q802.69,628.13,810.88,619.33Zm29.2,35q5.89-3.78,5.9-13.09c0-5-1.16-9-3.5-11.88a11.61,11.61,0,0,0-9.59-4.39,12,12,0,0,0-7.61,2.5q-5,3.91-5,13.21c0,5.24,1.07,9.18,3.2,11.79s5.41,3.93,9.83,3.93A12.16,12.16,0,0,0,840.08,654.38Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M871.87,661.63a21.26,21.26,0,0,1,9.83-9.08q-6.42-4.26-8.34-9.22a25.63,25.63,0,0,1-1.93-9.29,21.67,21.67,0,0,1,7.26-16.42q7.27-6.78,20.51-6.78t20.5,6.78A21.64,21.64,0,0,1,927,634a25.82,25.82,0,0,1-1.92,9.29q-1.92,5-8.31,8.61a24.58,24.58,0,0,1,9.85,9.69,27.55,27.55,0,0,1,3.3,13.46,25.18,25.18,0,0,1-8.25,19q-8.26,7.83-23.08,7.82t-22.43-7.82a26.2,26.2,0,0,1-7.63-19A27.17,27.17,0,0,1,871.87,661.63Zm18,22.41q3.39,3.59,9.35,3.59t9.35-3.59q3.38-3.6,3.38-10.11,0-6.76-3.44-10.26t-9.29-3.5q-5.85,0-9.28,3.5t-3.45,10.26Q886.53,680.44,889.91,684Zm1.11-40.2q3,3,8.21,3t8.21-3a10.88,10.88,0,0,0,2.9-7.85c0-3.5-1-6.23-2.9-8.2s-4.67-2.95-8.21-2.95-6.24,1-8.21,2.95-3,4.7-3,8.2A10.8,10.8,0,0,0,891,643.84Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M989.47,622.53q6.78,11.88,6.79,33.74t-6.79,33.67q-6.79,11.82-23.67,11.82t-23.65-11.82q-6.79-11.81-6.79-33.67t6.79-33.74q6.79-11.88,23.65-11.88T989.47,622.53Zm-33.89,57q2.49,8.07,10.22,8.07t10.14-8.07q2.41-8.05,2.41-23.29,0-16-2.41-23.63c-1.6-5.12-5-7.68-10.14-7.68s-8.56,2.56-10.22,7.68-2.5,13-2.5,23.63Q953.08,671.49,955.58,679.56Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<rect class=\"partlogo-knghia-2\" x=\"1029.88\" y=\"651.48\" width=\"71.89\" height=\"15.76\"></rect> \t\t\t\t\t\t\t\t\t\t\t\t\t<rect class=\"partlogo-knghia-2\" x=\"245.01\" y=\"651.48\" width=\"71.89\" height=\"15.76\"></rect> \t\t\t\t\t\t\t\t\t\t\t\t</g> \t\t\t\t\t\t\t\t\t\t\t</g> \t\t\t\t\t\t\t\t\t\t</svg>",
+
+
+"client_home_icon3": " <svg version=\"1.1\" id=\"Capa_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" \t width=\"92.95px\" height=\"92.95px\" viewBox=\"0 0 92.95 92.95\" style=\"enable-background:new 0 0 92.95 92.95;\" xml:space=\"preserve\" \t> <g> \t<g> \t\t<path d=\"M0.9,25.665c0.594-0.027,1.189-0.044,1.784-0.037c0.252,0.002,0.323-0.075,0.325-0.326 \t\t\tc0.025-2.167,0.064-4.336,0.101-6.504c0-0.058,0.01-0.114,0.022-0.245c0.044,0.131,0.065,0.186,0.078,0.242 \t\t\tc0.492,2.201,0.986,4.4,1.472,6.602c0.039,0.169,0.083,0.273,0.288,0.267c0.563-0.022,1.129-0.037,1.692-0.038 \t\t\tc0.201,0,0.284-0.07,0.325-0.265c0.299-1.448,0.603-2.896,0.911-4.342c0.181-0.84,0.372-1.677,0.559-2.516 \t\t\tc0.027,0.003,0.053,0.006,0.078,0.007c0,1.047-0.005,2.096,0.002,3.142c0.011,1.23,0.032,2.462,0.047,3.69 \t\t\tc0.003,0.167-0.015,0.33,0.237,0.323c0.828-0.021,1.652-0.032,2.48-0.041c0.168-0.003,0.242-0.063,0.226-0.234 \t\t\tc-0.022-0.23-0.042-0.462-0.055-0.694c-0.139-3.021-0.279-6.042-0.411-9.064c-0.01-0.237-0.081-0.313-0.318-0.307 \t\t\tc-1.079,0.024-2.159,0.037-3.236,0.039c-0.226,0-0.297,0.096-0.333,0.29c-0.181,0.938-0.367,1.878-0.556,2.814 \t\t\tc-0.157,0.768-0.32,1.534-0.497,2.377c-0.029-0.117-0.042-0.155-0.05-0.193c-0.381-1.679-0.763-3.354-1.138-5.034 \t\t\tc-0.044-0.194-0.105-0.297-0.333-0.292c-1.119,0.023-2.237,0.034-3.356,0.04c-0.19,0.002-0.262,0.056-0.27,0.257 \t\t\tc-0.127,3.244-0.263,6.488-0.401,9.731C0.561,25.621,0.655,25.678,0.9,25.665z\"/> \t\t<path d=\"M13.439,25.663c0.24-0.026,0.483-0.031,0.726-0.033c1.542-0.005,3.084-0.011,4.626-0.004 \t\t\tc0.251,0.002,0.361-0.05,0.367-0.329c0.011-0.563,0.058-1.127,0.102-1.688c0.017-0.194-0.057-0.255-0.24-0.239 \t\t\tc-0.27,0.022-0.544,0.041-0.815,0.043c-0.7,0.004-1.399,0.001-2.105,0.001c0-0.677,0-1.338,0-2.03c0.115,0,0.213,0,0.312,0 \t\t\tc0.673-0.004,1.349-0.015,2.024-0.009c0.203,0.002,0.292-0.059,0.296-0.271c0.013-0.504,0.035-1.008,0.073-1.511 \t\t\tc0.021-0.238-0.068-0.289-0.289-0.281c-0.704,0.02-1.409,0.021-2.117,0.028c-0.105,0.001-0.211,0-0.326,0c0-0.648,0-1.251,0-1.878 \t\t\tc0.071-0.008,0.11-0.017,0.149-0.017c0.816,0,1.634-0.005,2.448,0.005c0.221,0.003,0.304-0.064,0.307-0.292 \t\t\tc0.008-0.514,0.029-1.027,0.063-1.54c0.017-0.229-0.055-0.296-0.281-0.293c-1.795,0.021-3.59,0.035-5.385,0.04 \t\t\tc-0.231,0.001-0.284,0.079-0.278,0.3l0.024,9.708C13.116,25.624,13.206,25.688,13.439,25.663z\"/> \t\t<path d=\"M27.972,25.306c-0.002,0.301,0.084,0.373,0.375,0.359c0.767-0.032,1.532-0.041,2.299-0.037 \t\t\tc0.242,0.001,0.311-0.071,0.302-0.313c-0.04-1.059-0.06-2.117-0.086-3.175c-0.003-0.107,0-0.213,0-0.321c0.169,0,0.288,0,0.426,0 \t\t\tc0.37,1.196,0.739,2.386,1.104,3.578c0.053,0.185,0.122,0.292,0.348,0.28c0.876-0.05,1.753-0.08,2.629-0.121 \t\t\tc0.066-0.004,0.13-0.025,0.218-0.045c-0.629-1.477-1.248-2.932-1.868-4.386c0.622-0.39,1.002-0.91,1.181-1.569 \t\t\tc0.21-0.783,0.221-1.576,0.015-2.361c-0.252-0.974-0.848-1.612-1.881-1.753c-0.398-0.055-0.803-0.102-1.204-0.103 \t\t\tc-1.2-0.004-2.399,0.021-3.599,0.021c-0.226,0-0.292,0.06-0.281,0.293c0.041,0.856,0.08,1.714,0.078,2.571 \t\t\tC28.021,20.586,28.001,22.946,27.972,25.306z M30.881,17.406c0.81-0.186,1.234,0.128,1.268,0.922 \t\t\tc0.008,0.161,0.011,0.324-0.008,0.483c-0.072,0.729-0.494,1.085-1.26,1.051C30.881,19.028,30.881,18.214,30.881,17.406z\"/> \t\t<path d=\"M20.16,17.5c0.125,0.027,0.263-0.004,0.393-0.004c0.489-0.003,0.98,0,1.488,0c0,0.564,0.007,1.117,0,1.67 \t\t\tc-0.03,2.067-0.062,4.135-0.094,6.2c-0.004,0.184,0,0.31,0.248,0.301c0.825-0.026,1.651-0.041,2.479-0.041 \t\t\tc0.24,0,0.304-0.079,0.301-0.315c-0.021-2.199-0.033-4.397-0.049-6.596c-0.004-0.411-0.001-0.823-0.001-1.229 \t\t\tc0.586,0,1.11-0.012,1.635,0.005c0.268,0.008,0.401-0.042,0.396-0.358c-0.008-0.492,0.023-0.987,0.073-1.479 \t\t\tc0.029-0.281-0.061-0.333-0.326-0.33c-2.096,0.022-4.193,0.032-6.292,0.044c-0.059,0.001-0.134-0.021-0.178,0.008 \t\t\tc-0.076,0.048-0.189,0.124-0.193,0.195c-0.039,0.584-0.063,1.168-0.069,1.753C19.971,17.386,20.087,17.487,20.16,17.5z\"/> \t\t<path d=\"M38.582,25.256c0.87,0.535,1.837,0.646,2.825,0.55c1.695-0.167,2.818-1.076,3.362-2.692c0.276-0.82,0.34-1.403,0.39-2.539 \t\t\tc0-0.892-0.115-1.48-0.275-2.203c-0.276-1.242-0.903-2.26-2.112-2.812c-0.849-0.387-1.751-0.443-2.666-0.318 \t\t\tc-1.399,0.193-2.412,0.934-2.947,2.245c-0.678,1.664-0.716,3.393-0.336,5.131C37.066,23.717,37.596,24.648,38.582,25.256z \t\t\t M39.867,18.235c0.033-0.135,0.088-0.266,0.151-0.392c0.179-0.348,0.445-0.562,0.856-0.561c0.411,0.003,0.684,0.219,0.859,0.563 \t\t\tc0.287,0.559,0.328,1.177,0.367,1.789c0.084,1.426-0.078,2.304-0.174,2.884c-0.042,0.259-0.161,0.522-0.303,0.745 \t\t\tc-0.38,0.589-1.164,0.598-1.523-0.002c-0.186-0.309-0.315-0.682-0.364-1.039C39.558,20.889,39.533,19.555,39.867,18.235z\"/> \t\t<path d=\"M91.07,74.12c0.624-0.391,1.003-0.914,1.183-1.575c0.216-0.788,0.226-1.586,0.017-2.375 \t\t\tc-0.254-0.978-0.85-1.618-1.891-1.761c-0.4-0.057-0.805-0.104-1.209-0.104c-1.207-0.006-2.414,0.02-3.617,0.021 \t\t\tc-0.227,0-0.295,0.062-0.283,0.296c0.043,0.859,0.078,1.723,0.078,2.582c-0.004,2.373-0.022,4.745-0.053,7.118 \t\t\tc-0.005,0.303,0.083,0.375,0.377,0.36c0.77-0.033,1.539-0.041,2.309-0.039c0.244,0.002,0.312-0.069,0.304-0.313 \t\t\tc-0.039-1.063-0.06-2.127-0.086-3.19c-0.001-0.106,0-0.213,0-0.322c0.17,0,0.29,0,0.43,0c0.369,1.203,0.741,2.398,1.106,3.598 \t\t\tc0.057,0.186,0.125,0.294,0.353,0.281c0.88-0.051,1.761-0.081,2.642-0.123c0.066-0.002,0.131-0.025,0.222-0.044 \t\t\tC92.312,77.044,91.691,75.582,91.07,74.12z M89.482,71.792c-0.072,0.732-0.496,1.094-1.266,1.057c0-0.838,0-1.654,0-2.467 \t\t\tc0.813-0.188,1.238,0.127,1.273,0.926C89.497,71.468,89.499,71.634,89.482,71.792z\"/> \t\t<path d=\"M75.176,68.61c-0.013-0.274-0.104-0.336-0.359-0.33c-1.065,0.025-2.129,0.039-3.193,0.037 \t\t\tc-0.234,0-0.318,0.089-0.357,0.301c-0.203,1.044-0.408,2.084-0.619,3.125c-0.137,0.669-0.28,1.336-0.437,2.072 \t\t\tc-0.03-0.102-0.041-0.129-0.049-0.158c-0.384-1.696-0.771-3.393-1.147-5.092c-0.043-0.198-0.117-0.289-0.34-0.284 \t\t\tc-1.125,0.022-2.25,0.034-3.375,0.041c-0.199,0.001-0.257,0.071-0.264,0.265c-0.127,3.26-0.262,6.52-0.404,9.781 \t\t\tc-0.01,0.242,0.062,0.318,0.307,0.307c0.617-0.027,1.236-0.043,1.854-0.039c0.236,0,0.285-0.088,0.288-0.305 \t\t\tc0.008-1.227,0.034-2.452,0.044-3.678c0.008-1.02,0.003-2.041,0.003-3.062c0.034-0.003,0.071-0.005,0.106-0.006 \t\t\tc0.063,0.28,0.131,0.562,0.193,0.844c0.448,2.004,0.896,4.008,1.354,6.01c0.021,0.09,0.16,0.219,0.249,0.22 \t\t\tc0.588,0.008,1.175-0.021,1.763-0.026c0.18,0,0.253-0.076,0.284-0.242c0.056-0.317,0.12-0.636,0.188-0.951 \t\t\tc0.426-1.985,0.853-3.973,1.277-5.955c0.032,0.002,0.062,0.002,0.094,0.006c0,1.053-0.005,2.105,0.002,3.158 \t\t\tc0.01,1.236,0.031,2.474,0.047,3.711c0.002,0.172-0.002,0.322,0.248,0.316c0.819-0.023,1.641-0.037,2.459-0.041 \t\t\tc0.209-0.002,0.272-0.082,0.25-0.273c-0.023-0.213-0.041-0.424-0.051-0.637C75.448,74.685,75.305,71.649,75.176,68.61z\"/> \t\t<path d=\"M61.482,68.198c-2.12,0.011-4.238,0.023-6.357,0.033c-0.193,0-0.24,0.094-0.248,0.261 \t\t\tc-0.021,0.558-0.056,1.112-0.08,1.671c-0.006,0.075,0.014,0.152,0.024,0.229c0.979,0,1.934,0,2.948,0 \t\t\tc-1.129,2.746-2.236,5.449-3.349,8.146l6.62,0.006c0.252,0,0.338-0.076,0.342-0.328c0.002-0.445,0.035-0.892,0.064-1.336 \t\t\tc0.037-0.605,0.039-0.602-0.582-0.576l-2.516-0.01c1.121-2.77,2.153-5.354,3.25-8.057C61.52,68.208,61.498,68.198,61.482,68.198z\" \t\t\t/> \t\t<path d=\"M51.785,70.621c0-0.22-0.094-0.247-0.273-0.244l-2.511,0.584c-0.331,0.084-0.335,0.313-0.331,0.519l0.012,6.449 \t\t\tc-0.004,0.232,0.051,0.435,0.304,0.424l2.399-0.008c0.418-0.006,0.412,0.002,0.412-0.408 \t\t\tC51.789,74.704,51.782,73.853,51.785,70.621z\"/> \t\t<path d=\"M48.819,67.461c-0.062,0.015-0.104,0.068-0.104,0.132v2.401c0,0.041,0.02,0.08,0.051,0.104 \t\t\tc0.024,0.021,0.054,0.029,0.084,0.029c0.01,0,0.02-0.001,0.028-0.004l2.685-0.613c0.062-0.015,0.104-0.068,0.104-0.132v-2.431 \t\t\tc0-0.04-0.021-0.079-0.052-0.104c-0.032-0.027-0.074-0.035-0.113-0.027L48.819,67.461z\"/> \t\t<path d=\"M81.992,70.621c0-0.22-0.094-0.247-0.275-0.244l-2.509,0.584c-0.33,0.084-0.335,0.313-0.33,0.519l0.009,6.449 \t\t\tc-0.002,0.232,0.053,0.435,0.305,0.424l2.398-0.008c0.42-0.006,0.414,0.002,0.411-0.408 \t\t\tC81.995,74.704,81.989,73.853,81.992,70.621z\"/> \t\t<path d=\"M79.023,67.461c-0.059,0.015-0.103,0.067-0.103,0.132v2.401c0,0.041,0.021,0.08,0.052,0.104 \t\t\tc0.023,0.021,0.054,0.029,0.084,0.029c0.008,0,0.02-0.001,0.027-0.004l2.684-0.613c0.062-0.015,0.105-0.068,0.105-0.132v-2.431 \t\t\tc0-0.04-0.02-0.079-0.051-0.104c-0.032-0.027-0.074-0.035-0.113-0.027L79.023,67.461z\"/> \t\t<polygon points=\"62.479,14.253 43.675,14.253 60.361,30.785 0.036,30.785 0.036,44.021 92.521,44.021 \t\t\"/> \t\t<polygon points=\"92.487,62.05 92.487,48.815 0,48.815 30.044,78.582 48.85,78.582 32.162,62.05 \t\t\"/> \t</g> </g> </svg>",
+
+
+"client_home_icon4": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1470.07 702.12\">\t\t\t\t\t\t \t\t\t\t\t\t\t\t\t\t\t<g> \t\t\t\t\t\t\t\t\t\t\t\t<g> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-1\" d=\"M849.65,392.19v53.48h68.77l-42.8-45.84s-1.52-9.17-26-7.64m-39.73-73.35V528.19l41.29-1.63V483.78l119.16,1.63,50.43,42.78h70.29L868,337.17s-18.33-18.33-35.14-18.33S814.12,319,809.92,318.84Zm-70.3,0V526.67h45.84V319.09Zm-233.81,0V526.66h45.5V437.1h118v89.57h42.78V318.84H667.8v86.65H551.31V318.84Zm-33.62,1.52v35.15H337.72s-47.37-12.22-45.84,56.55c0,42.78,0,76.4,48.9,79.46s82.61,3.05,82.61,3.05V438H334.67V406H469.14V529.72H313.27s-67.24-9.17-65.71-97.8,33.62-110,81-111.56S472.19,320.36,472.19,320.36ZM0,314.25V528.19H44.32V381.49L186.43,525.14l44.32,1.53V317.31H186.43V465.54L36.68,315.78ZM1.53,52.94S100.86-20.41,348.42,5.57,825.2,195.06,1089.56,389.13c100.86,70.3,194.08,64.19,239.93,65.71s114.6,42.79,140.58,71.83h-90.16l-79.46-52,21.4,53.48H1147.63s-191-177.26-287.28-246H814.5S430.93-83.07,1.53,52.94Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-1\" d=\"M1158,266.44h12c5.73,0,9.65-.88,11.75-2.58a8.79,8.79,0,0,0,1.62-11.7,9.07,9.07,0,0,0-4.18-3.2c-1.81-.72-5.11-1.06-10-1.06H1158ZM1148.07,301V239.59h21.09c7.23,0,12.44.54,15.67,1.68a15.32,15.32,0,0,1,7.72,5.94,15.82,15.82,0,0,1,2.86,9,16.34,16.34,0,0,1-4.8,11.71c-3.2,3.34-7.46,5.19-12.75,5.6a16.49,16.49,0,0,1,5.21,3.26q3.72,3.63,9.09,12.18l7.48,12h-12.1l-5.45-9.68c-4.29-7.59-7.72-12.37-10.35-14.28-1.81-1.42-4.46-2.11-8-2.11H1158V301Zm25-79.18a48.71,48.71,0,0,0-23.42,6.17,44.32,44.32,0,0,0-17.81,17.61,47.4,47.4,0,0,0-.1,47.5,44.7,44.7,0,0,0,17.66,17.63,47.49,47.49,0,0,0,47.34,0,44.51,44.51,0,0,0,17.61-17.63,47.75,47.75,0,0,0-.11-47.5A44,44,0,0,0,1196.47,228,48.8,48.8,0,0,0,1173.11,221.8Zm0-9.44a58.69,58.69,0,0,1,28.06,7.35,52.43,52.43,0,0,1,21.32,21.12,57.25,57.25,0,0,1,.1,57A52.87,52.87,0,0,1,1201.5,319a57.3,57.3,0,0,1-56.79,0,53.05,53.05,0,0,1-21.14-21.15,57.05,57.05,0,0,1,.1-57,52.57,52.57,0,0,1,21.38-21.12A58.61,58.61,0,0,1,1173.11,212.36Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M358.63,671.86q.87,6.15,3.42,9.2,4.67,5.54,16,5.54a34.12,34.12,0,0,0,11-1.47q8-2.8,8-10.41a7.66,7.66,0,0,0-3.94-6.88q-3.92-2.39-12.46-4.2l-9.72-2.13q-14.31-3.18-19.68-6.89-9.08-6.21-9.07-19.42a25.8,25.8,0,0,1,8.87-20q8.88-8,26.08-8,14.37,0,24.51,7.53t10.63,21.82h-18q-.51-8.09-7.25-11.51a24.8,24.8,0,0,0-11.17-2.25q-7.44,0-11.87,2.92a9.28,9.28,0,0,0-4.43,8.17,7.7,7.7,0,0,0,4.37,7.18q2.8,1.59,11.93,3.72l15.75,3.71q10.35,2.44,15.53,6.52,8,6.33,8,18.33a25.76,25.76,0,0,1-9.51,20.43q-9.51,8.14-26.87,8.13-17.73,0-27.88-8t-10.16-22Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M442.29,699.57H423.66V609.8h18.63Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M456.4,609.8h19.67l35.64,62.59V609.8h17.47v89.77H510.43l-36.55-63.7v63.7H456.4Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M552.24,619.18q10.85-11.08,27.59-11.08,22.41,0,32.78,14.85,5.71,8.35,6.14,16.75H600q-1.79-6.45-4.6-9.74-5-5.85-14.85-5.84a18.28,18.28,0,0,0-15.81,8.24Q559,640.61,559,655.72t6.1,22.62a19.14,19.14,0,0,0,15.52,7.53q9.66,0,14.72-6.46,2.81-3.48,4.65-10.42h18.63q-2.42,14.68-12.32,23.88t-25.39,9.2q-19.17,0-30.13-12.43t-11-34.23Q539.76,631.91,552.24,619.18Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M697,625.69H649.5v19.07h43.6v15.59H649.5v23.08h49.69v16.14h-68V609.8H697Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M741.37,638.67V626.86a76.89,76.89,0,0,0,11.48-1.1,16.28,16.28,0,0,0,8.51-4.63,15.29,15.29,0,0,0,3.4-6.34,14.76,14.76,0,0,0,.67-3.53h14.49v88.31H762.13v-60.9Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M810.88,619.33q8.18-8.79,21.28-8.8,20.16,0,27.65,17.85,4.26,10.11,4.26,26.61,0,16-4.08,26.74-7.8,20.4-28.62,20.39a29.14,29.14,0,0,1-17.84-5.87q-7.92-5.88-9.08-17.15h17.29a10.51,10.51,0,0,0,3.29,6.34,10.18,10.18,0,0,0,7.13,2.43q8.58,0,12.06-9.5,1.89-5.22,2.37-15.28a18.66,18.66,0,0,1-5.05,4.56,23,23,0,0,1-12,2.93,27.28,27.28,0,0,1-18.69-7.28q-8.18-7.27-8.16-21Q802.69,628.13,810.88,619.33Zm29.2,35q5.89-3.78,5.9-13.09c0-5-1.16-9-3.5-11.88a11.61,11.61,0,0,0-9.59-4.39,12,12,0,0,0-7.61,2.5q-5,3.91-5,13.21c0,5.24,1.07,9.18,3.2,11.79s5.41,3.93,9.83,3.93A12.16,12.16,0,0,0,840.08,654.38Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M871.87,661.63a21.26,21.26,0,0,1,9.83-9.08q-6.42-4.26-8.34-9.22a25.63,25.63,0,0,1-1.93-9.29,21.67,21.67,0,0,1,7.26-16.42q7.27-6.78,20.51-6.78t20.5,6.78A21.64,21.64,0,0,1,927,634a25.82,25.82,0,0,1-1.92,9.29q-1.92,5-8.31,8.61a24.58,24.58,0,0,1,9.85,9.69,27.55,27.55,0,0,1,3.3,13.46,25.18,25.18,0,0,1-8.25,19q-8.26,7.83-23.08,7.82t-22.43-7.82a26.2,26.2,0,0,1-7.63-19A27.17,27.17,0,0,1,871.87,661.63Zm18,22.41q3.39,3.59,9.35,3.59t9.35-3.59q3.38-3.6,3.38-10.11,0-6.76-3.44-10.26t-9.29-3.5q-5.85,0-9.28,3.5t-3.45,10.26Q886.53,680.44,889.91,684Zm1.11-40.2q3,3,8.21,3t8.21-3a10.88,10.88,0,0,0,2.9-7.85c0-3.5-1-6.23-2.9-8.2s-4.67-2.95-8.21-2.95-6.24,1-8.21,2.95-3,4.7-3,8.2A10.8,10.8,0,0,0,891,643.84Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<path class=\"partlogo-knghia-2\" d=\"M989.47,622.53q6.78,11.88,6.79,33.74t-6.79,33.67q-6.79,11.82-23.67,11.82t-23.65-11.82q-6.79-11.81-6.79-33.67t6.79-33.74q6.79-11.88,23.65-11.88T989.47,622.53Zm-33.89,57q2.49,8.07,10.22,8.07t10.14-8.07q2.41-8.05,2.41-23.29,0-16-2.41-23.63c-1.6-5.12-5-7.68-10.14-7.68s-8.56,2.56-10.22,7.68-2.5,13-2.5,23.63Q953.08,671.49,955.58,679.56Z\"></path> \t\t\t\t\t\t\t\t\t\t\t\t\t<rect class=\"partlogo-knghia-2\" x=\"1029.88\" y=\"651.48\" width=\"71.89\" height=\"15.76\"></rect> \t\t\t\t\t\t\t\t\t\t\t\t\t<rect class=\"partlogo-knghia-2\" x=\"245.01\" y=\"651.48\" width=\"71.89\" height=\"15.76\"></rect> \t\t\t\t\t\t\t\t\t\t\t\t</g> \t\t\t\t\t\t\t\t\t\t\t</g> \t\t\t\t\t\t\t\t\t\t</svg>",
+
+
+"client_home_icon5": "<svg viewBox=\"0 0 103 41\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"> <g clip-path=\"url(#brand-vsmart-clip0)\"> <path d=\"M7.83727 30.551C8.83979 32.246 9.75963 34.4061 10.2764 36.3181C10.5348 37.2793 10.6898 38.1785 10.6898 38.9226C10.6898 39.6254 10.6278 40.3179 10.5244 41L14.0901 35.3156C14.3898 34.8919 14.6482 34.4784 14.8859 34.0547L16.7463 31.0885C20.436 25.2904 16.4776 18.6758 16.0125 17.942C16.0125 17.942 10.3074 8.49559 10.2867 8.46458C9.40823 7.02798 8.78811 5.73607 8.36437 4.57852C7.74425 2.85253 8.168 1.67431 8.6951 0.940509C9.24286 0.289387 9.72862 0 9.72862 0C6.21463 0.857827 5.48083 4.15478 5.48083 4.15478C3.98221 8.39224 6.52469 12.9914 7.08279 13.9113L8.57107 16.2057L11.8163 21.2493C11.9507 21.4767 12.0851 21.7247 12.2298 22.0245C13.0876 23.4817 13.532 25.1457 13.532 26.8407C13.532 27.7709 13.3976 28.701 13.1289 29.6002L12.6225 31.2745C12.6225 31.2745 12.5605 30.8611 12.4985 30.4167C12.4365 29.8379 12.3434 29.2591 12.2091 28.6804C12.0644 28.0602 11.8577 27.4608 11.5993 26.8717C11.5786 26.82 11.558 26.7787 11.5373 26.727C11.496 26.634 11.4546 26.5513 11.4133 26.4583C11.3616 26.3549 11.3099 26.2516 11.2479 26.1482C11.2272 26.1069 11.2066 26.0655 11.1756 26.0242C11.1032 25.9002 11.0205 25.7658 10.9482 25.6418L5.6772 17.2909C5.59452 17.1669 5.05708 16.278 5.05708 16.278C3.72383 14.025 3.05204 12.0819 2.74198 10.511C2.60762 9.8185 2.69031 9.10537 3.03137 8.48525C3.11405 8.31989 3.1864 8.23721 3.1864 8.23721C1.49141 9.4361 0.93331 10.759 0.93331 10.759C0.871298 10.8727 0.809287 10.9864 0.75761 11.1104C-1.35078 15.5339 1.7498 20.7532 2.32857 21.7351C2.35958 21.7971 6.72106 28.67 7.83727 30.551Z\" fill=\"#DA5545\"></path> <path d=\"M21.4571 27.5435L21.6328 27.2644L22.6043 25.7555L23.3381 24.6083C24.8677 21.9211 24.8367 19.7921 23.3691 17.725L21.9842 15.782C21.9842 15.782 20.6509 14.0146 20.2995 13.0741C19.8861 11.9166 19.9068 11.1208 20.1238 10.573C20.1342 10.5317 20.1548 10.5007 20.1755 10.4696C20.1858 10.449 20.1962 10.4283 20.1962 10.4283C20.6716 9.47746 21.7568 9.39478 21.7568 9.39478C20.0618 8.79533 17.5193 9.38444 16.8475 11.7926C16.0724 14.5521 17.0336 16.7225 18.8009 19.3166L19.8964 20.8876C20.0308 21.0943 20.1342 21.301 20.2272 21.5284C21.8705 25.4144 18.4288 32.246 18.4288 32.246L18.5012 32.1427C18.5115 32.1324 18.5115 32.122 18.5218 32.1014L18.5942 31.998C18.6252 31.9463 18.6665 31.874 18.7182 31.812L18.9663 31.4192C18.9973 31.3675 19.0283 31.3159 19.0696 31.2642L19.1523 31.1402C19.1833 31.0885 19.2143 31.0472 19.2453 30.9955L19.4003 30.7474C19.4624 30.6441 19.5347 30.5407 19.6071 30.4374L20.3202 29.3418L20.3615 29.2798L21.2917 27.8329C21.3434 27.7192 21.3951 27.6262 21.4571 27.5435Z\" fill=\"#DA5545\"></path> <path d=\"M51.5224 30.768C52.0081 30.9954 52.5352 31.0988 53.083 31.0988C53.6721 31.0988 54.1785 31.0264 54.5816 30.8921C54.9847 30.7474 55.3361 30.5717 55.6048 30.3546C55.8735 30.1376 56.0906 29.8999 56.2353 29.6622C56.38 29.4141 56.4833 29.1868 56.5557 28.9594C56.628 28.7423 56.6693 28.546 56.6797 28.3909C56.7004 28.1739 56.7004 28.1326 56.7004 28.1326C56.7004 27.7088 56.6383 27.3367 56.5143 27.0267C56.3903 26.7166 56.2249 26.4582 56.0389 26.2412L56.0286 26.2309C55.8425 26.0138 55.6255 25.8485 55.3878 25.7244C55.1604 25.6004 54.9227 25.5074 54.7056 25.4247C54.4886 25.3524 54.2819 25.3007 54.1062 25.2697C53.9305 25.249 53.8168 25.2283 53.7548 25.218C53.4757 25.1663 53.238 25.1147 53.0107 25.0837C52.7936 25.0423 52.6179 24.9906 52.4732 24.9183C52.3285 24.8459 52.2252 24.7529 52.1425 24.6186C52.0598 24.4945 52.0185 24.3085 52.0185 24.0708C52.0185 23.7504 52.1528 23.492 52.4112 23.3163C52.6799 23.1303 53.052 23.0373 53.5378 23.0373C53.7755 23.0476 53.9925 23.0683 54.1992 23.1096C54.3749 23.151 54.5506 23.213 54.716 23.306C54.8813 23.3887 55.0054 23.5024 55.0984 23.6574L55.1397 23.7297L56.628 22.6135L56.5763 22.5515C56.2249 22.1588 55.8012 21.8487 55.3051 21.6213C54.809 21.394 54.2819 21.2803 53.7341 21.2803C53.145 21.2803 52.6386 21.3423 52.2355 21.4766C51.8324 21.611 51.481 21.7764 51.2123 21.9727C50.9436 22.1691 50.7266 22.3965 50.5819 22.6342C50.4372 22.8719 50.3235 23.0993 50.2511 23.2956C50.1788 23.5024 50.1374 23.6781 50.1271 23.8227C50.1064 23.9984 50.1064 24.0605 50.1064 24.0708C50.1064 24.4429 50.1685 24.7839 50.2821 25.0526C50.3958 25.3317 50.5509 25.5694 50.7266 25.7658C50.9023 25.9621 51.109 26.1275 51.326 26.2619C51.543 26.3859 51.7601 26.4892 51.9565 26.5719C52.1528 26.6546 52.3389 26.7063 52.5146 26.7476C52.7316 26.7993 52.8246 26.8096 52.8556 26.8096C53.1243 26.8613 53.3724 26.913 53.6101 26.9647C53.8375 27.0163 54.0442 27.0887 54.2095 27.192C54.3852 27.2851 54.5093 27.3988 54.6126 27.5538C54.716 27.6985 54.7573 27.8948 54.7573 28.1222C54.7573 28.4426 54.6333 28.7217 54.3646 28.9594C54.0959 29.1971 53.7238 29.3211 53.238 29.3211C52.9797 29.3211 52.7419 29.2901 52.5559 29.2281C52.3699 29.1661 52.2045 29.0937 52.0805 29.0214C51.9565 28.949 51.8634 28.8767 51.8014 28.8147L51.6464 28.6597L50.1891 29.7655L50.2408 29.8275C50.6129 30.2409 51.0366 30.551 51.5224 30.768Z\" fill=\"#333333\"></path> <path d=\"M68.0071 24.9078V29.817L69.8158 31.202V21.1768L64.7515 25.0215L59.6769 21.1768V31.202L61.4959 29.817V24.9078L64.7412 27.3676L68.0071 24.9078Z\" fill=\"#333333\"></path> <path d=\"M47.7086 16.3608L42.479 27.2955L37.2287 16.3608H34.9136L42.479 31.471L50.0237 16.3608H47.7086Z\" fill=\"#333333\"></path> <path d=\"M102.889 21.3008H94.4343V23.0474H97.7726V31.1089H99.5813V23.0474H102.889V21.3008Z\" fill=\"#333333\"></path> <path d=\"M76.9678 25.1356L78.4664 28.2155H75.4692L76.9678 25.1356ZM79.2312 29.7761L79.8823 31.1094H82.0734L76.9678 21.1875L71.8828 31.1094H74.0739L74.725 29.7761H79.2312Z\" fill=\"#333333\"></path> <path d=\"M86.1662 25.404V23.0579H89.7938C89.9902 23.0682 90.1556 23.1095 90.3106 23.2026C90.4346 23.2749 90.5586 23.3886 90.662 23.5436C90.7653 23.6986 90.817 23.926 90.817 24.2154C90.817 24.5151 90.7653 24.7425 90.662 24.9079C90.5483 25.0732 90.4346 25.1869 90.3003 25.2593C90.1556 25.342 89.9902 25.3936 89.8042 25.404H86.2902H86.1662ZM90.8584 31.109H92.8737L90.6517 27.1506L90.7964 27.0989C90.8377 27.0886 90.8894 27.0679 90.9514 27.0473H90.9617C91.1788 26.9646 91.4165 26.8199 91.6645 26.6029C91.9126 26.3858 92.1399 26.0861 92.3363 25.7037C92.5327 25.3213 92.636 24.8252 92.636 24.2361C92.636 23.8743 92.5947 23.5436 92.512 23.2646C92.4293 22.9855 92.326 22.7478 92.1916 22.5411C92.0676 22.3344 91.9022 22.1587 91.7369 22.0243C91.5612 21.89 91.3958 21.766 91.2201 21.6626C90.8067 21.4456 90.3313 21.3215 89.8042 21.2905H84.3575V31.109H86.1662V27.1713H88.6569L90.8584 31.109Z\" fill=\"#333333\"></path> </g> <defs> <clipPath id=\"brand-vsmart-clip0\"> <rect width=\"102.867\" height=\"41\" fill=\"white\" transform=\"translate(0.0217285)\"></rect> </clipPath> </defs> </svg>",
+
+
+"client_home_icon1.jpg": "",
+
+
+"client_home_icon2.jpg": "",
+
+
+"client_home_icon3.jpg": "",
+
+
+"client_home_icon4.jpg": "",
+
+
+"client_home_icon5.jpg": "",
+
+
+"home_slider_show": true,
+
+
+"slide_1_img.jpg": "",
+
+
+"slide_1_mb.jpg": "",
+
+
+"slide_2_img_show": true,
+
+
+"slide_2_img.jpg": "",
+
+
+"slide_2_mb.jpg": "",
+
+
+"slide_3_img_show": false,
+
+
+"slide_3_img.jpg": "",
+
+
+"slide_3_mb.jpg": "",
+
+
+"slide_4_img_show": false,
+
+
+"slide_4_img.jpg": "",
+
+
+"slide_4_mb.jpg": "",
+
+
+"slide_home_heading_1": "",
+
+
+"btn_slide_home": "Mua ngay",
+
+
+"btn_slide_home_1": "",
+
+
+"slide_home_heading_2": "Mang đến cho khách hàng những sản phẩm và dịch vụ tốt nhất",
+
+
+"btn_slide_home_2": "",
+
+
+"slide_home_heading_3": "",
+
+
+"btn_slide_home_3": "",
+
+
+"slide_home_heading_4": "",
+
+
+"btn_slide_home_4": "",
+
+
+"home_slide_cover": true,
+
+
+"home_slider_cover": true,
+
+
+"about04_banner_show": true,
+
+
+"about04_banner_bkg.jpg": "",
+
+
+"about04_banner_txtcolor": "#ffffff",
+
+
+"about_slide_1_show": true,
+
+
+"about_slide_1_img.jpg": "",
+
+
+"about_slide_1_alt": "",
+
+
+"about_slide_1_link": "/collections/all",
+
+
+"about_slide_2_show": true,
+
+
+"about_slide_2_img.jpg": "",
+
+
+"about_slide_2_alt": "",
+
+
+"about_slide_2_link": "/collections/all",
+
+
+"about_slide_3_show": false,
+
+
+"about_slide_3_img.jpg": "",
+
+
+"about_slide_3_alt": "",
+
+
+"about_slide_3_link": "/collections/all",
+
+
+"about04_team_1_show": false,
+
+
+"about04_team_1_img.jpg": "",
+
+
+"about04_team_1_alt": "hình ảnh",
+
+
+"about03_title_text1": "Giới thiệu bối cảnh của chúng tôi",
+
+
+"about03_title_text2": "Công trình của công ty thực hiện trên khắp cả nước luôn là những công trình nổi bật, phức tạp, đòi hỏi công nghệ xây dựng cập nhật nhất hiện nay.",
+
+
+"about-information_show": true,
+
+
+"about-overall_show": true,
+
+
+"about04_services_1_show": true,
+
+
+"about04_services_1_text": "Kiến trúc hiệu quả",
+
+
+"about04_services_1_desc": "Lorem Ipsum is simply dummy text of the printing and typesetting indstry. lpsum has been the",
+
+
+"about04_services_2_show": true,
+
+
+"about04_services_2_text": "Máy móc hiện đại",
+
+
+"about04_services_2_desc": "Lorem Ipsum is simply dummy text of the printing and typesetting indstry. lpsum has been the",
+
+
+"about04_services_3_show": true,
+
+
+"about04_services_3_text": "Chất lượng dịch vụ",
+
+
+"about04_services_3_desc": "Lorem Ipsum is simply dummy text of the printing and typesetting indstry. lpsum has been the",
+
+
+"about04_overall_show": true,
+
+
+"collection_title1": "BỐI CẢNH DỰ ÁN",
+
+
+"collection_title2": "Dự án kinh doanh",
+
+
+"collection_desc": "Công trình của công ty thực hiện trên khắp cả nước luôn là những công trình nổi bật, phức tạp, đòi hỏi công nghệ xây dựng cập nhật nhất hiện nay.",
+
+
+"about04_services_1_img.jpg": "",
+
+
+"about04_services_2_img.jpg": "",
+
+
+"about04_services_3_img.jpg": "",
+
+
+"page_contact_title": "Liên hệ với GAGO",
+
+
+"page_contact_show": false,
+
+
+"page_contact_image.jpg": "",
+
+
+"breadcrumb_show": true,
+
+
+"breadcrumb_bkg.jpg": "",
+
+
+"breadcrumb_txtcolor": "#ff0000",
+
+
+"blogs_title": "Tin tức mới nhất",
+
+
+"link_social_linkedin": "",
+
+
+"header_03_email": "kinhdoanh.gago@gmail.com",
+
+
+"header_03_phone": "0966821112",
+
+
+"header_02_color_bkg_logo": "#eccd1f",
+
+
+"about01_banner_show": true,
+
+
+"about01_banner_bkg.jpg": "",
+
+
+"about01_infor_show": true,
+
+
+"about01_infor_title": "GAGO",
+
+
+"about01_infor_desc": "Chuyên lĩnh vực Xây Dựng - Thiết Kế - Nội Thất\n",
+
+
+"about01_infor_1_show": true,
+
+
+"about01_infor_1_ico.png": "",
+
+
+"about01_infor_1_text": "Trách nhiệm",
+
+
+"about01_infor_1_desc": "Cam kết sản phẩm, dịch vụ với chất lượng tốt nhất, tuân thủ chặt chẽ các luật định, quy định và tiêu chuẩn áp dụng\n\n",
+
+
+"about01_infor_2_show": true,
+
+
+"about01_infor_2_ico.png": "",
+
+
+"about01_infor_2_text": "Chuyên nghiệp",
+
+
+"about01_infor_2_desc": "Thiết lập và Coi trọng các quy trình, quy chuẩn của hệ thống.",
+
+
+"about01_infor_3_show": true,
+
+
+"about01_infor_3_ico.png": "",
+
+
+"about01_infor_3_text": "Sáng tạo",
+
+
+"about01_infor_3_desc": "Kiên trì và bền bỉ tìm ra các giải pháp sáng tạo và linh hoạt để đạt được mục tiêu đề ra.",
+
+
+"about01_team_show": true,
+
+
+"about01_team_title": "Đội ngũ nhân viên",
+
+
+"about01_team_desc": "Chúng tôi tạo dựng môi trường làm việc thân thiện cho nhân viên, các cấp quản lý luôn lắng nghe, thấu hiểu, hỗ trợ cho nhân viên mình có thể phát huy mọi tiềm năng .\n",
+
+
+"about01_team_1_show": true,
+
+
+"about01_team_1_img.jpg": "",
+
+
+"about01_team_1_name": "Huỳnh Linh Đan",
+
+
+"about01_team_1_postion": "Nhân viên 1",
+
+
+"about01_team_2_show": true,
+
+
+"about01_team_2_img.jpg": "",
+
+
+"about01_team_2_name": "Nguyễn Văn A",
+
+
+"about01_team_2_postion": "Nhân viên 2",
+
+
+"about01_team_3_show": true,
+
+
+"about01_team_3_img.jpg": "",
+
+
+"about01_team_3_name": "Trần Văn C",
+
+
+"about01_team_3_postion": "Nhân viên 3",
+
+
+"about01_team_4_show": true,
+
+
+"about01_team_4_img.jpg": "",
+
+
+"about01_team_4_name": "Nguyễn Văn B",
+
+
+"about01_team_4_postion": "Nhân viên 4",
+
+
+"about01_services_show": true,
+
+
+"about01_services_title": "Tại sao chọn chúng tôi",
+
+
+"about01_services_desc": "Vì sứ mệnh tạo nên những giá trị thương hiệu, chúng tôi đã, đang và sẽ luôn nỗ lực hết mình vì sự phát triển – khẳng định thương hiệu Việt, mang lại những giá trị lâu dài cho doanh nghiệp.\n",
+
+
+"about01_services_1_show": true,
+
+
+"about01_services_1_ico.png": "",
+
+
+"about01_services_1_text": "Giá trị cốt lõi",
+
+
+"about01_services_1_desc": "Với cốt lõi luôn xem khách hàng là bạn hàng. Chúng tôi mong muốn đem đến cho các khách hàng, đối tác của mình những sản phẩm, dịch vụ với chất lượng vượt trội.\n",
+
+
+"about01_services_2_show": true,
+
+
+"about01_services_2_ico.png": "",
+
+
+"about01_services_2_text": "Tầm nhìn và Sứ mệnh",
+
+
+"about01_services_2_desc": "Với phương châm “Chất lượng thật - Giá trị thật”, chúng tôi luôn nỗ lực không ngừng nhằm nâng cao chất lượng dịch vụ để khách hàng được hưởng các dịch vụ tốt nhất\n",
+
+
+"about01_services_3_show": true,
+
+
+"about01_services_3_ico.png": "",
+
+
+"about01_services_3_text": "Thế mạnh của chúng tôi?",
+
+
+"about01_services_3_desc": "Cam kết đem lại giá trị thực sự cho khách hàng ",
+
+
+"about01_services_4_show": true,
+
+
+"about01_services_4_ico.png": "",
+
+
+"about01_services_4_text": "Hỗ trợ khách hàng 24/7",
+
+
+"about01_services_4_desc": "Trong trường hợp Quý Khách hàng có ý kiến đóng góp/khiếu nại liên quan đến chất lượng sản phẩm, Quý Khách hàng vui lòng liên hệ đường dây chăm sóc khách hàng của chúng tôi.\n",
+
+
+"about01_services_5_show": true,
+
+
+"about01_services_5_ico.png": "",
+
+
+"about01_services_5_text": "Đổi trả, hoàn tiền",
+
+
+"about01_services_5_desc": "Nếu nhận được sản phẩm bị lỗi ngoại quan (có dấu hiệu bị trầy xước, hư hỏng bên ngoài, bể vỡ ) , quý khách vui lòng liên hệ trong vòng 48h kể từ khi nhận hàng thành công.\n",
+
+
+"about01_services_6_show": true,
+
+
+"about01_services_6_ico.png": "",
+
+
+"about01_services_6_text": "Chính sách bảo mật",
+
+
+"about01_services_6_desc": "Chúng tôi coi trọng việc bảo mật thông tin và sử dụng các biện pháp tốt nhất để bảo vệ thông tin cũng như việc thanh toán của khách hàng.\n",
+
+
+"about03_services_1_img.jpg": "",
+
+
+"about03_services_2_img.jpg": "",
+
+
+"about03_services_3_img.jpg": "",
+
+
+"about03_team_1_alt": "",
+
+
+"bg_about_us_home": "#f7f7f7",
+
+
+"bg_client_home": "#f7f7f7",
+
+
+"about03_team_1_img_show": false,
+
+
+"about03_banner_img_show": true,
+
+
+"about03_services_1_number": "01",
+
+
+"about03_services_2_number": "02",
+
+
+"about03_services_3_number": "03",
+
+
+"shop_article_bg": "#f7fbf9",
+
+
+"shop_article_border": "#e0f1e9",
+
+
+"shop_article_link": "#333333",
+
+
+"text_messenger_mb": "Chat với Trợ lý Hara",
+
+
+"header_01_color_bkg_logo": "#edcd1f",
+
+
+"header_03_color_bkg_logo": "#E8E8E8",
+
+
+"collection_product_home_btn": "Xem thêm",
+
+
+"about03_content_page": "gioi-thieu-2",
+
+
+"header_03_fb": "https://www.facebook.com/xaydunggago"
+
+},
+
+"presets": {}
+}

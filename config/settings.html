@@ -1,0 +1,2289 @@
+<style>
+	input[type=checkbox] {zoom: 1.5;}	
+	td:first-child,td>label,th>label{font-weight: bold!important;}
+	td>p,th>p{font-weight: 100!important;}
+	#content .section .col-md-3 { display: none }
+	#content .col-md-9 { width: 100% }
+	.setnd { border: 1px solid #eee; padding: 20px 0px}
+	#tabs li{float:left;padding:5px 20px;background:#eee;margin:0px 5px}
+	.activeta { background: #272727  !important }
+	.lala { border: 1px solid #272727  !important }
+	#tabs-1 { display: block }
+	#tabs { float: left }
+	h2.heading.active {color: rgb(0, 0, 0);background:#F5FBFF;}
+	.open h2.heading {color: #fff  !important ;background: #58B3F0  !important ;}
+	.hd{font-size:18px;line-height:1.3;margin:0px;padding:10px}
+	th>p,td>p{font-weight:100!important;margin:0px;line-height:15px;white-space:initial}
+	.theme-settings-form input[type=text], .theme-settings-form textarea {width: 100%;}
+	#content {white-space: normal;}
+	.theme-settings-form td.menu {max-width: 260px;}
+	.theme-settings-form td.sf-w{ width:170px!important; }
+	strong.news-ft{  color: #000; font-style: italic; display: block;}
+	.ml5 {margin-left:0!important;margin-top:5px!important;}
+	table.table-img tr {vertical-align: top;}
+	table.table-img tr td label {color: #000;background: #f5fbff;}
+	.theme-settings-form fieldset>table.table-img>tbody>tr>td{width:auto!important;}
+	.theme-settings-form fieldset .field-width-auto{width:auto!important;min-width:300px;}
+	.hd.text {font-size: 14px; }
+</style>
+<p class="hd text">
+	- Để chỉnh sửa các mục khác nhau, bạn có thể click vào tên từng mục để mở phần cần sửa. Sau khi chỉnh sửa, bạn nhấn nút Lưu ở góc phải màn hình để hoàn tất.
+	- Để website đẹp, hình sản phẩm của bạn nên cùng 1 tỉ lệ với nhau hoặc tốt nhất là hình vuông
+</p>
+<fieldset>
+	<legend>1. Thiết lập tổng quát</legend>
+	<div id="tabs-0" class="setnd set-cf col-sm-12 ">
+		<!--logo -->
+		<fieldset>
+			<legend>1. Logo và Favicon</legend>
+			<table>
+				<tr>
+					<td colspan="2">
+						<h3>Logo</h3>
+						<p>(Kích thước hiển thị tối đa là 300x80 pixel, tự động điều chỉnh nếu file của bạn lớn hơn kích thước này.)</p>
+					</td>
+				</tr>
+				<tr>
+					<th>
+						<label for="use_logo">Hiển thị logo</label>
+					</th>
+					<td><input type="checkbox" id="use_logo" name="use_logo" value="1" /></td>
+				</tr>
+				<tr>
+					<td><label for="logo">Chọn Logo</label></td>
+					<td>
+						<input type="file" id="logo" name="logo.png" />
+					</td>
+				</tr>
+				<tr>
+					<td colspan="2">
+						<h3>Favicon</h3>
+						<p>Biểu tượng website của bạn trên trình duyệt, kích thước chuẩn: 32x32 pixel</p>
+					</td>
+				</tr>
+				<tr>
+					<td><label for="favicon">Chọn favicon</label></td>
+					<td>
+						<input type="file" id="favicon" name="favicon.png"/>
+					</td>
+				</tr>
+			</table>
+		</fieldset>
+		<!-- Màu sắc -->
+		<fieldset>
+			<legend>2. Màu sắc</legend>
+			<table>
+				<tr><td colspan="2"><h3>Màu tổng quát</h3></td></tr>
+				<tr class="horizontal">
+					<th><label for="shop_text_color">Màu chữ toàn trang</label></th>
+					<td><input  name="shop_text_color" class="color" value="#333333"/></td>
+				</tr>
+				<tr class="horizontal">
+					<th><label for="shop_title_color">Màu chữ tiêu đề</label></th>
+					<td><input  name="shop_title_color" class="color" value="#333333"/></td>
+				</tr>
+				<tr class="horizontal">
+					<th><label for="btn_bg_shop">Màu chủ đạo</label></th>
+					<td><input  name="btn_bg_shop" class="color" value="#ffffff"/></td>
+				</tr>
+				<tr class="horizontal">
+					<th>
+						<label for="shop_text_hover_color">Màu chữ khi hover</label>
+						<p>Đường dẫn liên kết khi hover</p>
+					</th>
+					<td>
+						<input id="shop_text_hover_color" name="shop_text_hover_color" class="color" value="#ff6517" />
+					</td>
+				</tr>
+				<tr><td colspan="2"><h3>Màu phụ lục (trang chi biết bài viết)</h3>	</td>	</tr>	
+				<tr>
+					<th><label for="shop_article_bg">Màu nền</label></th>
+					<td><input  name="shop_article_bg" id="shop_article_bg" class="color"/></td>
+				</tr>
+				<tr>
+					<th><label for="shop_article_border">Màu border</label></th>
+					<td><input  name="shop_article_border" id="shop_article_border" class="color"/></td>
+				</tr>
+				<tr>
+					<th><label for="shop_article_link">Màu chữ</label></th>
+					<td><input  name="shop_article_link" id="shop_article_link" class="color"/></td>
+				</tr>
+			</table>
+		</fieldset>
+		<!-- Main menu -->
+		<fieldset>
+			<legend>3. Mục Menu chính</legend>
+			<table>
+				<tr>
+					<td><label for="mainmenu_link">Chọn menu chính</label></td>
+					<td><select name="mainmenu_link" class="linklist" /></td>
+				</tr>
+				<tr>
+					<td colspan="2">
+						<h3>Thông tin liên hệ dưới menu mobile</h3>
+					</td>
+				</tr>
+				<tr>
+					<td><label>Tiêu đề</label></td>
+					<td><input type="text" name="title_help_menu_mb" /></td>
+				</tr>
+				<tr>
+					<td><label>Nhập số điện thoại</label></td>
+					<td><input type="text" name="hotline_mb" /></td>
+				</tr>
+				<tr>
+					<td><label>Nhập Email</label></td>
+					<td><input type="text" name="email_mb" /></td>
+				</tr>
+			</table>
+		</fieldset>
+		<!--  Hình ảnh chia sẻ trang chủ lên facebook -->
+		<fieldset>
+			<legend>4. Hình ảnh chia sẻ trang chủ lên facebook</legend>
+			<table>			
+				<tr>
+					<td colspan="2">
+						<p>Hình ảnh nên có kích thước 1200x630 hoặc là hình vuông. Và kích thước không được nhiều hơn 8mb.</p>
+					</td>
+				</tr>
+				<tr>
+					<td><label for="share_fb_home">Hình ảnh chia sẻ trang chủ</label></td>
+					<td><input type="file" id="share_fb_home" name="share_fb_home.png" data-max-width="1200" data-max-height="630" /></td>
+				</tr>
+			</table>
+		</fieldset>
+		<!--  Harafunnel -->
+		<fieldset>
+			<legend>5. Harafunnel</legend>
+			<table>	
+				<tr>
+					<th><label>Hiển thị</label></th>
+					<td><input type="checkbox" name="use_chatbot" value="1" /></td>
+				</tr>
+				<tr>
+					<td><label>Code ID</label></td>
+					<td><input type="text" name="code_messenger_mb" value="" /></td>
+				</tr>
+				<tr>
+					<td><label for="text_messenger_mb">Ghi chú</label><p>Hiển thị dưới mobile khi "Nhóm Icons" được chọn </p></td>
+					<td><input type="text" name="text_messenger_mb" id="text_messenger_mb" /></td>
+				</tr>
+				<tr>
+					<td colspan="2">
+						<p class="guide"><a target="_blank" href="//support.harafunnel.com/support/solutions/articles/42000038791-c%C3%B4ng-c%E1%BB%A5-customer-chat-">Hướng dẫn lấy mã javascript</a></p>
+						<p class="guide">Đọc hướng dẫn, đến bước "Cài đặt Javascript", bạn chỉ cần copy mã id như hình dưới và dán vào khung Code ID trên.</p>
+						<p class="guide"><img width="300" src="//file.hstatic.net/1000329159/file/huongdan_45ee451fca804a70a105685db4dfcc5f.png"></p>
+					</td>
+				</tr>
+			</table>
+		</fieldset>
+		<!--  Nhóm icon sharing -->
+		<fieldset>
+			<legend>6. Nhóm Icons</legend>
+			<table>
+				<tr>
+					<td><label>Hiển thị?</label></td>
+					<td><input type="checkbox"  name="addthis_iconList_show" value="1" /></td>
+				</tr>
+			</table>
+			<table>
+				<tr><td colspan="2"><h3>6.1 Icon Hotline</h3></td></tr>
+				<tr>
+					<td><label>Hiển thị?</label></td>
+					<td><input type="checkbox"  name="addthis_icon1_show" value="1" /></td>
+				</tr>
+				<tr class="horizontal">
+					<th><label for="addthis_icon1_color1">Màu 1</label></th>
+					<td><input  name="addthis_icon1_color1" class="color" value="#e8434c"/></td>
+				</tr>
+				<tr class="horizontal">
+					<th><label for="addthis_icon1_color2">Màu 2</label></th>
+					<td><input name="addthis_icon1_color2" class="color" value="#d61114"/></td>
+				</tr>
+				<tr>
+					<td><label>Ghi chú</label></td>
+					<td><input type="text" id="addthis_icon1_tootlip" name="addthis_icon1_tootlip" value="" class="field-width-auto"/></td>
+				</tr>
+				<tr>
+					<td><label>Số điện thoại</label><p style="font-size:85%">Chỉ nhập sổ</p></td>
+					<td><input type="text" id="addthis_icon1_action" name="addthis_icon1_action" value="" class="field-width-auto" /></td>
+				</tr>
+			</table>
+			<table>
+				<tr><td colspan="2"><h3>6.2 Icon Zalo</h3></td></tr>
+				<tr>
+					<td><label>Hiển thị?</label></td>
+					<td><input type="checkbox"  name="addthis_icon2_show" value="1" /></td>
+				</tr>
+				<tr class="horizontal">
+					<th><label for="addthis_icon2_color1">Màu 1</label></th>
+					<td><input  name="addthis_icon2_color1" class="color" value="#3985f7"/></td>
+				</tr>
+				<tr class="horizontal">
+					<th><label for="addthis_icon2_color2">Màu 2</label></th>
+					<td><input  name="addthis_icon2_color2" class="color" value="#1272e8"/></td>
+				</tr>
+				<tr>
+					<td><label>Ghi chú</label></td>
+					<td><input type="text" id="addthis_icon2_tootlip" name="addthis_icon2_tootlip" value="" class="field-width-auto"/></td>
+				</tr>
+				<tr>
+					<td><label>Đường dẫn Zalo</label><p><small>Chỉ nhập sổ</small></p></td>
+					<td><input type="text" id="addthis_icon2_action" name="addthis_icon2_action" value="" class="field-width-auto" /></td>
+				</tr>
+			</table>
+			<table>
+				<tr><td colspan="2"><h3>6.3 Icon Email</h3></td></tr>
+				<tr>
+					<td><label>Hiển thị?</label></td>
+					<td><input type="checkbox"  name="addthis_icon3_show" value="1" /></td>
+				</tr>
+				<tr class="horizontal">
+					<th><label for="addthis_icon3_color1">Màu 1</label></th>
+					<td><input  name="addthis_icon3_color1" class="color" value="#70f3ff"/></td>
+				</tr>
+				<tr class="horizontal">
+					<th><label for="addthis_icon3_color2">Màu 2</label></th>
+					<td><input  name="addthis_icon3_color2" class="color" value="#00dcf0"/></td>
+				</tr>
+				<tr>
+					<td><label>Ghi chú</label></td>
+					<td><input type="text" id="addthis_icon3_tootlip" name="addthis_icon3_tootlip" value="" class="field-width-auto"/></td>
+				</tr>
+				<tr><td colspan="2">Thiết lập nội dung popup</td></tr>
+				<tr>
+					<td><label>Tiêu đề popup đăng kí</label></td>
+					<td><input type="text" id="addthis_icon3_title" name="addthis_icon3_title" value="" class="field-width-auto"/></td>
+				</tr>
+
+				<tr>
+					<td><label>Tiêu đề popup đăng ký thành công</label></td>
+					<td><input type="text" id="addthis_icon3_title2" name="addthis_icon3_title2" value="" class="field-width-auto"/></td>
+				</tr>
+				<tr>
+					<td><label>Nội dung popup đăng ký thành công</label></td>
+					<td><textarea  rows="4" cols="50" id="addthis_icon3_content" name="addthis_icon3_content" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+				</tr>
+			</table>
+			<table>
+				<tr><td colspan="2"><h3>6.4 Màu icon Address</h3></td></tr>
+				<tr>
+					<td><label>Hiển thị?</label></td>
+					<td><input type="checkbox"  name="addthis_icon4_show" value="1" /></td>
+				</tr>
+				<tr class="horizontal">
+					<th><label for="addthis_icon4_color1">Màu 1</label></th>
+					<td><input  name="addthis_icon4_color1" class="color" value="#f5ae16"/></td>
+				</tr>
+				<tr class="horizontal">
+					<th><label for="addthis_icon4_color2">Màu 2</label></th>
+					<td><input  name="addthis_icon4_color2" class="color" value="#d99009"/></td>
+				</tr>
+				<tr>
+					<td><label>Ghi chú</label></td>
+					<td><input type="text" id="addthis_icon4_tootlip" name="addthis_icon4_tootlip" value="" class="field-width-auto"/></td>
+				</tr>
+				<tr>
+					<td><label>Đường dẫn</label></td>
+					<td><input type="text" id="addthis_icon4_action" name="addthis_icon4_action" value="" class="field-width-auto"/></td>
+				</tr>
+			</table>
+		</fieldset>
+		<!-- Popup contact -->
+		<fieldset>
+			<legend>7. Popup đăng ký nhận thông tin</legend>
+			<table>
+				<tr>
+					<td><label>Hiển thị?</label></td>
+					<td><input type="checkbox"  name="popup_contact_show" value="1" /></td>
+				</tr>
+				<tr class="horizontal">
+					<th><label>Chọn Popup</label></th>
+					<td>
+						<select name="popup_contact_select" id="popup_contact_select" >
+							<option value="popupBanner">Popup Banner</option>
+							<option value="popupForm">Popup form đăng kí</option>
+						</select>
+					</td>
+				</tr>
+				<tr>
+					<td><label>Thời gian hiển thị Popup (Tương đương 1 = 1 giây)</label>
+					</td>
+					<td><input type='number' name='popup_contact_time'/></td>
+				</tr>
+				<tr>
+					<td colspan="2">
+						<h3>Popup Banner</h3>
+					</td>
+				</tr>
+				<tr>
+					<td><label for="popup_contact_banner">Hình ảnh</label>
+						<p>
+							Hình ảnh có kích thước hiển thị tốt nhất là 650x400 pixel
+						</p>
+					</td>
+					<td><input type="file" id="popup_contact_banner" name="popup_contact_banner.jpg"  value="" /></td>
+				</tr>
+				<tr>
+					<td><label>Alt</label></td>
+					<td><input type="text" name="popup_contact_alt" value="Các ưu đãi của chúng tôi" /></td>
+				</tr>
+				<tr>
+					<td><label>Đường dẫn</label></td>
+					<td><input type="text" name="popup_contact_link" value="/" /></td>
+				</tr>
+				<tr>
+					<td colspan="2">
+						<h3>Popup form đăng kí</h3>
+					</td>
+				</tr>
+				<tr>
+					<td><label for="popup_contact_bkg">Hình nền</label>
+						<p>
+							Hình ảnh có kích thước hiển thị tốt nhất là 650x400 pixel
+						</p>
+					</td>
+					<td><input type="file" id="popup_contact_bkg" name="popup_contact_bkg.jpg" value=""/></td>
+				</tr>
+				<tr>
+					<td><label>Tiêu đề</label></td>
+					<td><input type="text" name="popup_contact_title" value="Hãy đến với chúng tôi" /></td>
+				</tr>
+				<tr>
+					<td><label>Nội dung</label></td>
+					<td><input type="text" name="popup_contact_content" value="Chúng tôi sẽ cập nhật các chương trình khuyến mãi đến bạn." /></td>
+				</tr>
+				<tr>
+					<td><label>Chương trình 1</label></td>
+					<td><input type="text" name="popup_contact_description_1" value="Giảm giá sản phẩm" /></td>
+				</tr>
+				<tr>
+					<td><label>Chương trình 2</label></td>
+					<td><input type="text" name="popup_contact_description_2" value="Sản phẩm mới" /></td>
+				</tr>
+				<tr>
+					<td><label>Chương trình 3</label></td>
+					<td><input type="text" name="popup_contact_description_3" value="Sản phẩm bán chạy" /></td>
+				</tr>
+			</table>
+		</fieldset>
+		<fieldset>
+			<legend>8. Breadcrumb </legend>
+			<table>
+				<tr>
+					<td>
+						<label for="breadcrumb_bkg">Hình ảnh</label>
+						<p>Kích thước hiển thị 1920x420 pixel</p>
+					</td>
+					<td><input type="file" name="breadcrumb_bkg.jpg" id="breadcrumb_bkg"/></td>
+				</tr>
+			</table>
+		</fieldset>
+	</div>
+</fieldset>
+<fieldset class="test">
+	<legend> 2. Header</legend>
+	<div id="tabs-7" class="setnd col-sm-12">
+		<div class="col-sm-12">
+			<table>
+				<tr class="horizontal">
+					<th><label>Chọn kiểu hiển thị</label></th>
+					<td>
+						<select name="header_style_select" id="header_style_select">
+							<option value="header-1">Kiểu hiển thị 1</option>
+							<option value="header-2">Kiểu hiển thị 2</option>
+							<option value="header-3">Kiểu hiển thị 3</option>
+						</select>
+					</td>
+				</tr>
+			</table>
+			<fieldset>
+				<legend> 1. Kiểu hiển thị 1</legend>
+				<div id="tabs-7-1" class=" row" style="padding:15px 0">
+					<div class="col-sm-6">
+						<img src="https://file.hstatic.net/200000357211/file/header-02_ce7875854dd14e798d1613eec17216cd.jpg" width="94%"style="float: right;">
+					</div>
+					<div class="col-sm-6">
+						<table>
+							<tr><td colspan="2"><h3>Thanh top bar</h3></td></tr>	
+							<tr>
+								<td><label for="header_01_top_bar_bg">Màu nền</label></td>
+								<td><input type="text" class="color" name="header_01_top_bar_bg" /></td>
+							</tr>
+							<tr>
+								<td><label for="header_01_top_bar_bg">Màu chữ</label></td>
+								<td><input type="text" class="color" name="header_01_top_bar_text" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thanh header</h3></td></tr>	
+							<tr>
+								<td><label for="header_01_color_text">Màu chữ</label></td>
+								<td><input type="text" class="color" name="header_01_color_text" /></td>
+							</tr>
+							<tr>
+								<td><label for="header_01_color_bkg">Màu nền</label></td>
+								<td><input type="text" class="color" name="header_01_color_bkg" /></td>
+							</tr>
+							<tr>
+								<td><label for="header_01_color_bkg_logo">Màu nền logo</label></td>
+								<td><input type="text" class="color" name="header_01_color_bkg_logo" /></td>
+							</tr>
+						</table>
+					</div>
+				</div>
+			</fieldset>	
+			<fieldset>
+				<legend> 2. Kiểu hiển thị 2</legend>
+				<div id="tabs-7-2" class=" row" style="padding:15px 0">
+					<div class="col-sm-6">
+						<img src="https://file.hstatic.net/200000357211/file/header-01_687988293ec44f28823ef245d5d518bd.jpg" width="94%"style="float: right;">
+					</div>
+					<div class="col-sm-6">
+						<table>
+							<tr><td colspan="2"><h3>Thanh top bar</h3></td></tr>	
+							<tr>
+								<td><label for="header_02_top_bar_bg">Màu nền</label></td>
+								<td><input type="text" class="color" name="header_02_top_bar_bg" /></td>
+							</tr>
+							<tr>
+								<td><label for="header_02_top_bar_text">Màu chữ</label></td>
+								<td><input type="text" class="color" name="header_02_top_bar_text" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thanh header</h3></td></tr>	
+							<tr>
+								<td><label for="header_02_color_text">Màu chữ</label></td>
+								<td><input type="text" class="color" name="header_02_color_text" /></td>
+							</tr>
+							<tr>
+								<td><label for="header_02_color_bkg">Màu nền</label></td>
+								<td><input type="text" class="color" name="header_02_color_bkg" /></td>
+							</tr>
+							<tr>
+								<td><label for="header_02_color_bkg_logo">Màu nền logo</label></td>
+								<td><input type="text" class="color" name="header_02_color_bkg_logo" /></td>
+							</tr>
+						</table>
+					</div>
+				</div>
+			</fieldset>	
+			<fieldset>
+				<legend> 3. Kiểu hiển thị 3</legend>
+				<div id="tabs-7-3" class=" row" style="padding:15px 0">
+					<div class="col-sm-6">
+						<img src="https://file.hstatic.net/200000357211/file/header-03_2dbda2fec2f845fcb19c8072eec1905b.jpg" width="94%"style="float: right;">
+					</div>
+					<div class="col-sm-6">
+						<table>
+							<tr><td colspan="2"><h3>Thanh top bar</h3></td></tr>	
+							<tr>
+								<td><label for="header_03_top_bar_bg">Màu nền</label></td>
+								<td><input type="text" class="color" name="header_03_top_bar_bg" /></td>
+							</tr>
+							<tr>
+								<td><label for="header_03_top_bar_text">Màu chữ</label></td>
+								<td><input type="text" class="color" name="header_03_top_bar_text" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thanh header</h3></td></tr>	
+							<tr>
+								<td><label for="header_03_color_text">Màu chữ</label></td>
+								<td><input type="text" class="color" name="header_03_color_text" /></td>
+							</tr>
+							<tr>
+								<td><label for="header_03_color_bkg">Màu nền</label></td>
+								<td><input type="text" class="color" name="header_03_color_bkg" /></td>
+							</tr>
+							<tr>
+								<td><label for="header_03_color_bkg_logo">Màu nền logo</label></td>
+								<td><input type="text" class="color" name="header_03_color_bkg_logo" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thông tin</h3></td></tr>
+							<tr>
+								<td><label>Email</label></td>
+								<td><input type="text" name="header_03_email" /></td>
+							</tr>
+							<tr>
+								<td><label>Số điện thoại</label></td>
+								<td><input type="text" name="header_03_phone" /></td>
+							</tr>
+              <tr>
+								<td><label>Facebook</label></td>
+								<td><input type="text" name="header_03_fb" /></td>
+							</tr>
+						</table>
+					</div>
+				</div>
+			</fieldset>	
+		</div>
+	</div>
+</fieldset>
+<fieldset class="test">
+	<legend> 3. Trang chủ</legend>
+	<div id="tabs-1" class="setnd col-sm-12">
+		<div class="col-sm-6"><img src="https://file.hstatic.net/200000357211/file/home_eda7bcb86c6a4f998bad1984c1e658bc.jpg" width="94%"style="float: right;"></div>
+		<div class="col-sm-6">
+			<!-- top bar -->
+			<fieldset>
+				<legend>1. Thanh Top bar</legend>
+				<table>
+					<tr>
+						<td><label>Thông tin</label></td>
+						<td><input type="text" name="top_bar_content" /></td>
+					</tr>
+				</table>
+			</fieldset>
+			<!-- Banner background -->
+			<fieldset>
+				<legend>2. Mục banner slide</legend>
+				<table>
+					<tr>
+						<td>Hiển thị nhóm banner slider?</td>
+						<td><input type="checkbox"  name="home_slider_show" value="1" /></td>
+					</tr>
+					<tr>
+						<td colspan="2">
+							<p>- Kích thước banner hiển thị tốt nhất 1920x750 pixel, các banner nên có kích thước bằng nhau.</p>					
+						</td>
+					</tr>
+					<tr>
+						<td>Resize banner (Full màn hình)</td>
+						<td><input type="checkbox"  name="home_slider_cover" value="1" /></td>
+					</tr>
+					<tr><td colspan="2"><h3>Hình 1</h3></td></tr>
+					<tr>
+						<td  colspan="2"><p>- Mặc định banner slider 1 ưu tiên được hiển thị.</p>	</td>
+					</tr>
+					<tr>
+						<td><label for="slide_1_img">Hình ảnh</label></td>
+						<td><input type="file" name="slide_1_img.jpg" id="slide_1_img"/></td>
+					</tr>
+					<tr>
+						<td><label for="slide_1_mb">Hình ảnh mobile</label>
+							<p>(Kích thước ảnh:767x850 pixel)</p>
+						</td>
+						<td><input type="file" name="slide_1_mb.jpg" id="slide_1_mb"/></td>
+					</tr>
+					<tr>
+						<td><label>Chú thích ảnh ALT</label></td>
+						<td><input type="text"  name="slide_1_alt" value="" /></td>
+					</tr>
+					<tr>
+						<td><label>Đường dẫn</label></td>
+						<td><input type="text" id="slide_1_link" name="slide_1_link" value="/collections/all" /></td>
+					</tr>
+					<tr>
+						<td><label>Tiêu đề</label></td>
+						<td><input type="text" name="slide_home_heading_1" /></td>
+					</tr>
+					<tr>
+						<td><label>Nút button</label></td>
+						<td><input type="text" name="btn_slide_home_1" /></td>
+					</tr>
+
+					<tr><td colspan="2"><h3>Hình 2</h3></td></tr>
+					<tr>
+						<td><label for="slide_2_img_show">Hiển thị</label></td>
+						<td><input type="checkbox" id="slide_2_img_show" name="slide_2_img_show" value="1"/></td>
+					</tr>
+					<tr>
+						<td><label for="slide_2_img">Hình ảnh</label></td>
+						<td><input type="file" name="slide_2_img.jpg" id="slide_2_img"/></td>
+					</tr>
+					<tr>
+						<td><label for="slide_2_mb">Hình ảnh mobile</label>
+							<p>(Kích thước ảnh:767x850 pixel)</p>
+						</td>
+						<td><input type="file" name="slide_2_mb.jpg" id="slide_2_mb"/></td>
+					</tr>
+					<tr>
+						<td><label>Chú thích ảnh ALT</label></td>
+						<td><input type="text"  name="slide_2_alt" value="" /></td>
+					</tr>
+					<tr>
+						<td><label>Đường dẫn</label></td>
+						<td><input type="text" id="slide_2_link" name="slide_2_link" value="/collections/all" /></td>
+					</tr>
+					<tr>
+						<td><label>Tiêu đề</label></td>
+						<td><input type="text" name="slide_home_heading_2" /></td>
+					</tr>
+					<tr>
+						<td><label>Nút button</label></td>
+						<td><input type="text" name="btn_slide_home_2" /></td>
+					</tr>
+
+					<tr><td colspan="2"><h3>Hình 3</h3></td></tr>
+					<tr>
+						<td><label for="slide_3_img_show">Hiển thị</label></td>
+						<td><input type="checkbox" id="slide_3_img_show" name="slide_3_img_show" value="1"/></td>
+					</tr>
+					<tr>
+						<td><label for="slide_3_img">Hình ảnh</label></td>
+						<td><input type="file" name="slide_3_img.jpg" id="slide_3_img"/></td>
+					</tr>
+					<tr>
+						<td><label for="slide_3_mb">Hình ảnh mobile</label>
+							<p>(Kích thước ảnh:767x850 pixel)</p>
+						</td>
+						<td><input type="file" name="slide_3_mb.jpg" id="slide_3_mb"/></td>
+					</tr>
+					<tr>
+						<td><label>Chú thích ảnh ALT</label></td>
+						<td><input type="text"  name="slide_3_alt" value="" /></td>
+					</tr>
+					<tr>
+						<td><label>Đường dẫn</label></td>
+						<td><input type="text" id="slide_3_link" name="slide_3_link" value="/collections/all" /></td>
+					</tr>
+					<tr>
+						<td><label>Tiêu đề</label></td>
+						<td><input type="text" name="slide_home_heading_3" /></td>
+					</tr>
+					<tr>
+						<td><label>Nút button</label></td>
+						<td><input type="text" name="btn_slide_home_3" /></td>
+					</tr>
+
+					<tr><td colspan="2"><h3>Hình 4</h3></td></tr>
+					<tr>
+						<td><label for="slide_4_img_show">Hiển thị</label></td>
+						<td><input type="checkbox" id="slide_4_img_show" name="slide_4_img_show" value="1"/></td>
+					</tr>
+					<tr>
+						<td><label for="slide_4_img">Hình ảnh</label></td>
+						<td><input type="file" name="slide_4_img.jpg" id="slide_4_img"/></td>
+					</tr>
+					<tr>
+						<td><label for="slide_4_mb">Hình ảnh mobile</label>
+							<p>(Kích thước ảnh:767x850 pixel)</p>
+						</td>
+						<td><input type="file" name="slide_4_mb.jpg" id="slide_4_mb"/></td>
+					</tr>
+					<tr>
+						<td><label>Chú thích ảnh ALT</label></td>
+						<td><input type="text"  name="slide_4_alt" value="" /></td>
+					</tr>
+					<tr>
+						<td><label>Đường dẫn</label></td>
+						<td><input type="text" name="slide_4_link" value="/collections/all" /></td>
+					</tr>
+					<tr>
+						<td><label>Tiêu đề</label></td>
+						<td><input type="text" name="slide_home_heading_4" /></td>
+					</tr>
+					<tr>
+						<td><label>Nút button</label></td>
+						<td><input type="text" name="btn_slide_home_4" /></td>
+					</tr>
+				</table>
+			</fieldset>
+			<!-- Dịch vụ -->
+			<fieldset>
+				<legend>3. Dịch vụ</legend>
+				<table>
+					<tr>
+						<td><label>Hiển thị ?</label></td>
+						<td><input type="checkbox" name="services_home_show" /></td>  
+					</tr>
+					<tr>
+						<td><label>Tiêu đề</label></td>
+						<td><input type="text" name="services_home_heading" /></td>
+					</tr>
+					<tr><td colspan="2"><h3>Dịch vụ 1</h3></td></tr>
+					<tr>
+						<td><label>Hiển thị ?</label></td>
+						<td><input type="checkbox" name="services_home_1_show" /></td>  
+					</tr>
+					<tr>
+						<td><label for="services_home_image_1">Chọn hình ảnh</label><p>
+							Kích thước hình ảnh 760x600 pixel
+							</p></td>
+						<td><input type="file" id="services_home_image_1" name="services_home_image_1.jpg" data-max-width="" data-max-height=""/></td>
+					</tr>
+					<tr>
+						<td><label>Tên dịch vụ</label></td>
+						<td><input type="text" name="services_home_title_1" /></td>
+					</tr>
+					<tr>
+						<td><label>Mô tả</label></td>
+						<td>
+							<textarea rows="4" cols="50"name="services_home_desc_1" class="text long" style="margin: 0px; height: 60px; width: 200px;" />
+						</td>
+					</tr>
+					<tr>
+						<td><label>Liên kết tới</label></td>
+						<td><input type="text" name="services_home_link_1" /></td>
+					</tr>
+					<tr><td colspan="2"><h3>Dịch vụ 2</h3></td></tr>
+					<tr>
+						<td><label>Hiển thị ?</label></td>
+						<td><input type="checkbox" name="services_home_2_show" /></td>  
+					</tr>
+					<tr>
+						<td><label for="services_home_image_2">Chọn hình ảnh</label><p>
+							Kích thước hình ảnh 760x600 pixel
+							</p></td>
+						<td><input type="file" id="services_home_image_2" name="services_home_image_2.jpg" data-max-width="" data-max-height=""/></td>
+					</tr>
+					<tr>
+						<td><label>Tên dịch vụ</label></td>
+						<td><input type="text" name="services_home_title_2" /></td>
+					</tr>
+					<tr>
+						<td><label>Mô tả</label></td>
+						<td>
+							<textarea rows="4" cols="50"name="services_home_desc_2" class="text long" style="margin: 0px; height: 60px; width: 200px;" />
+						</td>
+					</tr>
+					<tr>
+						<td><label>Liên kết tới</label></td>
+						<td><input type="text" name="services_home_link_2" /></td>
+					</tr>
+					<tr><td colspan="2"><h3>Dịch vụ 3</h3></td></tr>
+					<tr>
+						<td><label>Hiển thị ?</label></td>
+						<td><input type="checkbox" name="services_home_3_show" /></td>  
+					</tr>
+					<tr>
+						<td><label for="services_home_image_3">Chọn hình ảnh</label><p>
+							Kích thước hình ảnh 760x600 pixel
+							</p></td>
+						<td><input type="file" id="services_home_image_3" name="services_home_image_3.jpg" data-max-width="" data-max-height=""/></td>
+					</tr>
+					<tr>
+						<td><label>Tên dịch vụ</label></td>
+						<td><input type="text" name="services_home_title_3" /></td>
+					</tr>
+					<tr>
+						<td><label>Mô tả</label></td>
+						<td>
+							<textarea rows="4" cols="50"name="services_home_desc_3" class="text long" style="margin: 0px; height: 60px; width: 200px;" />
+						</td>
+					</tr>
+					<tr>
+						<td><label>Liên kết tới</label></td>
+						<td><input type="text" name="services_home_link_3" /></td>
+					</tr>
+
+				</table>
+			</fieldset>
+			<!-- Về chúng tôi -->
+			<fieldset>
+				<legend>4. Giới thiệu</legend>
+				<table>
+					<tr>
+						<td><label>Hiển thị ?</label></td>
+						<td><input type="checkbox" name="about_us_home_show" /></td>  
+					</tr>
+					<tr>
+						<th><label for="bg_about_us_home">Màu nền</label></th>
+						<td><input class="color" name="bg_about_us_home" id="bg_about_us_home" value="#f7f7fd" /></td>
+					</tr>
+					<tr>
+						<td><label for="banner_about_us_image">Chọn hình ảnh</label><p>
+							Kích thước hình ảnh 640x960 pixel
+							</p></td>
+						<td><input type="file" id="banner_about_us_image" name="banner_about_us_image.jpg" data-max-width="" data-max-height=""/></td>
+					</tr>
+					<tr>
+						<td><label>Tiêu đề</label></td>
+						<td><input type="text" name="about_us_home_title" /></td>
+					</tr>
+					<tr class="horizontal">
+						<th>
+							<label for="home_about_link">Nội dung hiển thị</label>
+						</th>
+						<td>
+							<select  class="page" value="" name="home_about_page" id="home_about_page" />
+						</td>
+					</tr>
+					<tr><td colspan="2"><h3>Thông tin thêm</h3></td></tr>
+					<tr>
+						<td><label>Thông tin 1</label></td>
+						<td><input type="text" name="about_txt11" /></td>
+					</tr>
+					<tr>
+						<td><label></label></td>
+						<td><input type="text" name="about_txt12" /></td>
+					</tr>
+					<tr>
+						<td><label>Thông tin 2</label></td>
+						<td><input type="text" name="about_txt21" /></td>
+					</tr>
+					<tr>
+						<td><label></label></td>
+						<td><input type="text" name="about_txt22" /></td>
+					</tr>
+					<tr>
+						<td><label>Thông tin 3</label></td>
+						<td><input type="text" name="about_txt31" /></td>
+					</tr>
+					<tr>
+						<td><label></label></td>
+						<td><input type="text" name="about_txt32" /></td>
+					</tr>
+					<tr>
+						<td><label>Thông tin 4</label></td>
+						<td><input type="text" name="about_txt41" /></td>
+					</tr>
+					<tr>
+						<td><label></label></td>
+						<td><input type="text" name="about_txt42" /></td>
+					</tr>
+				</table>
+			</fieldset>
+			<!-- Nhóm sản phẩm -->
+			<fieldset>
+				<legend>5. Nhóm sản phẩm</legend>
+				<table>
+					<tr>
+						<td><label>Hiển thị ?</label></td>
+						<td><input type="checkbox" name="collection_product_home_show" /></td>  
+					</tr>
+					<tr>
+						<td><label>Tiêu đề</label></td>
+						<td><input type="text" name="collection_product_home_title" /></td>
+					</tr>
+					<tr>
+						<td><label>Button</label></td>
+						<td><input type="text" name="collection_product_home_btn" /></td>
+					</tr>
+					<tr>
+						<td><label for="collection_one">Chọn nhóm sản phẩm hiển thị</label></td>
+						<td><select name="collection_one" class="collection" /></td>
+					</tr>
+					<tr class="horizontal">
+						<th><label for="collection_one_limit">Số sản phẩm hiển thị</label></th>
+						<td>
+							<select name="collection_one_limit" id="collection_one_limit">
+								<option value="3">3</option>
+								<option value="6">6</option>
+								<option value="12">12</option>
+								<option value="18">18</option>
+								<option value="18">30</option>
+							</select>
+						</td>
+					</tr>
+				</table>
+			</fieldset>
+			<!-- Nhóm icon -->
+			<fieldset>
+				<legend>6. Nhóm logo khách hàng</legend>
+				<table>
+					<tr>
+						<td><label>Hiển thị ?</label></td>
+						<td><input type="checkbox" name="client_home_show" /></td>  
+					</tr>
+					<tr>
+						<th><label for="bg_client_home">Màu nền</label></th>
+						<td><input class="color" name="bg_client_home" id="bg_client_home" value="#f7f7fd" /></td>
+					</tr>
+					<tr>
+						<td><label>Tiêu đề</label></td>
+						<td><input type="text" name="client_home_title" /></td>
+					</tr>
+					<tr>
+						<td><label for="client_home_icon1">Chọn hình ảnh</label><p>
+							Kích thước hình ảnh 100x100 pixel
+							</p></td>
+						<td><input type="file" id="client_home_icon1" name="client_home_icon1.jpg" data-max-width="" data-max-height=""/></td>
+					</tr>
+					<tr>
+						<td><label></label></td>
+						<td><input type="file" id="client_home_icon2" name="client_home_icon2.jpg" data-max-width="" data-max-height=""/></td>
+					</tr>
+					<tr>
+						<td><label></label></td>
+						<td><input type="file" id="client_home_icon3" name="client_home_icon3.jpg" data-max-width="" data-max-height=""/></td>
+					</tr>
+					<tr>
+						<td><label></label></td>
+						<td><input type="file" id="client_home_icon4" name="client_home_icon4.jpg" data-max-width="" data-max-height=""/></td>
+					</tr>
+					<tr>
+						<td><label></label></td>
+						<td><input type="file" id="client_home_icon5" name="client_home_icon5.jpg" data-max-width="" data-max-height=""/></td>
+					</tr>
+				</table>
+			</fieldset>
+			<!-- Thông tin liên hệ -->
+			<fieldset>
+				<legend>7. Thông tin liên hệ</legend>
+				<table>
+					<tr>
+						<td><label>Hiển thị ?</label></td>
+						<td><input type="checkbox" name="contact_home_show" /></td>  
+					</tr>
+					<tr>
+						<td><label>Tiêu đề</label></td>
+						<td><input type="text" name="contact_home_title" /></td>
+					</tr>
+					<tr><td colspan="2"><h3>Thông tin</h3></td></tr>
+					<tr>
+						<td><label>Địa chỉ</label></td>
+						<td><input type="text" name="contact_home_address" /></td>
+					</tr>
+					<tr>
+						<td><label>Email</label></td>
+						<td><input type="text" name="contact_home_email" /></td>
+					</tr>
+					<tr>
+						<td><label>Số điện thoại</label></td>
+						<td><input type="text" name="contact_home_phone" /></td>
+					</tr>
+					<tr>
+						<td><label>Thời gian làm việc</label></td>
+						<td><input type="text" name="contact_home_time" /></td>
+					</tr>
+				</table>
+			</fieldset>
+			<!-- footer -->
+			<fieldset>
+				<legend>8. Cuối trang</legend>
+				<h3>Mạng xã hội</h3>
+				<table>
+					<tr>
+						<td><label for="show_social_icon_footer">Hiển thị ?</label></td>
+						<td><input type="checkbox"  name="show_social_icon_footer" /></td>
+					</tr>
+					<tr>
+						<td><label>Facebook</label></td>
+						<td><input type="text"  name="link_social_facebook" /></td>
+					</tr>	
+					<tr>
+						<td><label>Linkedin</label></td>
+						<td><input type="text"  name="link_social_linkedin" /></td>
+					</tr>	
+					<tr>
+						<td><label>YouTube</label></td>
+						<td><input type="text"  name="link_social_youtube" /></td>
+					</tr>	
+					<tr>
+						<td><label>Pinterest</label></td>
+						<td><input type="text"  name="link_social_pinterest" /></td>
+					</tr>	
+					<tr>
+						<td><label>Twitter</label></td>
+						<td><input type="text"  name="link_social_twitter" /></td>
+					</tr>	
+					<tr>
+						<td><label>Instagram</label></td>
+						<td><input type="text"  name="link_social_instagram" /></td>
+					</tr>	
+				</table>	
+			</fieldset>		
+		</div>
+	</div>
+</fieldset>
+<fieldset class="test">
+	<legend> 4. Trang dự án (Trang nhóm sản phẩm)</legend>
+	<div id="tabs-2-1" class=" row" style="padding:15px 0;">
+		<div class="col-sm-6"><img src="https://file.hstatic.net/200000357211/file/collectionpage_9134473ca4e642079f0c7101f0ee9e68.jpg" width="94%"style="float: right;">  </div>
+		<div class="col-sm-6">
+			<fieldset>
+				<legend>1. Phân trang</legend>
+				<table>
+					<tr class="horizontal">
+						<th><label for="pagination_limit">Số sản phẩm hiển thị ở mỗi trang</label></th>
+						<td>
+							<select name="pagination_limit" id="pagination_limit">
+								<option value="40">40</option>
+								<option value="24" selected="selected">24</option>
+								<option value="12">12</option>
+								<option value="9">9</option>
+								<option value="6">6</option>
+							</select>
+						</td>
+					</tr>
+				</table>
+			</fieldset>
+		</div>
+	</div>
+</fieldset>
+<fieldset class="test">
+	<legend> 5. Trang chi tiết dự án (Chi tiết sản phẩm)</legend>
+	<div id="tabs-3" class="setnd col-sm-12">
+		<div class="col-sm-12">
+			<fieldset class="test">
+				<legend> 1. Giao diện trang product</legend>
+				<table>
+					<tr>
+						<td><label>Chọn giao diện trang product</label></td>
+						<td class="form-value">
+							<select name="use_product_style">
+								<option value="style-01">Style 1</option>
+								<option value="style-02">Style 2</option>	
+								<option value="style-03">Style 3</option>	
+							</select>
+						</td>
+					</tr>
+				</table>
+				<table class="table-img">
+					<tr class="horizontal">
+						<td><label>Style 1</label></td>
+						<td><label>Style 2</label></td>
+						<td><label>Style 3</label></td>
+					</tr>
+				</table>
+				<table class="table-img">
+					<tr class="horizontal">
+						<td class="width-30-percent" style="margin-right: 10px;"><img src="https://file.hstatic.net/200000357211/file/view-product-01_f486dfdcab2f469d9691041804872b59.jpg" width="100%"></td>
+						<td><img src="https://file.hstatic.net/200000357211/file/view-product-02_7b527983f42e4cd0b0e52364dae61af6.jpg" width="100%"></td>
+						<td><img src="https://file.hstatic.net/200000357211/file/view-product-03_2665d537ed6b495dbbb2e5ed298909a5.jpg" width="100%"></td>
+					</tr>
+				</table>
+			</fieldset>
+			<fieldset class="test">
+				<legend> 2. Thiết lập trang product</legend>
+				<div id="tabs-5-2-1" class=" row" style="padding:15px 0">
+					<div class="col-sm-6">
+						<img src="https://file.hstatic.net/200000357211/file/view-product_cc57958dc6eb40e480c1ac1481860a64.jpg" width="94%"style="float: right;">
+					</div>
+					<div class="col-sm-6">
+						<fieldset>
+							<legend>1. Tab sản phẩm</legend>
+							<table>
+								<tr>
+									<td colspan="2">
+										<h3>Tab 1</h3>
+									</td>
+								</tr>
+								<tr>
+									<td><label>Hiển thị?</label></td>
+									<td><input type="checkbox" name='display_tab_product_1'></td>
+								</tr>	
+								<tr>
+									<td><label>Tiêu đề</label></td>
+									<td><input type="text" name="title_tab_product_1" /></td>
+								</tr>
+								<tr>
+									<td colspan="2">
+										<h3>Tab 2</h3>
+									</td>
+								</tr>
+								<tr>
+									<td><label>Hiển thị?</label></td>
+									<td><input type="checkbox" name='display_tab_product_2'></td>
+								</tr>	
+								<tr>
+									<td><label>Tiêu đề</label></td>
+									<td><input type="text" name="title_tab_product_2" /></td>
+								</tr>
+								<tr>
+									<th><label>Chọn trang nội dung</label></th>
+									<td>
+										<select class="page" name="page_content_tab_2">
+										</select>
+									</td>
+								</tr>
+								<tr>
+									<td colspan="2">
+										<h3>Tab 3</h3>
+									</td>
+								</tr>
+								<tr>
+									<td><label>Hiển thị?</label></td>
+									<td><input type="checkbox" name='display_tab_product_3'></td>
+								</tr>	
+								<tr>
+									<td><label>Tiêu đề</label></td>
+									<td><input type="text" name="title_tab_product_3" /></td>
+								</tr>
+								<tr>
+									<th><label>Chọn trang nội dung</label></th>
+									<td>
+										<select class="page" name="page_content_tab_3">
+										</select>
+									</td>
+								</tr>
+							</table>
+						</fieldset>
+						<fieldset>
+							<legend class="rtepanel">2. Nút share facebook</legend>
+							<table>
+								<tr>
+									<td><label for="show_product_sharing">Hiện nút share facebook</label></td>
+									<td><input type="checkbox" id="show_product_sharing" name="show_product_sharing" checked="checked" /></td>
+								</tr>
+							</table>
+						</fieldset>
+						<fieldset>
+							<legend class="rtepanel">3. Sản phẩm liên quan</legend>
+							<table>
+								<tr>
+									<td><label for="productspg_related_products">Hiện sản phẩm cùng nhóm sản phẩm?</label></td>
+									<td><input type="checkbox" id="productspg_related_products" name="productspg_related_products" checked="checked" /></td>
+								</tr>
+								<tr>
+									<td><label for="productspg_related_title">Tiêu đề</label></td>
+									<td><input type="text" id="productspg_related_title" name="productspg_related_title" value="" /></td>
+								</tr>
+								<tr>
+									<td><label for="productspg_featured_quantity">Số lượng hiển thị</label></td>
+									<td><select id="productspg_featured_quantity" name="productspg_featured_quantity">
+										<option value="12">12</option>
+										<option value="8">8</option>
+										<option value="4">4</option>
+										</select>
+									</td>
+								</tr>
+							</table>
+						</fieldset>
+						<fieldset>
+							<legend class="rtepanel">4. Sản phẩm đã xem</legend>
+							<table>
+								<tr>
+									<td><label for="product_viewed_show">Ẩn / hiện?</label></td>
+									<td><input type="checkbox" id="product_viewed_show" name="product_viewed_show" checked="checked" /></td>
+								</tr>
+								<tr>
+									<td><label for="product_viewed_title">Tiêu đề</label></td>
+									<td><input type="text" id="product_viewed_title" name="product_viewed_title" value="" /></td>
+								</tr>
+							</table>
+						</fieldset>
+					</div>
+				</div>
+			</fieldset>	
+		</div>
+	</div>
+</fieldset>
+
+
+<fieldset class="test">
+	<legend> 6. Trang bài viết</legend>
+	<div id="tabs-4" class="setnd col-sm-12">
+		<div class="col-sm-6">
+			<img src="https://file.hstatic.net/200000357211/file/blog_fe5d89aad9284e668c896d6e16ef8d7b.png" width="94%"style="float: right;">
+		</div>
+		<div class="col-sm-6">
+			<!-- Bài viết mới nhất -->
+			<fieldset>
+				<legend class="rtepanel">1. Bài viết mới nhất (sidebar)</legend>
+				<table>
+					<tr>
+						<td><label for="news_recent_show">Hiển thị danh sách bài viết mới nhất?</label></td>
+						<td><input type="checkbox" id="news_recent_show" name="news_recent_show" value="1" /></td>
+					</tr>
+					<tr>
+						<td><label for="news_recent_title">Tiêu đề</label><p>
+							Mặc định Bài viết mới nhất
+							</p></td>
+						<td><input type="text" id="news_recent_title" name="news_recent_title" value="Bài viết mới nhất" /></td>
+					</tr>
+				</table>
+			</fieldset>
+			<fieldset>
+				<legend>2. Danh mục Blog</legend>
+				<table>
+					<tr>
+						<td><label>Hiển thị</label></td>
+						<td><input type="checkbox" name='show_blog_menu' value='1'></td>
+					</tr>	
+					<tr>
+						<td><label>Tiêu đề</label></td>
+						<td><input type="text" name="title_blog_menu" value="" /></td>
+					</tr>
+					<tr>
+						<th><label>Chọn danh mục</label></th>
+						<td>
+							<select class="linklist" name="blog_menu"></select>
+						</td>
+					</tr>
+				</table>
+			</fieldset>	
+			<fieldset>
+				<legend class="rtepanel">3. Thẻ Tags</legend>
+				<table>
+					<tr>
+						<td><label for="show_blog_tags">Ẩn/hiện?</label></td>
+						<td><input type="checkbox" id="show_blog_tags" name="show_blog_tags" value="1" /></td>
+					</tr>
+					<tr>
+						<td><label for="title_blog_tags">Tiêu đề</label></td>
+						<td><input type="text" id="title_blog_tags" name="title_blog_tags" value="Tags" /></td>
+					</tr>
+				</table>
+			</fieldset>
+			<fieldset>
+				<legend class="rtepanel">4. Phân trang</legend>
+				<table>
+					<tr class="horizontal">
+						<th><label for="pagination_blog_limit">Số bài viết hiển thị ở mỗi trang</label></th>
+						<td>
+							<select name="pagination_blog_limit" id="pagination_blog_limit">
+								<option value="14">14</option>
+								<option value="12">12</option>
+								<option value="10">10</option>
+								<option value="8">8</option>
+								<option value="6" selected="selected" >6</option>
+								<option value="4">4</option>
+								<option value="2">2</option>
+							</select>
+						</td>
+					</tr>
+				</table>
+			</fieldset>	
+		</div>
+	</div>
+</fieldset>
+
+<fieldset class="test">
+	<legend> 7. Trang giới thiệu</legend>
+	<div class="col-sm-12">
+		<fieldset>
+			<legend> 7.1. Trang giới thiệu 1</legend>
+			<div id="tabs-7-2" class=" row" >
+				<div class="col-sm-12">
+					<table>
+						<tr>
+							<td colspan="2">
+								<p class="guide">- Bạn truy cập vào mục <span style="font-weight: bold;">Website</span> trong admin
+									-&gt; Chọn <span style="font-weight: bold;"> Trang nội dung</span> -&gt;<span style="font-weight: bold;"> Tạo trang</span>
+								</p>
+								<p class="guide">- Tại bước tạo trang, trong phần giao diện, chọn <span style="font-weight: bold;">page.about-01</span> và nhấp Lưu.
+								</p></td>
+						</tr>
+					</table>
+				</div>
+				<div class="col-sm-6">
+					<img src="https://file.hstatic.net/200000357211/file/about-us-01_ba7e9288259f4c5babc4a1af56653fc8.jpg" width="94%" style="float: right;">
+				</div>
+				<div class="col-sm-6">
+
+					<fieldset>
+						<legend>1. Banner tiêu đề</legend>
+						<table>
+							<tr>
+								<td><label for="about01_banner_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_banner_show' id="about01_banner_show" value=""></td>
+							</tr>	
+							<tr>
+								<td>
+									<label for="about01_banner_bkg">Hình ảnh</label>
+									<p>Kích thước hiển thị 1900x420 pixel</p>
+								</td>
+								<td><input type="file" name="about01_banner_bkg.jpg" id="about01_banner_bkg"/></td>
+							</tr>
+						</table>
+					</fieldset>	
+					<fieldset>
+						<legend>2. Về chúng tôi</legend>
+						<table>
+							<tr>
+								<td><label for="about01_infor_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_infor_show' id="about01_infor_show"></td>
+							</tr>
+							<tr>
+								<td><label for="about01_infor_title">Tiêu đề</label></td>
+								<td><input type="text" name="about01_infor_title" id="about01_infor_title"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_infor_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_infor_desc" name="about01_infor_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thông tin 1</h3></td></tr>
+							<tr>
+								<td><label for="about01_infor_1_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_infor_1_show' id="about01_infor_1_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_infor_1_ico">Icon</label>
+									<p>Kích thước hiển thị 75x75 pixel</p>
+								</td>
+								<td><input type="file" name="about01_infor_1_ico.png" id="about01_infor_1_ico" data-max-width="100" data-max-height="100"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_infor_1_text">Tiêu đề</label></td>
+								<td><input type="text" name="about01_infor_1_text" id="about01_infor_1_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_infor_1_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_infor_1_desc" name="about01_infor_1_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thông tin 2</h3></td></tr>
+							<tr>
+								<td><label for="about01_infor_2_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_infor_2_show' id="about01_infor_2_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_infor_2_ico">Icon</label>
+									<p>Kích thước hiển thị 75x75 pixel</p>
+								</td>
+								<td><input type="file" name="about01_infor_2_ico.png" id="about01_infor_2_ico" data-max-width="100" data-max-height="100"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_infor_2_text">Tiêu đề</label></td>
+								<td><input type="text" name="about01_infor_2_text" id="about01_infor_2_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_infor_2_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_infor_2_desc" name="about01_infor_2_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thông tin 3</h3></td></tr>
+							<tr>
+								<td><label for="about01_infor_3_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_infor_3_show' id="about01_infor_3_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_infor_3_ico">Icon</label>
+									<p>Kích thước hiển thị 75x75 pixel</p>
+								</td>
+								<td><input type="file" name="about01_infor_3_ico.png" id="about01_infor_3_ico" data-max-width="100" data-max-height="100"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_infor_3_text">Tiêu đề</label></td>
+								<td><input type="text" name="about01_infor_3_text" id="about01_infor_3_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_infor_3_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_infor_3_desc" name="about01_infor_3_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+						</table>
+					</fieldset>			
+					<fieldset>
+						<legend>3. Đội ngũ nhân viên</legend>
+						<table>
+							<tr>
+								<th><label for="bg_banner_team_about">Màu nền</label></th>
+								<td><input class="color" name="bg_banner_team_about" id="bg_banner_team_about" value="#f3f5f6" /></td>
+							</tr>
+							<tr>
+								<th><label for="border_banner_team_about">Màu viền (border)</label></th>
+								<td><input class="color" name="border_banner_team_about" id="border_banner_team_about" value="#e9eaec" /></td>
+							</tr>
+							<tr>
+								<td><label for="about01_team_show">Hiển thị</label></td>
+								<td><input type="checkbox" name="about01_team_show" id="about01_team_show"></td>
+							</tr>
+							<tr>
+								<td><label for="about01_team_title">Tiêu đề</label></td>
+								<td><input type="text" name="about01_team_title" id="about01_team_title"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_team_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_team_desc" name="about01_team_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Nhân viên 1</h3></td></tr>
+							<tr>
+								<td><label for="about01_team_1_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_team_1_show' id="about01_team_1_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_team_1_img">Hình ảnh</label>
+									<p>Kích thước hiển thị 380x380 pixel</p>
+								</td>
+								<td><input type="file" name="about01_team_1_img.jpg" id="about01_team_1_img"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_team_1_name">Tên</label></td>
+								<td><input type="text" name="about01_team_1_name" id="about01_team_1_name"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_team_1_postion">Chức vụ</label></td>
+								<td><input type="text" name="about01_team_1_postion" id="about01_team_1_postion"/></td>
+							</tr>
+							<tr><td colspan="2"><h3>Nhân viên 2</h3></td></tr>
+							<tr>
+								<td><label for="about01_team_2_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_team_2_show' id="about01_team_2_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_team_2_img">Hình ảnh</label>
+									<p>Kích thước hiển thị 380x380 pixel</p>
+								</td>
+								<td><input type="file" name="about01_team_2_img.jpg" id="about01_team_2_img"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_team_2_name">Tên</label></td>
+								<td><input type="text" name="about01_team_2_name" id="about01_team_2_name"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_team_2_postion">Chức vụ</label></td>
+								<td><input type="text" name="about01_team_2_postion" id="about01_team_2_postion"/></td>
+							</tr>
+							<tr><td colspan="2"><h3>Nhân viên 3</h3></td></tr>
+							<tr>
+								<td><label for="about01_team_3_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_team_3_show' id="about01_team_3_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_team_3_img">Hình ảnh</label>
+									<p>Kích thước hiển thị 380x380 pixel</p>
+								</td>
+								<td><input type="file" name="about01_team_3_img.jpg" id="about01_team_3_img"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_team_3_name">Tên</label></td>
+								<td><input type="text" name="about01_team_3_name" id="about01_team_3_name"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_team_3_postion">Chức vụ</label></td>
+								<td><input type="text" name="about01_team_3_postion" id="about01_team_3_postion"/></td>
+							</tr>
+							<tr><td colspan="2"><h3>Nhân viên 4</h3></td></tr>
+							<tr>
+								<td><label for="about01_team_4_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_team_4_show' id="about01_team_4_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_team_4_img">Hình ảnh</label>
+									<p>Kích thước hiển thị 380x380 pixel</p>
+								</td>
+								<td><input type="file" name="about01_team_4_img.jpg" id="about01_team_4_img"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_team_4_name">Tên</label></td>
+								<td><input type="text" name="about01_team_4_name" id="about01_team_4_name"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_team_4_postion">Chức vụ</label></td>
+								<td><input type="text" name="about01_team_4_postion" id="about01_team_4_postion"/></td>
+							</tr>
+						</table>
+					</fieldset>
+					<fieldset>
+						<legend>4. Dịch vụ </legend>
+						<table>
+							<tr>
+								<th><label for="bg_banner_services_about">Màu nền</label></th>
+								<td><input class="color" name="bg_banner_services_about" id="bg_banner_services_about" value="#f3f5f6" /></td>
+							</tr>
+							<tr>
+								<th><label for="border_banner_services_about">Màu viền (border)</label></th>
+								<td><input class="color" name="border_banner_services_about" id="border_banner_services_about" value="#e9eaec" /></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_services_show' id="about01_services_show"></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_title">Tiêu đề</label></td>
+								<td><input type="text" name="about01_services_title" id="about01_services_title" /></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_services_desc" name="about01_services_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 1 </h3></td></tr>
+							<tr>
+								<td><label for="about01_services_1_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_services_1_show' id="about01_services_1_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_services_1_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about01_services_1_ico.png" id="about01_services_1_ico.png"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_1_text">Tiêu đề</label></td>
+								<td><input type="text" name="about01_services_1_text" id="about01_services_1_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_1_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_services_1_desc" name="about01_services_1_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 2 </h3></td></tr>
+							<tr>
+								<td><label for="about01_services_2_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_services_2_show' id="about01_services_2_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_services_2_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about01_services_2_ico.png" id="about01_services_2_ico"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_2_text">Tiêu đề</label></td>
+								<td><input type="text" name="about01_services_2_text" id="about01_services_2_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_2_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_services_2_desc" name="about01_services_2_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 3 </h3></td></tr>
+							<tr>
+								<td><label for="about01_services_3_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_services_3_show' id="about01_services_3_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_services_3_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about01_services_3_ico.png" id="about01_services_3_ico"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_3_text">Tiêu đề</label></td>
+								<td><input type="text" name="about01_services_3_text" id="about01_services_3_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_3_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_services_3_desc" name="about01_services_3_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 4 </h3></td></tr>
+							<tr>
+								<td><label for="about01_services_4_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_services_4_show' id="about01_services_4_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_services_4_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about01_services_4_ico.png" id="about01_services_4_ico"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_4_text">Tiêu đề</label></td>
+								<td><input type="text" name="about01_services_4_text" id="about01_services_4_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_4_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_services_4_desc" name="about01_services_4_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 5 </h3></td></tr>
+							<tr>
+								<td><label for="about01_services_5_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_services_5_show' id="about01_services_5_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_services_5_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about01_services_5_ico.png" id="about01_services_5_ico"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_5_text">Tiêu đề</label></td>
+								<td><input type="text" name="about01_services_5_text" id="about01_services_5_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_5_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_services_5_desc" name="about01_services_5_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 6 </h3></td></tr>
+							<tr>
+								<td><label for="about01_services_6_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about01_services_6_show' id="about01_services_6_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about01_services_6_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about01_services_6_ico.png" id="about01_services_6_ico"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_6_text">Tiêu đề</label></td>
+								<td><input type="text" name="about01_services_6_text" id="about01_services_6_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about01_services_6_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about01_services_6_desc" name="about01_services_6_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+						</table>
+					</fieldset>
+				</div>
+			</div>
+		</fieldset>
+		<fieldset>
+			<legend> 7.2. Trang giới thiệu 2</legend>
+			<div id="tabs-7-2" class=" row" style="padding:15px 0">
+				<div class="col-sm-12">
+					<table>
+						<tr>
+							<td colspan="2">
+								<p class="guide">- Bạn truy cập vào mục <span style="font-weight: bold;">Website</span> trong admin
+									-&gt; Chọn <span style="font-weight: bold;"> Trang nội dung</span> -&gt;<span style="font-weight: bold;"> Tạo trang</span>
+								</p>
+								<p class="guide">- Tại bước tạo trang, trong phần giao diện, chọn <span style="font-weight: bold;">page.about-02</span> và nhấp Lưu.
+								</p></td>
+						</tr>
+					</table>
+				</div>
+				<div class="col-sm-6">
+					<img src="https://file.hstatic.net/200000357211/file/about-us-02_b47b33aad53747489f358ab77b828414.jpg" width="94%" style="float: right;">
+				</div>
+				<div class="col-sm-6">
+					<fieldset>
+						<legend>1. Banner tiêu đề</legend>
+						<table>
+							<tr>
+								<td><label for="about02_banner_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_banner_show' id="about02_banner_show" value=""></td>
+							</tr>	
+							<tr>
+								<td>
+									<label for="about02_banner_bkg">Hình ảnh</label>
+									<p>Kích thước hiển thị 1900x420 pixel</p>
+								</td>
+								<td><input type="file" name="about02_banner_bkg.jpg" id="about02_banner_bkg.jpg"/></td>
+							</tr>
+						</table>
+					</fieldset>	
+					<fieldset>
+						<legend>2. Về chúng tôi</legend>
+						<table>
+							<tr>
+								<td><label for="about02_infor_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_infor_show' id="about02_infor_show"></td>
+							</tr>
+							<tr>
+								<td><label for="about02_infor_title">Tiêu đề</label></td>
+								<td><input type="text" name="about02_infor_title" id="about02_infor_title"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_infor_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_infor_desc" name="about02_infor_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thông tin 1</h3></td></tr>
+							<tr>
+								<td><label for="about02_infor_1_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_infor_1_show' id="about02_infor_1_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_infor_1_ico">Icon</label>
+									<p>Kích thước hiển thị 75x75 pixel</p>
+								</td>
+								<td><input type="file" name="about02_infor_1_ico.png" id="about02_infor_1_ico" data-max-width="100" data-max-height="100"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_infor_1_text">Tiêu đề</label></td>
+								<td><input type="text" name="about02_infor_1_text" id="about02_infor_1_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_infor_1_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_infor_1_desc" name="about02_infor_1_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thông tin 2</h3></td></tr>
+							<tr>
+								<td><label for="about02_infor_2_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_infor_2_show' id="about02_infor_2_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_infor_2_ico">Icon</label>
+									<p>Kích thước hiển thị 75x75 pixel</p>
+								</td>
+								<td><input type="file" name="about02_infor_2_ico.png" id="about02_infor_2_ico" data-max-width="100" data-max-height="100"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_infor_2_text">Tiêu đề</label></td>
+								<td><input type="text" name="about02_infor_2_text" id="about02_infor_2_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_infor_2_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_infor_2_desc" name="about02_infor_2_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thông tin 3</h3></td></tr>
+							<tr>
+								<td><label for="about02_infor_3_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_infor_3_show' id="about02_infor_3_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_infor_3_ico">Icon</label>
+									<p>Kích thước hiển thị 75x75 pixel</p>
+								</td>
+								<td><input type="file" name="about02_infor_3_ico.png" id="about02_infor_3_ico" data-max-width="100" data-max-height="100"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_infor_3_text">Tiêu đề</label></td>
+								<td><input type="text" name="about02_infor_3_text" id="about02_infor_3_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_infor_3_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_infor_3_desc" name="about02_infor_3_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+						</table>
+					</fieldset>		
+					<fieldset>
+						<legend>3. Banner image</legend>
+						<table>
+							<tr>
+								<td><label for="about02_team_show">Hiển thị</label></td>
+								<td><input type="checkbox" name="about02_team_show" id="about02_team_show"></td>
+							</tr>
+
+							<tr><td colspan="2"><h3>Banner hình ảnh 1</h3></td></tr>
+							<tr>
+								<td><label for="about02_team_1_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_team_1_show' id="about02_team_1_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_team_1_img">Hình ảnh</label>
+									<p>Kích thước hiển thị 720x480 pixel</p>
+								</td>
+								<td><input type="file" name="about02_team_1_img.jpg" id="about02_team_1_img"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_team_1_name">Tiêu đề</label></td>
+								<td><input type="text" name="about02_team_1_name" id="about02_team_1_name"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_team_1_postion">Nội dung mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_team_1_postion" name="about02_team_1_postion" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+
+							</tr>
+							<tr><td colspan="2"><h3>Banner hình ảnh 2</h3></td></tr>
+							<tr>
+								<td><label for="about02_team_2_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_team_2_show' id="about02_team_2_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_team_2_img">Hình ảnh</label>
+									<p>Kích thước hiển thị 720x480 pixel</p>
+								</td>
+								<td><input type="file" name="about02_team_2_img.jpg" id="about02_team_2_img"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_team_2_name">Tiêu đề</label></td>
+								<td><input type="text" name="about02_team_2_name" id="about02_team_2_name"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_team_2_postion">Nội dung mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_team_2_postion" name="about02_team_2_postion" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Banner hình ảnh 3</h3></td></tr>
+							<tr>
+								<td><label for="about02_team_3_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_team_3_show' id="about02_team_3_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_team_3_img">Hình ảnh</label>
+									<p>Kích thước hiển thị 720x480 pixel</p>
+								</td>
+								<td><input type="file" name="about02_team_3_img.jpg" id="about02_team_3_img"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_team_3_name">Tiêu đề</label></td>
+								<td><input type="text" name="about02_team_3_name" id="about02_team_3_name"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_team_3_postion">Nội dung mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_team_3_postion" name="about02_team_3_postion" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Banner hình ảnh 4</h3></td></tr>
+							<tr>
+								<td><label for="about02_team_4_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_team_4_show' id="about02_team_4_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_team_4_img">Hình ảnh</label>
+									<p>Kích thước hiển thị 720x480 pixel</p>
+								</td>
+								<td><input type="file" name="about02_team_4_img.jpg" id="about02_team_4_img"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_team_4_name">Tiêu đề</label></td>
+								<td><input type="text" name="about02_team_4_name" id="about02_team_4_name"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_team_4_postion">Nội dung mô tả</label></td>					
+								<td><textarea  rows="4" cols="50" id="about02_team_4_postion" name="about02_team_4_postion" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+						</table>
+					</fieldset>
+					<fieldset>
+						<legend>4. Dịch vụ </legend>
+						<table>
+							<tr>
+								<th><label for="bg_banner_services_about_3">Màu nền</label></th>
+								<td><input class="color" name="bg_banner_services_about_3" id="bg_banner_services_about_3" value="#f7f7fd" /></td>
+							</tr>
+							<tr>
+								<th><label for="border_banner_services_about_3">Màu viền (border)</label></th>
+								<td><input class="color" name="border_banner_services_about_3" id="border_banner_services_about_3" value="#e9eaec" /></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_services_show' id="about02_services_show"></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_title">Tiêu đề</label></td>
+								<td><input type="text" name="about02_services_title" id="about02_services_title" /></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_services_desc" name="about02_services_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 1 </h3></td></tr>
+							<tr>
+								<td><label for="about02_services_1_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_services_1_show' id="about02_services_1_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_services_1_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about02_services_1_ico.png" id="about02_services_1_ico"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_1_text">Tiêu đề</label></td>
+								<td><input type="text" name="about02_services_1_text" id="about02_services_1_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_1_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_services_1_desc" name="about02_services_1_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 2 </h3></td></tr>
+							<tr>
+								<td><label for="about02_services_2_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_services_2_show' id="about02_services_2_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_services_2_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about02_services_2_ico.png" id="about02_services_2_ico"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_2_text">Tiêu đề</label></td>
+								<td><input type="text" name="about02_services_2_text" id="about02_services_2_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_2_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_services_2_desc" name="about02_services_2_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 3 </h3></td></tr>
+							<tr>
+								<td><label for="about02_services_3_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_services_3_show' id="about02_services_3_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_services_3_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about02_services_3_ico.png" id="about02_services_3_ico"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_3_text">Tiêu đề</label></td>
+								<td><input type="text" name="about02_services_3_text" id="about02_services_3_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_3_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_services_3_desc" name="about02_services_3_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 4 </h3></td></tr>
+							<tr>
+								<td><label for="about02_services_4_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_services_4_show' id="about02_services_4_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_services_4_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about02_services_4_ico.png" id="about02_services_4_ico"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_4_text">Tiêu đề</label></td>
+								<td><input type="text" name="about02_services_4_text" id="about02_services_4_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_4_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_services_4_desc" name="about02_services_4_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 5 </h3></td></tr>
+							<tr>
+								<td><label for="about02_services_5_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_services_5_show' id="about02_services_5_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_services_5_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about02_services_5_ico.png" id="about02_services_5_ico"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_5_text">Tiêu đề</label></td>
+								<td><input type="text" name="about02_services_5_text" id="about02_services_5_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_5_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_services_5_desc" name="about02_services_5_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Dịch vụ 6 </h3></td></tr>
+							<tr>
+								<td><label for="about02_services_6_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about02_services_6_show' id="about02_services_6_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about02_services_6_ico">Icon</label>
+									<p>Kích thước hiển thị 50x50 pixel</p>
+								</td>
+								<td><input type="file" name="about02_services_6_ico.png" id="about02_services_6_ico"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_6_text">Tiêu đề</label></td>
+								<td><input type="text" name="about02_services_6_text" id="about02_services_6_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about02_services_6_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about02_services_6_desc" name="about02_services_6_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+						</table>
+					</fieldset>
+				</div>
+			</div>
+		</fieldset>		
+		<fieldset>
+			<legend> 7.3. Trang giới thiệu 3</legend>
+			<div id="tabs-7-2" class=" row" style="padding:15px 0">
+				<div class="col-sm-12">
+					<table>
+						<tr>
+							<td colspan="2">
+								<p class="guide">- Bạn truy cập vào mục <span style="font-weight: bold;">Website</span> trong admin
+									-&gt; Chọn <span style="font-weight: bold;"> Trang nội dung</span> -&gt;<span style="font-weight: bold;"> Tạo trang</span>
+								</p>
+								<p class="guide">- Tại bước tạo trang, trong phần giao diện, chọn <span style="font-weight: bold;">page.about-03</span> và nhấp Lưu.
+								</p></td>
+						</tr>
+					</table>
+				</div>
+				<div class="col-sm-6">
+					<img src="https://file.hstatic.net/200000357211/file/about-us-03_ba8c0b6d1c0740d38c469b516b9bcbe0.jpg" width="94%" style="float: right;">
+				</div>
+				<div class="col-sm-6">
+					<fieldset>
+						<legend>1. Banner tiêu đề</legend>
+						<table>
+							<tr>
+								<td><label for="about03_banner_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about03_banner_show' id="about03_banner_show" value=""></td>
+							</tr>	
+							<tr>
+								<td>
+									<label for="about03_banner_bkg">Hình ảnh</label>
+									<p>Kích thước hiển thị 1900x420 pixel</p>
+								</td>
+								<td><input type="file" name="about03_banner_bkg.jpg" id="about03_banner_bkg"/></td>
+							</tr>
+						</table>
+					</fieldset>	
+					<fieldset>
+						<legend>2. Tổng quan</legend>
+						<table>
+							<tr>
+								<td><label for="about-information_show">Hiển thị</label></td>
+								<td><input type="checkbox" id="about-information_show" name="about-information_show" value="1"/></td>
+							</tr>
+							<tr>
+								<td><label for="about03_title_text1">Tiêu đề 1</label></td>
+								<td><input type="text" name="about03_title_text1" id="about03_title_text1"/></td>
+							</tr>
+							<tr>
+								<td><label for="about03_title_text2">Tiêu đề 2</label></td>
+								<td><input type="text" name="about03_title_text2" id="about03_title_text2"/></td>
+							</tr>
+							<tr class="horizontal">
+								<th>
+									<label for="about03_content_page">Nội dung hiển thị</label>
+								</th>
+								<td>
+									<select  class="page" value="" name="about03_content_page" id="about03_content_page" />
+								</td>
+							</tr>
+							<tr><td colspan="2"><h3>Hình 1</h3></td></tr>
+							<tr>
+								<td colspan="2">
+									<p>- Kích thước banner hiển thị tốt nhất 700x600 pixel, các banner nên có kích thước bằng nhau.</p>					
+								</td>
+							</tr>
+							<tr>
+								<td><label for="about_slide_1_show">Hiển thị</label></td>
+								<td><input type="checkbox" id="about_slide_1_show" name="about_slide_1_show" value="1"/></td>
+							</tr>
+							<tr>
+								<td><label for="about_slide_1_img">Hình ảnh</label></td>
+								<td><input type="file" name="about_slide_1_img.jpg" id="about_slide_1_img"/></td>
+							</tr>
+							<tr>
+								<td><label>Chú thích ảnh ALT</label></td>
+								<td><input type="text"  name="about_slide_1_alt" value="" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Hình 2</h3></td></tr>
+							<tr>
+								<td colspan="2">
+									<p>- Kích thước banner hiển thị tốt nhất 700x600 pixel, các banner nên có kích thước bằng nhau.</p>					
+								</td>
+							</tr>
+							<tr>
+								<td><label for="about_slide_2_show">Hiển thị</label></td>
+								<td><input type="checkbox" id="about_slide_2_show" name="about_slide_2_show" value="1"/></td>
+							</tr>
+							<tr>
+								<td><label for="about_slide_2_img">Hình ảnh</label></td>
+								<td><input type="file" name="about_slide_2_img.jpg" id="about_slide_2_img"/></td>
+							</tr>
+							<tr>
+								<td><label>Chú thích ảnh ALT</label></td>
+								<td><input type="text"  name="about_slide_2_alt" value="" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Hình 3</h3></td></tr>
+							<tr>
+								<td colspan="2">
+									<p>- Kích thước banner hiển thị tốt nhất 700x600 pixel, các banner nên có kích thước bằng nhau.</p>					
+								</td>
+							</tr>
+							<tr>
+								<td><label for="about_slide_3_show">Hiển thị</label></td>
+								<td><input type="checkbox" id="about_slide_3_show" name="about_slide_3_show" value="1"/></td>
+							</tr>
+							<tr>
+								<td><label for="slide_3_img">Hình ảnh</label></td>
+								<td><input type="file" name="about_slide_3_img.jpg" id="slide_3_img"/></td>
+							</tr>
+							<tr>
+								<td><label>Chú thích ảnh ALT</label></td>
+								<td><input type="text"  name="about_slide_3_alt" value="" /></td>
+							</tr>
+						</table>
+					</fieldset>
+					<fieldset>
+						<legend>3. Về chúng tôi </legend>
+						<table>
+							<tr>
+								<td><label for="about03_infor_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about03_infor_show' id="about03_infor_show"></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thông tin 1 </h3></td></tr>
+							<tr>
+								<td><label for="about03_services_1_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about03_services_1_show' id="about03_services_1_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about03_services_1_img.jpg">Hình ảnh</label>
+									<p>Kích thước hiển thị 100x100 pixel</p>
+								</td>
+								<td><input type="file" name="about03_services_1_img.jpg" id="about03_services_1_img.jpg"/></td>
+							</tr>
+							<tr>
+								<td><label for="about03_services_1_text">Tiêu đề</label></td>
+								<td><input type="text" name="about03_services_1_text" id="about03_services_1_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about03_services_1_number">Số</label></td>
+								<td><input type="text" name="about03_services_1_number" id="about03_services_1_number"/></td>
+							</tr>
+							<tr>
+								<td><label for="about03_services_1_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about03_services_1_desc" name="about03_services_1_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thông tin 2 </h3></td></tr>
+							<tr>
+								<td><label for="about03_services_2_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about03_services_2_show' id="about03_services_2_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about03_services_2_img.jpg">Hình ảnh</label>
+									<p>Kích thước hiển thị 100x100 pixel</p>
+								</td>
+								<td><input type="file" name="about03_services_2_img.jpg" id="about03_services_2_img.jpg"/></td>
+							</tr>
+							<tr>
+								<td><label for="about03_services_2_text">Tiêu đề</label></td>
+								<td><input type="text" name="about03_services_2_text" id="about03_services_2_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about03_services_2_number">Số</label></td>
+								<td><input type="text" name="about03_services_2_number" id="about03_services_2_number"/></td>
+							</tr>
+							<tr>
+								<td><label for="about03_services_2_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about03_services_2_desc" name="about03_services_2_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+							<tr><td colspan="2"><h3>Thông tin 3 </h3></td></tr>
+							<tr>
+								<td><label for="about03_services_3_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about03_services_3_show' id="about03_services_3_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about03_services_3_img.jpg">Hình ảnh</label>
+									<p>Kích thước hiển thị 100x100 pixel</p>
+								</td>
+								<td><input type="file" name="about03_services_3_img.jpg" id="about03_services_3_img.jpg"/></td>
+							</tr>
+							<tr>
+								<td><label for="about03_services_3_text">Tiêu đề</label></td>
+								<td><input type="text" name="about03_services_3_text" id="about03_services_3_text"/></td>
+							</tr>
+							<tr>
+								<td><label for="about03_services_3_number">Số</label></td>
+								<td><input type="text" name="about03_services_3_number" id="about03_services_3_number"/></td>
+							</tr>
+							<tr>
+								<td><label for="about03_services_3_desc">Mô tả</label></td>
+								<td><textarea  rows="4" cols="50" id="about03_services_3_desc" name="about03_services_3_desc" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+							</tr>
+						</table>
+					</fieldset>
+					<fieldset>
+						<legend>4. Banner image</legend>
+						<table>
+							<tr>
+								<td><label for="about03_banner_img_show">Hiển thị</label></td>
+								<td><input type="checkbox" name='about03_banner_img_show' id="about03_banner_img_show"></td>
+							</tr>
+							<tr>
+								<td>
+									<label for="about03_team_1_img">Hình ảnh</label>
+									<p>Kích thước hiển thị 1600x400 pixel</p>
+								</td>
+								<td><input type="file" name="about03_team_1_img.jpg" id="about03_team_1_img"/></td>
+							</tr>
+							<tr>
+								<td><label>Chú thích ảnh ALT</label></td>
+								<td><input type="text"  name="about03_team_1_alt" value="" /></td>
+							</tr>
+						</table>
+					</fieldset>
+				</div>
+			</div>
+		</fieldset>		
+	</div>
+</fieldset>
+
+<fieldset class="test">
+	<legend> 8. Trang nội dung</legend>
+	<div class="row">
+		<div class="col-sm-6"><img src="https://file.hstatic.net/200000357211/file/about-us_974b2337d4084274ad4e0b38566945b5.jpg" width="94%"style="float: right;"></div>
+		<div class="col-sm-6">
+			<fieldset>
+				<legend>1. Danh mục page</legend>
+				<table>
+					<tr>
+						<td><label>Hiển thị</label></td>
+						<td><input type="checkbox" name='show_page_menu' value='1'></td>
+					</tr>	
+					<tr>
+						<td><label>Tiêu đề</label></td>
+						<td><input type="text" name="page_menu_title" value="" /></td>
+					</tr>
+					<tr>
+						<th><label>Chọn danh mục</label></th>
+						<td>
+							<select class="linklist" name="page_menu">	</select>
+						</td>
+					</tr>
+				</table>
+			</fieldset>	
+			<fieldset>
+				<legend>2. Banner hình ảnh</legend>
+				<table>
+					<tr>
+						<td><label>Hiển thị</label></td>
+						<td><input type="checkbox" name='show_banner_image_page' value='1'></td>
+					</tr>	
+					<tr>
+						<td><label>Liên kết đến</label></td>
+						<td><input type="text" name="banner_page_href" value="" /></td>
+					</tr>
+					<tr>
+						<th><label for="banner_image_page">Chọn hình ảnh</label><p>kích thước banner hiển thị tốt nhất (800x800 pixel)</p></th>
+						<td><input type="file" id="banner_image_page" name="banner_image_page.jpg" value="" data-max-width="" data-max-height=""/></td>
+					</tr>
+				</table>
+			</fieldset>	
+		</div>
+	</div>
+</fieldset>
+<fieldset class="test">
+	<legend>9. Trang liên hệ</legend>
+	<div id="tabs-6" class="setnd col-sm-12">
+		<div class="col-sm-6"><img src="https://file.hstatic.net/200000357211/file/lien-he_decd136478e149e092d93137a51a422a.jpg" width="94%" style="float: right;"></div>
+		<div class="col-sm-6">
+			<fieldset>
+				<legend>1. Google Maps</legend>
+				<table>
+					<tr>
+						<td><label for="show_google_maps">Hiển thị Google Maps?</label></td>
+						<td><input type="checkbox" id="show_google_maps" name="show_google_maps" checked="checked" /></td>
+					</tr>
+					<tr>
+						<td><label for="google_maps_code">Nhúng mã</label></td>
+						<td><textarea  rows="4" cols="50" id="google_maps_code" name="google_maps_code" class="text long" style="margin: 0px; height: 93px; width: 200px;" /></td>
+					</tr>
+					<tr>
+						<td colspan="2"><p>Xem <a target="_blank" href="https://defaulttheme-
+							theme.myharavan.com/blogs/news/cach-lay-ma-hien-thi-google-maps">cách lấy mã Google Map</a> 
+							để được hướng dẫn cách thêm Google Map vị trí của bạn theo các tài liệu cung cấp</p></td>
+					</tr>
+				</table>
+			</fieldset>
+			<fieldset>
+				<legend>2. Thông tin liên hệ</legend>
+				<h3>Thông tin liên hệ</h3>
+				<table>
+					<tr>
+						<td>
+							<label for="page_contact_title">Tiêu đề</label>
+						</td>
+						<td>
+							<input type="text" class="text" name="page_contact_title" id="page_contact_title" value="" />
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<label for="page_contact_description">Mô tả dưới tiêu đề</label>
+						</td>
+						<td>
+							<input type="text" class="text" name="page_contact_description" id="page_contact_description" value="" />
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<label for="footer_phone">Điện thoại:</label>
+						</td>
+						<td>
+							<input type="text" class="text" name="page_contact_phone" id="page_contact_phone" value="" />
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<label for="footer_address">Địa chỉ:</label>
+						</td>
+						<td>
+							<input type="text" class="text" name="page_contact_address" id="page_contact_address" value="" />
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<label for="footer_email">Email:</label>
+						</td>
+						<td>
+							<input type="text" class="text" name="page_contact_email" id="page_contact_email" value="" />
+						</td>
+					</tr>
+
+				</table>
+			</fieldset>
+		</div>
+	</div>
+</fieldset>
+
+
+

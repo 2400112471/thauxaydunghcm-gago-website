@@ -1,0 +1,3123 @@
+/*[
+	{
+		"name": "Màu sắc",
+		"settings":[
+			{
+				"type": "header",
+				"content": "Màu tổng quát"
+			},
+			{
+				"type": "color",
+				"id": "shop_text_color",
+				"label": "Màu chữ toàn trang",
+				"default": "#252a2b"
+			},
+			{
+				"type": "color",
+				"id": "shop_title_color",
+				"label": "Màu chữ tiêu đề",
+				"default": "#252a2b"
+			},
+			{
+				"type": "color",
+				"id": "btn_bg_shop",
+				"label": "Màu chủ đạo",
+				"default": "#65d1e6"
+			},
+			{
+				"type": "color",
+				"id": "btn_bg_addcart_shop",
+				"label": "Màu  button nút thêm vào giỏ hàng",
+				"default": "#ff0000"
+			},
+			{
+				"type": "color",
+				"id": "shop_text_hover_color",
+				"label": "Màu chữ khi hover",
+				"default": "#65d1e6"
+			},
+			{
+				"type": "header",
+				"content": "Màu footer"
+			},
+			{
+				"type": "color",
+				"id": "footer_bg_color",
+				"label": "Màu nền",
+				"default": "#252525"
+			},
+			{
+				"type": "color",
+				"id": "footer_border_color",
+				"label": "Màu viền border trên dưới",
+				"default": "#8b8888"
+			},
+			{
+				"type": "color",
+				"id": "footer_title_color",
+				"label": "Màu chữ tiêu đề",
+				"default": "#ffffff"
+			},
+			{
+				"type": "color",
+				"id": "footer_text_color",
+				"label": "Màu chữ",
+				"default": "#ffffff"
+			},
+			{
+				"type": "header",
+				"content": "Màu Copyright"
+			},
+			{
+				"type": "color",
+				"id": "footer_bg_color_copyright",
+				"label": "Màu nền",
+				"default": "#252525"
+			},
+			{
+				"type": "color",
+				"id": "footer_text_color_copyright",
+				"label": "Màu chữ",
+				"default": "#b4b4b4"
+			}
+		]
+	},
+	{
+		"name": "Thiết lập tổng quát",
+		"settings":[
+			{
+				"type": "header",
+				"content": "Favicon"
+			},
+			{
+				"type": "image_picker",
+				"id": "favicon",
+				"label": "Chọn favicon",
+				"info": "Kích thước: 32x32"
+			},
+			{
+				"type": "header",
+				"content": "Logo"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_logo",
+				"label": "Ẩn/hiện logo?"
+			},
+			{
+				"type": "image_picker",
+				"id": "logo",
+				"label": "Chọn logo",
+				"info": "Kích thước: 300x80"
+			},
+			{
+				"type": "header",
+				"content": "Menu chính"
+			},
+			{
+				"type": "link_list",
+				"id": "mainmenu_link",
+				"label": "Chọn menu chính desktop"
+			},
+			{
+				"type": "header",
+				"content": "Thông tin liên hệ dưới menu mobile"
+			},
+			{
+				"type": "text",
+				"id": "title_help_menu_mb",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "hotline_mb",
+				"label": "Nhập số điện thoại"
+			},
+			{
+				"type": "text",
+				"id": "email_mb",
+				"label": "Nhập Email"
+			},
+			{
+				"type": "header",
+				"content": "Ảnh share facebook"
+			},
+			{
+				"type": "image_picker",
+				"id": "share_fb_home",
+				"label": "Chọn ảnh",
+				"info": "Kích thước 1200x630 hoặc là hình vuông và dung lượng tối đa 8mb"
+			},
+			{
+				"type": "header",
+				"content": "Harafunnel"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_chatbot",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "textarea",
+				"id": "code_messenger_mb",
+				"label": "Code chatbot",
+				"info": "[Hướng dẫn lấy mã javascript](https://support.harafunnel.com/support/solutions/articles/42000038791-c%C3%B4ng-c%E1%BB%A5-customer-chat-). Đọc hướng dẫn, đến bước 'Cài đặt Javascript', bạn chỉ cần copy mã id [như hình](https://file.hstatic.net/1000329159/file/huongdan_45ee451fca804a70a105685db4dfcc5f.png) và dán vào khung Code ID trên."				
+			},
+			{
+				"type": "header",			
+				"content": "NHÓM ICONS LIÊN HỆ"			
+			},
+			{
+				"type": "checkbox",
+				"id": "addthis_iconList_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "paragraph",
+				"content": "ICON HOTLINE"
+			},
+			{
+				"type": "checkbox",
+				"id": "addthis_icon1_show",
+				"label": "Hiển thị icon hotline?"
+			},
+			{
+				"type": "color",
+				"id": "addthis_icon1_color1",
+				"content": null,
+				"label": "Màu 1",
+				"default": "#e8434c"				
+			},
+			{
+				"type": "color",
+				"id": "addthis_icon1_color2",
+				"content": null,
+				"label": "Màu 2",
+				"default": "#d61114"
+			},
+			{
+				"type": "text",
+				"id": "addthis_icon1_tootlip",
+				"content": null,
+				"label": "Ghi chú",
+				"default": ""
+			},
+			{
+				"type": "text",
+				"id": "addthis_icon1_action",
+				"content": null,
+				"label": "Số điện thoại (Chỉ nhập số)",
+				"default": ""
+			},
+			{
+				"type": "paragraph",
+				"content": "ICON ZALO"
+			},
+			{
+				"type": "checkbox",
+				"id": "addthis_icon2_show",
+				"label": "Hiển thị icon Zalo?"
+			},
+			{
+				"type": "color",
+				"id": "addthis_icon2_color1",
+				"content": null,
+				"label": "Màu 1",
+				"default": "#e8434c"				
+			},
+			{
+				"type": "color",
+				"id": "addthis_icon2_color2",
+				"content": null,
+				"label": "Màu 2",
+				"default": "#d61114"
+			},
+			{
+				"type": "text",
+				"id": "addthis_icon2_tootlip",
+				"content": null,
+				"label": "Ghi chú",
+				"default": ""
+			},
+			{
+				"type": "text",
+				"id": "addthis_icon2_action",
+				"content": null,
+				"label": "Đường dẫn Zalo",
+				"default": ""
+			},
+			{
+				"type": "paragraph",
+				"content": "ICON EMAIL"
+			},
+			{
+				"type": "checkbox",
+				"id": "addthis_icon3_show",
+				"label": "Hiển thị icon Email?"
+			},
+			{
+				"type": "color",
+				"id": "addthis_icon3_color1",
+				"content": null,
+				"label": "Màu 1",
+				"default": "#e8434c"				
+			},
+			{
+				"type": "color",
+				"id": "addthis_icon3_color2",
+				"content": null,
+				"label": "Màu 2",
+				"default": "#d61114"
+			},
+			{
+				"type": "text",
+				"id": "addthis_icon3_tootlip",
+				"content": null,
+				"label": "Ghi chú",
+				"default": ""
+			},
+			{
+				"type": "text",
+				"id": "addthis_icon3_title",
+				"content": null,
+				"label": "Tiêu đề popup đăng kí",
+				"default": ""
+			},
+			{
+				"type": "text",
+				"id": "addthis_icon3_title2",
+				"content": null,
+				"label": "Tiêu đề popup đăng kí thành công",
+				"default": ""
+			},
+			{
+				"type": "textarea",
+				"id": "addthis_icon3_content",
+				"label": "Nội dung popup đăng kí thành công"
+			},
+			{
+				"type": "paragraph",
+				"content": "ICON ĐỊA CHỈ"
+			},
+			{
+				"type": "checkbox",
+				"id": "addthis_icon4_show",
+				"label": "Hiển thị icon địa chỉ?"
+			},
+			{
+				"type": "color",
+				"id": "addthis_icon4_color1",
+				"content": null,
+				"label": "Màu 1",
+				"default": "#e8434c"				
+			},
+			{
+				"type": "color",
+				"id": "addthis_icon4_color2",
+				"content": null,
+				"label": "Màu 2",
+				"default": "#d61114"
+			},
+			{
+				"type": "text",
+				"id": "addthis_icon4_tootlip",
+				"content": null,
+				"label": "Ghi chú",
+				"default": ""
+			},
+			{
+				"type": "text",
+				"id": "addthis_icon4_action",
+				"content": null,
+				"label": "Đường dẫn Zalo",
+				"default": ""
+			}
+		]
+	},
+	{
+		"name": "Popup đăng ký thông tin",
+		"settings":[
+			{
+				"type": "header",
+				"content": "Hiển thị Popup?"
+			},
+			{
+				"type": "checkbox",
+				"id": "popup_contact_show",
+				"label": "Hiển thị Popup?",
+				"default": false
+			},
+			{
+				"type": "select",
+				"id": "popup_contact_select",
+				"label": "Chọn kiểu hiển thị",
+				"options": [
+					{ "value": "popupBanner", "label": "Popup Banner"},
+					{ "value": "popupForm", "label": "Popup form đăng kí"}
+				],
+				"default":  "popupForm"
+			},		
+			{
+				"type": "text",
+				"id": "popup_contact_time",
+				"label": "Thời gian hiện popup",
+				"info": "Tương đương 1 = 1 giây",
+				"default": ""
+			},
+			{
+				"type": "header",
+				"content": "1.1 - Popup Banner"
+			},
+			{
+				"type": "image_picker",
+				"id": "popup_contact_banner",
+				"label": "Hình ảnh",
+				"info": "Kích thước: 650x400 pixel"
+			},
+			{
+				"type": "text",
+				"id": "popup_contact_alt",
+				"label": "ALT",
+				"default": ""
+			},
+			{
+				"type": "text",
+				"id": "popup_contact_link",
+				"label": "Đường dẫn",
+				"default": "/"
+			},
+			{
+				"type": "header",
+				"content": "1.2 - Popup form đăng kí"
+			},
+			{
+				"type": "image_picker",
+				"id": "popup_contact_bkg",
+				"label": "Hình nền",
+				"info": "Kích thước: 650x400 pixel"
+			},
+			{
+				"type": "text",
+				"id": "popup_contact_title",
+				"label": "Tiêu đề",
+				"default": ""
+			},
+			{
+				"type": "textarea",
+				"id": "popup_contact_content",
+				"label": "Nội dung",
+				"default": ""
+			},
+			{
+				"type": "text",
+				"id": "popup_contact_description_1",
+				"label": "Chương trình 1",
+				"default": ""
+			},
+			{
+				"type": "text",
+				"id": "popup_contact_description_2",
+				"label": "Chương trình 2",
+				"default": ""
+			},
+			{
+				"type": "text",
+				"id": "popup_contact_description_3",
+				"label": "Chương trình 3",
+				"default": ""
+			}
+		]
+	},
+	{
+		"name": "Chọn kiểu hiển thị header",
+		"settings":[
+			{
+				"type": "header",
+				"content": "Header"
+			},
+			{
+				"type": "select",
+				"id": "header_style_select",
+				"label": "Chọn kiểu hiển thị",
+				"options": [
+					{ "value": "header-1", "label": "Header style 1"},
+					{ "value": "header-2", "label": "Header style 2"},
+					{ "value": "header-3", "label": "Header style 3"}
+
+				],
+				"default":  "header-1"
+			},
+			{
+				"type": "header",
+				"content": "Header style 1"
+			},
+			{
+				"type": "paragraph",
+				"content": "THANH TOP BAR"
+			},
+			{
+				"type": "color",
+				"id": "header_01_top_bar_bg",
+				"label": "Màu nền",
+				"default": ""
+			},
+			{
+				"type": "color",
+				"id": "header_01_top_bar_bg",
+				"label": "Màu chữ ",
+				"default": ""
+			},
+			{
+				"type": "paragraph",
+				"content": "THANH HEADER"
+			},
+			{
+				"type": "color",
+				"id": "header_01_color_bkg",
+				"label": "Màu nền",
+				"default": ""
+			},
+			{
+				"type": "color",
+				"id": "header_01_color_text",
+				"label": "Màu chữ ",
+				"default": ""
+			},
+			{
+				"type": "header",
+				"content": "Header style 2"
+			},
+			{
+				"type": "paragraph",
+				"content": "THANH TOP BAR"
+			},
+			{
+				"type": "color",
+				"id": "header_02_top_bar_bg",
+				"label": "Màu nền",
+				"default": ""
+			},
+			{
+				"type": "color",
+				"id": "header_02_top_bar_bg",
+				"label": "Màu chữ ",
+				"default": ""
+			},
+			{
+				"type": "paragraph",
+				"content": "THANH HEADER"
+			},
+			{
+				"type": "color",
+				"id": "header_02_color_bkg",
+				"label": "Màu nền",
+				"default": ""
+			},
+			{
+				"type": "color",
+				"id": "header_02_color_text",
+				"label": "Màu chữ ",
+				"default": ""
+			},	
+			{
+				"type": "color",
+				"id": "header_02_color_hover_text",
+				"label": "Màu chữ hover menu ",
+				"default": ""
+			},
+			{
+				"type": "header",
+				"content": "Header style 3"
+			},
+			{
+				"type": "paragraph",
+				"content": "THANH TOP BAR"
+			},
+			{
+				"type": "color",
+				"id": "header_03_top_bar_bg",
+				"label": "Màu nền",
+				"default": ""
+			},
+			{
+				"type": "color",
+				"id": "header_03_top_bar_bg",
+				"label": "Màu chữ ",
+				"default": ""
+			},
+			{
+				"type": "paragraph",
+				"content": "THANH HEADER"
+			},
+			{
+				"type": "color",
+				"id": "header_03_color_bkg",
+				"label": "Màu nền",
+				"default": ""
+			},
+			{
+				"type": "color",
+				"id": "header_03_color_text",
+				"label": "Màu chữ ",
+				"default": ""
+			}
+		]
+	},
+	{
+		"name": "Trang chủ",
+		"settings":[
+			{
+				"type": "header",
+				"content": "Banner Slider"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_slider_home_banner",
+				"label": "Hiển thị?"
+			},
+			{
+				"type": "paragraph",
+				"content": "&#45; Banner slider hiển thị tốt nhất khi hình 1 được ưu tiên hiển thị"
+			},
+			{
+				"type": "image_picker",
+				"id": "slideshow_1",
+				"label": "Chọn slider 1 desktop",
+				"info": "Kích thước: 1920x700"
+			},
+			{
+				"type": "image_picker",
+				"id": "slideshow_1_mb",
+				"label": "Chọn slider 1 hiển thị dưới mobile",
+				"info": "Kích thước: 800x500"
+			},
+			{
+				"type": "text",
+				"id": "slide_1_title",
+				"label": "Tiêu đề slider 1"
+			},
+			{
+				"type": "text",
+				"id": "slide_1_button",
+				"label": "Tên button"
+			},
+			{
+				"type": "text",
+				"id": "slide_1_link",
+				"label": "Liên kết đến"
+			},
+			{
+				"type": "checkbox",
+				"id": "slide_2",
+				"label": "Ẩn/hiện slider 2?"
+			},
+			{
+				"type": "image_picker",
+				"id": "slideshow_2",
+				"label": "Chọn slider 2 desktop",
+				"info": "Kích thước: 1920x700"
+			},
+			{
+				"type": "image_picker",
+				"id": "slideshow_2_mb",
+				"label": "Chọn slider 2 hiển thị dưới mobile",
+				"info": "Kích thước: 800x500"
+			},
+			{
+				"type": "text",
+				"id": "slide_2_title",
+				"label": "Tiêu đề slider 2"
+			},
+			{
+				"type": "text",
+				"id": "slide_2_button",
+				"label": "Tên button"
+			},
+			{
+				"type": "text",
+				"id": "slide_2_link",
+				"label": "Liên kết đến"
+			},
+			{
+				"type": "checkbox",
+				"id": "slide_3",
+				"label": "Ẩn/hiện slider 3?"
+			},
+			{
+				"type": "image_picker",
+				"id": "slideshow_3",
+				"label": "Chọn slider 3 desktop",
+				"info": "Kích thước: 1920x700"
+			},
+			{
+				"type": "image_picker",
+				"id": "slideshow_3_mb",
+				"label": "Chọn slider 3 hiển thị dưới mobile",
+				"info": "Kích thước: 800x500"
+			},
+			{
+				"type": "text",
+				"id": "slide_3_title",
+				"label": "Tiêu đề slider 3"
+			},
+			{
+				"type": "text",
+				"id": "slide_3_button",
+				"label": "Tên button"
+			},
+			{
+				"type": "text",
+				"id": "slide_3_link",
+				"label": "Liên kết đến"
+			},
+			{
+				"type": "checkbox",
+				"id": "slide_4",
+				"label": "Ẩn/hiện slider 4?"
+			},
+			{
+				"type": "image_picker",
+				"id": "slideshow_4",
+				"label": "Chọn slider 4 desktop",
+				"info": "Kích thước: 1920x700"
+			},
+			{
+				"type": "image_picker",
+				"id": "slideshow_4_mb",
+				"label": "Chọn slider 4 hiển thị dưới mobile",
+				"info": "Kích thước: 800x500"
+			},
+			{
+				"type": "text",
+				"id": "slide_4_title",
+				"label": "Tiêu đề slider 4"
+			},
+			{
+				"type": "text",
+				"id": "slide_4_button",
+				"label": "Tên button"
+			},
+			{
+				"type": "text",
+				"id": "slide_4_link",
+				"label": "Liên kết đến"
+			},
+			{
+				"type": "header",
+				"content": " Nhóm sản phẩm 1"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_collection_one_products",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "heading_collection_home",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "description_collection_home",
+				"label": "Mô tả"
+			},
+			{
+				"type": "collection",
+				"id": "collection_home",
+				"label": "Chọn nhóm sản phẩm"
+			},
+			{
+				"type":      "select",
+				"id":        "limit_one_size",
+				"label":     "Số lượng hiển thị",
+				"options": [
+					{
+						"value": "8",
+						"label": "8"
+					},
+					{
+						"value": "12",
+						"label": "12"
+					},
+					{
+						"value": "14",
+						"label": "14"
+					}
+				]
+			},
+			{
+				"type": "header",
+				"content": "Banner background"
+			},
+			{
+				"type": "checkbox",
+				"id": "display_banner_center_home",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "banner_center_home_image",
+				"label": "Chọn hình ảnh",
+				"info": "Kích thước: 1920x1000 pixel"
+			},
+			{
+				"type": "text",
+				"id": "banner_center_home_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "banner_center_home_desc",
+				"label": "Mô tả dưới Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "banner_center_home_button",
+				"label": "Nút button"
+			},
+			{
+				"type": "text",
+				"id": "banner_center_home_button_link",
+				"label": "Liên kết đến"
+			},
+			{
+				"type": "header",
+				"content": " Nhóm sản phẩm 2"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_collection_two_products",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "heading_collection_home_two",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "description_collection_home_two",
+				"label": "Mô tả"
+			},
+			{
+				"type": "collection",
+				"id": "collection_home_two",
+				"label": "Chọn nhóm sản phẩm"
+			},
+			{
+				"type": "header",
+				"content": "Tin tức"
+			},
+			{
+				"type": "checkbox",
+				"id": "display_banner_blog_home",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "banner_blog_home_heading",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "banner_blog_home_description",
+				"label": "Mô tả dưới tiêu đề"
+			},
+			{
+				"type": "blog",
+				"id": "banner_blog_home",
+				"label": "Chọn danh mục tin tức"
+			}
+		]
+	},
+	{
+		"name": "Cuối trang",
+		"settings":[
+			{
+				"type": "header",
+				"content": "Giới thiệu"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_footer1",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "footer1_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "textarea",
+				"id": "footer1_information",
+				"label": "Text giới thiệu"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_logo_bct",
+				"label": "Ẩn/hiện logo bộ công thương?"
+			},
+			{
+				"type": "image_picker",
+				"id": "logo_bct",
+				"label": "Chọn logo"
+			},
+			{
+				"type": "text",
+				"id": "link_logo_bct",
+				"label": "Đường dẫn logo BCT"
+			},	
+			{
+				"type": "header",
+				"content": "Liên kết"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_footer2",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "footer2_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "link_list",
+				"id": "footer_link1_menu",
+				"label": "Chọn menu"
+			},
+			{
+				"type": "header",
+				"content": "Thông tin liên hệ"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_footer3",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "footer3_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "textarea",
+				"id": "footer-address",
+				"label": "Địa chỉ"
+			},
+			{
+				"type": "text",
+				"id": "footer-tell",
+				"label": "Điện thoại"
+			},
+			{
+				"type": "text",
+				"id": "footer-fax",
+				"label": "Fax"
+			},
+			{
+				"type": "text",
+				"id": "footer-email",
+				"label": "Hộp thư"
+			},
+			{
+				"type": "header",
+				"content": "Fanpage"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_footer4",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "footer4_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "fanpage_faceook",
+				"label": "Địa chỉ Fanpage"
+			},
+			{
+				"type": "header",
+				"content": "Mạng xã hội"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_social_icon_footer",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "link_social_facebook",
+				"label": "Đường dẫn Facebook"
+			},
+			{
+				"type": "text",
+				"id": "link_social_youtube",
+				"label": "Đường dẫn Youtube"
+			},
+			{
+				"type": "text",
+				"id": "link_social_pinterest",
+				"label": "Đường dẫn Pinterest"
+			},
+			{
+				"type": "text",
+				"id": "link_social_twitter",
+				"label": "Đường dẫn Twitter"
+			},
+			{
+				"type": "text",
+				"id": "link_social_instagram",
+				"label": "Đường dẫn Instagram"
+			}
+		]
+	},
+	{
+		"name": "Trang nhóm sản phẩm",
+		"settings":[
+			{
+				"type": "header",
+				"content": "Giao diện trang collection"
+			},
+			{
+				"type":      "select",
+				"id":        "use_collection_style",
+				"label":     "Chọn giao diện trang collection",
+				"options": [
+					{
+						"value": "collection_style_01",
+						"label": "Style 1"
+					},
+					{
+						"value": "collection_style_02",
+						"label": "Style 2"
+					}
+				]
+			},
+			{
+				"type": "header",
+				"content": "Banner header"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_collection_image",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "paragraph",
+				"content": "Hình banner được lấy từ các hình đại diện của nhóm sp, nếu nhóm sp không có hình sẽ tự động lấy hình được chịn bên dưới."
+			},
+			{
+				"type": "image_picker",
+				"id": "banner_image_collection",
+				"label": "Chọn hình ảnh hiển thị",
+				"info": "Kích thước: 1920x450 pixel"
+			},
+			{
+				"type": "header",
+				"content": "Phân trang"
+			},
+			{
+				"type":      "select",
+				"id":        "pagination_limit",
+				"label":     "Số lượng hiển thị",
+				"options": [
+					{
+						"value": "8",
+						"label": "8"
+					},
+					{
+						"value": "12",
+						"label": "12"
+					},
+					{
+						"value": "24",
+						"label": "24"
+					},
+					{
+						"value": "40",
+						"label": "40"
+					}
+				]
+			},
+			{
+				"type": "header",
+				"content": "Bộ lọc sản phẩm"
+			},
+			{
+				"type": "checkbox",
+				"id": "collection_filter_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "collection_filter_title",
+				"label": "Tiêu đề "
+			},
+			{
+				"type": "header",
+				"content": "Bộ lọc nhà cung cấp / thương hiệu"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_vendor_filter",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "vendor_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "vendor_limit",
+				"label": "Số lượng hiển thị"
+			},
+			{
+				"type": "header",
+				"content": "Lọc màu sản phẩm"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "header",
+				"content": "Màu 1"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_1",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_1",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_1",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 2"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_2",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_2",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_2",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 3"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_3",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_3",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_3",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 4"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_4",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_4",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_4",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 5"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_5",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_5",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_5",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 6"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_6",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_6",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_6",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 7"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_7",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_7",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_7",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 8"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_8",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_8",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_8",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 9"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_9",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_9",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_9",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 10"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_10",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_10",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_10",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 11"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_11",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_11",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_11",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 12"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_12",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_12",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_12",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 13"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_13",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_13",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_13",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 14"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_14",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_14",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_14",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 15"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_15",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_15",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_15",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 16"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_16",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_16",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_16",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 17"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_17",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_17",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_17",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 18"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_18",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_18",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_18",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 19"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_19",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_19",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_19",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 20"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_20",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_20",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_20",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 21"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_21",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_21",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_21",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 22"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_22",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_22",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_22",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 23"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_23",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_23",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_23",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 24"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_24",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_24",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_24",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 25"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_25",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_25",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_25",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 26"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_26",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_26",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_26",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 27"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_27",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_27",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_27",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 28"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_28",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_28",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_28",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 29"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_29",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_29",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_29",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Màu 30"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_color_filter_30",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "color_name_new_30",
+				"label": "Tên màu"
+			},
+			{
+				"type": "color",
+				"id": "color_code_new_30",
+				"label": "Chọn màu"
+			},
+			{
+				"type": "header",
+				"content": "Bộ lọc kích thước (tùy chỉnh)"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_tag_custom_2",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "tag_title_custom_2",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "textarea",
+				"id": "enter_tag_2",
+				"label": "Nhập Kích thước",
+				"info": "Dung lượng phải được ngăn cách nhau bởi dấu , và không có khoản trắng ở sau Ví dụ:S,M,L..."
+			},
+			{
+				"type": "header",
+				"content": "Bộ lọc giá sản phẩm"
+			},
+			{
+				"type": "checkbox",
+				"id": "use_price_filter",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "price_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "header",
+				"content": "Khoảng giá 1: (nhỏ hơn)"
+			},
+			{
+				"type": "text",
+				"id": "1_price_to",
+				"label": "Nhập giá"
+			},
+			{
+				"type": "header",
+				"content": "Khoảng giá 2:"
+			},
+			{
+				"type": "text",
+				"id": "2_price_from",
+				"label": "Từ"
+			},
+			{
+				"type": "text",
+				"id": "2_price_to",
+				"label": "Đến"
+			},
+			{
+				"type": "header",
+				"content": "Khoảng giá 3:"
+			},
+			{
+				"type": "text",
+				"id": "3_price_from",
+				"label": "Từ"
+			},
+			{
+				"type": "text",
+				"id": "3_price_to",
+				"label": "Đến"
+			},
+			{
+				"type": "header",
+				"content": "Khoảng giá 3:"
+			},
+			{
+				"type": "text",
+				"id": "3_price_from",
+				"label": "Từ"
+			},
+			{
+				"type": "text",
+				"id": "3_price_to",
+				"label": "Đến"
+			},
+			{
+				"type": "header",
+				"content": "Khoảng giá 4:"
+			},
+			{
+				"type": "text",
+				"id": "4_price_from",
+				"label": "Từ"
+			},
+			{
+				"type": "text",
+				"id": "4_price_to",
+				"label": "Đến"
+			},
+			{
+				"type": "header",
+				"content": "Khoảng giá 5: (lớn hơn)"
+			},
+			{
+				"type": "text",
+				"id": "5_price_from",
+				"label": "Nhập giá"
+			}
+		]
+	},
+	{
+		"name": "Trang sản phẩm",
+		"settings":[
+			{
+				"type": "header",
+				"content": "Giao diện trang product"
+			},
+			{
+				"type":      "select",
+				"id":        "use_product_style",
+				"label":     "Chọn giao diện trang product",
+				"options": [
+					{
+						"value": "style-01",
+						"label": "Style 1"
+					},
+					{
+						"value": "style-02",
+						"label": "Style 2"
+					},
+					{
+						"value": "style-03",
+						"label": "Style 3"
+					}
+				]
+			},
+			{
+				"type": "header",
+				"content": "Thông tin vận chuyển"
+			},
+			{
+				"type": "checkbox",
+				"id": "product_deliverly_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "paragraph",
+				"content": "Thông tin 1"
+			},
+			{
+				"type": "checkbox",
+				"id": "product_deliverly_1_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "product_deliverly_1_icon",
+				"label": "Chọn hình ảnh",
+				"info": "Kích thước hiển thị tốt nhất: 30x30"
+			},
+			{
+				"type": "text",
+				"id": "product_deliverly_1_text",
+				"label": "Nội dung"
+			},
+			{
+				"type": "paragraph",
+				"content": "Thông tin 2"
+			},
+			{
+				"type": "checkbox",
+				"id": "product_deliverly_2_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "product_deliverly_2_icon",
+				"label": "Chọn hình ảnh",
+				"info": "Kích thước hiển thị tốt nhất: 30x30"
+			},
+			{
+				"type": "text",
+				"id": "product_deliverly_2_text",
+				"label": "Nội dung"
+			},
+			{
+				"type": "paragraph",
+				"content": "Thông tin 3"
+			},
+			{
+				"type": "checkbox",
+				"id": "product_deliverly_3_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "product_deliverly_3_icon",
+				"label": "Chọn hình ảnh",
+				"info": "Kích thước hiển thị tốt nhất: 30x30"
+			},
+			{
+				"type": "text",
+				"id": "product_deliverly_3_text",
+				"label": "Nội dung"
+			},
+			{
+				"type": "header",
+				"content": "Tab sản phẩm"
+			},
+			{
+				"type": "paragraph",
+				"content": "Tab 1"
+			},
+			{
+				"type": "checkbox",
+				"id": "display_tab_product_1",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "title_tab_product_1",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "paragraph",
+				"content": "Tab 2"
+			},
+			{
+				"type": "checkbox",
+				"id": "display_tab_product_2",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "title_tab_product_2",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "page",
+				"id": "page_content_tab_2",
+				"label": "Chọn trang nội dung"
+			},
+			{
+				"type": "paragraph",
+				"content": "Tab 3"
+			},
+			{
+				"type": "checkbox",
+				"id": "display_tab_product_3",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "title_tab_product_3",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "page",
+				"id": "page_content_tab_3",
+				"label": "Chọn trang nội dung"
+			},
+			{
+				"type": "header",
+				"content": "Sản phẩm liên quan"
+			},
+			{
+				"type": "checkbox",
+				"id": "productspg_related_products",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "productspg_related_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type":      "select",
+				"id":        "productspg_featured_quantity",
+				"label":     "Số lượng hiển thị",
+				"options": [
+					{
+						"value": "5",
+						"label": "5"
+					},
+					{
+						"value": "10",
+						"label": "10"
+					},
+					{
+						"value": "15",
+						"label": "15"
+					}
+				]
+			},
+			{
+				"type": "header",
+				"content": "Sản phẩm đã xem"
+			},
+			{
+				"type": "checkbox",
+				"id": "product_viewed_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "product_viewed_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "header",
+				"content": "Nút share facebook"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_product_sharing",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "header",
+				"content": "Nút liên hệ"
+			},
+			{
+				"type": "text",
+				"id": "hotline_contact_product",
+				"label": "Nhập số điện thoại liên hệ"
+			}
+		]
+	},
+	{
+		"name": "Trang bài viết",
+		"settings":[
+			{
+				"type": "header",
+				"content": "Banner image header blog"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_banner_image_blog",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "banner_image_blog",
+				"label": "Chọn hình ảnh hiển thị ",
+				"info": "Kích thước: 1920x460 pixel"
+			},
+			{
+				"type": "text",
+				"id": "banner_image_blog_alt",
+				"label": "Nhập thuộc tính alt"
+			},
+			{
+				"type": "header",
+				"content": "Phân trang"
+			},
+			{
+				"type":      "select",
+				"id":        "pagination_blog_limit",
+				"label":     "Số bài viết hiển thị ở mỗi trang",
+				"options": [
+					{
+						"value": "2",
+						"label": "2"
+					},
+					{
+						"value": "4",
+						"label": "4"
+					},
+					{
+						"value": "6",
+						"label": "6"
+					},
+					{
+						"value": "8",
+						"label": "8"
+					},
+					{
+						"value": "10",
+						"label": "10"
+					},
+					{
+						"value": "12",
+						"label": "12"
+					},
+					{
+						"value": "14",
+						"label": "14"
+					}
+				]
+			},
+			{
+				"type": "header",
+				"content": "Bài viết mới nhất (sidebar)"
+			},
+			{
+				"type": "checkbox",
+				"id": "news_recent_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "news_recent_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "header",
+				"content": "Danh mục blog"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_blog_menu",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "title_blog_menu",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "link_list",
+				"id": "blog_menu",
+				"label": "Chọn danh mục"
+			},
+			{
+				"type": "header",
+				"content": "Thẻ Tags"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_blog_tags",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "title_blog_tags",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "header",
+				"content": "Mạng xã hội"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_blog_follow",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "title_blog_follow",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "link_follow_facebook_blog",
+				"label": "Đường dẫn Facebook"
+			},
+			{
+				"type": "text",
+				"id": "link_follow_youtube_blog",
+				"label": "Đường dẫn Youtube"
+			},
+			{
+				"type": "text",
+				"id": "link_follow_pinterest_blog",
+				"label": "Đường dẫn Pinterest"
+			},
+			{
+				"type": "text",
+				"id": "link_follow_twitter_blog",
+				"label": "Đường dẫn Twitter"
+			},
+			{
+				"type": "text",
+				"id": "link_follow_instagram_blog",
+				"label": "Đường dẫn Instagram"
+			}
+		]
+	},
+	{
+		"name": "Trang nội dung",
+		"settings":[
+			{
+				"type": "select",
+				"id": "about_style_selected",
+				"label": "Chọn kiểu hiển thị",
+				"options": [
+					{ "value": "about_style_1", "label": "Trang giới thiệu 1"},
+					{ "value": "about_style_2", "label": "Trang giới thiệu 2"},
+					{ "value": "about_style_3", "label": "Trang giới thiệu 3"}
+				],
+				"default":  "about_style_1"
+			},	
+			{
+				"type": "header",
+				"content": "Trang giới thiệu 1"
+			},
+			{
+				"type": "paragraph",
+				"content": "Danh mục page"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_page_menu",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "link_list",
+				"id": "page_menu",
+				"label": "Chọn danh mục"
+			},
+			{
+				"type": "paragraph",
+				"content": "Banner hình ảnh"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_banner_image_page",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "banner_page_href",
+				"label": "Liên kết đến"
+			},
+			{
+				"type": "image_picker",
+				"id": "banner_image_page",
+				"label": "Chọn hình ảnh (kích thước banner hiển thị tốt nhất 800x800 pixel)"
+			},
+			{
+				"type": "header",
+				"content": "Trang giới thiệu 2"
+			},
+			{
+				"type": "paragraph",
+				"content": "Banner tiêu đề"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_banner_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about02_banner_bkg",
+				"label": "Chọn hình ảnh (kích thước banner hiển thị tốt nhất 1900x420 pixel)"
+			},
+			{
+				"type": "color",
+				"id": "about02_banner_txtcolor",
+				"label": "Màu chữ tiêu đề",
+				"default": "#ffffff"
+			},
+			{
+				"type": "paragraph",
+				"content": "Về chúng tôi"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_infor_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "about02_infor_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_infor_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Thông tin 1"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_infor_1_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about02_infor_1_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 75x75 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_infor_1_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_infor_1_desc",
+				"label": "Mô tả"
+			},	
+			{
+				"type": "paragraph",
+				"content": "Thông tin 2"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_infor_2_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about02_infor_2_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 75x75 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_infor_2_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_infor_2_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Thông tin 3"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_infor_3_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about02_infor_3_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 75x75 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_infor_3_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_infor_3_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Đội ngũ nhân viên"
+			},
+			{
+				"type": "color",
+				"id": "bg_banner_team_about",
+				"label": "Màu nền",
+				"default": "#f3f5f6"
+			},
+			{
+				"type": "color",
+				"id": "border_banner_team_about",
+				"label": "Màu viền (border)",
+				"default": "#e9eaec"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_team_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "about02_team_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_team_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Nhân viên 1"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_team_1_show",
+				"label": "Ẩn/hiện?"
+			},	
+			{
+				"type": "image_picker",
+				"id": "about02_team_1_img",
+				"label": "Chọn hình ảnh (kích thước hiển thị tốt nhất 380x380 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_team_1_name",
+				"label": "Tên"
+			},
+			{
+				"type": "text",
+				"id": "about02_team_1_postion",
+				"label": "Chức vụ"
+			},
+			{
+				"type": "paragraph",
+				"content": "Nhân viên 2"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_team_2_show",
+				"label": "Ẩn/hiện?"
+			},	
+			{
+				"type": "image_picker",
+				"id": "about02_team_2_img",
+				"label": "Chọn hình ảnh (kích thước hiển thị tốt nhất 380x380 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_team_2_name",
+				"label": "Tên"
+			},
+			{
+				"type": "text",
+				"id": "about02_team_2_postion",
+				"label": "Chức vụ"
+			},
+			{
+				"type": "paragraph",
+				"content": "Nhân viên 3"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_team_3_show",
+				"label": "Ẩn/hiện?"
+			},	
+			{
+				"type": "image_picker",
+				"id": "about02_team_3_img",
+				"label": "Chọn hình ảnh (kích thước hiển thị tốt nhất 380x380 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_team_3_name",
+				"label": "Tên"
+			},
+			{
+				"type": "text",
+				"id": "about02_team_3_postion",
+				"label": "Chức vụ"
+			},
+			{
+				"type": "paragraph",
+				"content": "Nhân viên 4"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_team_4_show",
+				"label": "Ẩn/hiện?"
+			},	
+			{
+				"type": "image_picker",
+				"id": "about02_team_4_img",
+				"label": "Chọn hình ảnh (kích thước hiển thị tốt nhất 380x380 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_team_4_name",
+				"label": "Tên"
+			},
+			{
+				"type": "text",
+				"id": "about02_team_4_postion",
+				"label": "Chức vụ"
+			},
+			{	
+				"type": "paragraph",
+				"content": "Dịch vụ"
+			},
+			{
+				"type": "color",
+				"id": "bg_banner_services_about",
+				"label": "Màu nền",
+				"default": "#f3f5f6"
+			},
+			{
+				"type": "color",
+				"id": "border_banner_services_about",
+				"label": "Màu viền (border)",
+				"default": "#e9eaec"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_services_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 1"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_services_1_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about02_services_1_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_1_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_1_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 2"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_services_2_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about02_services_2_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_2_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_2_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 3"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_services_3_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about02_services_3_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_3_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_3_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 4"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_services_4_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about02_services_4_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_4_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_4_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 5"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_services_5_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about02_services_5_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_5_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_5_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 6"
+			},
+			{
+				"type": "checkbox",
+				"id": "about02_services_6_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about02_services_6_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_6_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about02_services_6_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "header",
+				"content": "Trang giới thiệu 3"
+			},
+			{
+				"type": "paragraph",
+				"content": "Banner tiêu đề"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_banner_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_banner_bkg",
+				"label": "Chọn hình ảnh (kích thước banner hiển thị tốt nhất 1900x420 pixel)"
+			},
+			{
+				"type": "color",
+				"id": "about03_banner_txtcolor",
+				"label": "Màu chữ tiêu đề",
+				"default": "#ffffff"
+			},
+			{
+				"type": "paragraph",
+				"content": "Về chúng tôi"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_infor_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "about03_infor_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_infor_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Thông tin 1"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_infor_1_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_infor_1_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 75x75 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_infor_1_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_infor_1_desc",
+				"label": "Mô tả"
+			},	
+			{
+				"type": "paragraph",
+				"content": "Thông tin 2"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_infor_2_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_infor_2_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 75x75 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_infor_2_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_infor_2_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Thông tin 3"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_infor_3_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_infor_3_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 75x75 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_infor_3_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_infor_3_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Banner image"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_infor_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "paragraph",
+				"content": "Banner hình ảnh 1"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_team_1_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_team_1_img",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 720x480 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_team_1_name",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_team_1_postion",
+				"label": "Nội dung mô tả"
+			},	
+			{
+				"type": "paragraph",
+				"content": "Banner hình ảnh 2"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_team_2_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_team_2_img",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 720x480 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_team_2_name",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_team_2_postion",
+				"label": "Nội dung mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Banner hình ảnh 3"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_team_3_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_team_3_img",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 720x480 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_team_3_name",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_team_3_postion",
+				"label": "Nội dung mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Banner hình ảnh 4"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_team_4_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_team_4_img",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 720x480 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_team_4_name",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_team_4_postion",
+				"label": "Nội dung mô tả"
+			},
+			{	
+				"type": "paragraph",
+				"content": "Dịch vụ"
+			},
+			{
+				"type": "color",
+				"id": "bg_banner_services_about_3",
+				"label": "Màu nền",
+				"default": "#f7f7fd"
+			},
+			{
+				"type": "color",
+				"id": "border_banner_services_about_3",
+				"label": "Màu viền (border)",
+				"default": "#e9eaec"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_services_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 1"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_services_1_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_services_1_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_1_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_1_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 2"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_services_2_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_services_2_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_2_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_2_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 3"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_services_3_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_services_3_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_3_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_3_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 4"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_services_4_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_services_4_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_4_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_4_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 5"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_services_5_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_services_5_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_5_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_5_desc",
+				"label": "Mô tả"
+			},
+			{
+				"type": "paragraph",
+				"content": "Dịch vụ 6"
+			},
+			{
+				"type": "checkbox",
+				"id": "about03_services_6_show",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "image_picker",
+				"id": "about03_services_6_ico",
+				"label": "Chọn hình ảnh icon (kích thước hiển thị tốt nhất 50x50 pixel)"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_6_text",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "about03_services_6_desc",
+				"label": "Mô tả"
+			}
+		]
+	},
+	{
+		"name": "Trang liên hệ",
+		"settings":[
+			{
+				"type": "header",
+				"content": "Thông tin liên hệ"
+			},
+			{
+				"type": "text",
+				"id": "page_contact_address",
+				"label": "Địa chỉ"
+			},
+			{
+				"type": "text",
+				"id": "page_contact_email",
+				"label": "Email"
+			},
+			{
+				"type": "text",
+				"id": "page_contact_phone",
+				"label": "Điện thoại"
+			},
+			{
+				"type": "text",
+				"id": "page_contact_time",
+				"label": "Thời gian làm việc"
+			},
+			{
+				"type": "paragraph",
+				"content": "Mạng xã hội"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_social_page_contact",
+				"label": "Ẩn hiện?"
+			},
+			{
+				"type": "text",
+				"id": "link_social_facebook_contact",
+				"label": "Đường dẫn Facebook"
+			},
+			{
+				"type": "text",
+				"id": "link_social_youtube_contact",
+				"label": "Đường dẫn Youtube"
+			},
+			{
+				"type": "text",
+				"id": "link_social_pinterest_contact",
+				"label": "Đường dẫn Pinterest"
+			},
+			{
+				"type": "text",
+				"id": "link_social_twitter_contact",
+				"label": "Đường dẫn Twitter"
+			},
+			{
+				"type": "text",
+				"id": "link_social_instagram_contact",
+				"label": "Đường dẫn Instagram"
+			},
+			{
+				"type": "header",
+				"content": "Google map"
+			},
+			{
+				"type": "checkbox",
+				"id": "show_google_maps",
+				"label": "Ẩn/hiện?"
+			},
+			{
+				"type": "textarea",
+				"id": "google_maps_code",
+				"label": "Nhúng mã",
+				"info": "Xem [cách lấy mã Google Map](https://defaulttheme-theme.myharavan.com/blogs/huong-dan/1000017320-cach-lay-ma-hien-thi-google-maps?_ga=2.88738523.1569169537.1559114389-1867704009.1559114389) để được hướng dẫn cách thêm Google Map vị trí của bạn theo các tài liệu cung cấp"
+			}
+		]
+	},
+	{
+		"name": "Trang giỏ hàng",
+		"settings":[
+			{
+				"type": "header",
+				"content": "Chính sách mua hàng"
+			},
+			{
+				"type": "text",
+				"id": "policy_cart_title",
+				"label": "Tiêu đề"
+			},
+			{
+				"type": "text",
+				"id": "policy_cart_1",
+				"label": "Chính sách 1"
+			},
+			{
+				"type": "text",
+				"id": "policy_cart_2",
+				"label": "Chính sách 2"
+			},
+			{
+				"type": "text",
+				"id": "policy_cart_3",
+				"label": "Chính sách 3"
+			},
+			{
+				"type": "text",
+				"id": "policy_cart_4",
+				"label": "Chính sách 4"
+			}
+		]
+	}
+]*/
+
+
+
+
+

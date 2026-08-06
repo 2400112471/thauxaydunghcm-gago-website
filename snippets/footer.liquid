@@ -1,0 +1,51 @@
+<footer class="main-footer footer">
+	<div class="footer-block">
+		<div class="container">
+			<div class="copyright">
+				<p>Copyright © {{ "now" | date: "%Y" }} <a href="{{ shop.url }}"> {{ shop.name }}</a>. <a target="_blank" href="https://www.haravan.com" rel="noreferrer">Powered by Haravan</a></p>
+				{%- if settings.show_social_icon_footer-%}
+				<div class="footer-item_social">
+					<ul class="social-media list-unstyled">
+						{%- if settings.link_social_facebook != ''-%}
+						<li class="social-media_item social-media_item--facebook">
+							<a href="{{settings.link_social_facebook}}" target="_blank" rel="noreferrer noopener" aria-label="Follow us on Facebook"><i class="fa fa-facebook"></i></a>
+							<div class="tooltip">Facebook</div>
+						</li>
+						{%- endif-%}
+						{%- if settings.link_social_linkedin != ''-%}
+						<li class="social-media_item social-media_item--linkedin">
+							<a href="{{settings.link_social_linkedin}}" target="_blank" rel="noreferrer noopener" aria-label="Follow us on Linkedin"><i class="fa fa-linkedin"></i></a>
+							<div class="tooltip">Linkedin</div>
+						</li>
+						{%- endif-%}
+						{%- if settings.link_social_youtube != ''-%}
+						<li class="social-media_item social-media_item--youtube">
+							<a href="{{settings.link_social_youtube}}" target="_blank" rel="noreferrer noopener" aria-label="Follow us on Youtube"><i class="fa fa-youtube"></i></a>
+							<div class="tooltip">Youtube</div>
+						</li>
+						{%- endif-%}
+						{%- if settings.link_social_pinterest != ''-%}
+						<li class="social-media_item social-media_item--pinterest">
+							<a href="{{settings.link_social_pinterest}}" target="_blank" rel="noreferrer noopener" aria-label="Follow us on Pinterest"><i class="fa fa-pinterest"></i></a>
+							<div class="tooltip">Pinterest</div>
+						</li>
+						{%- endif-%}
+						{%- if settings.link_social_twitter != ''-%}
+						<li class="social-media_item social-media_item--twitter">
+							<a href="{{settings.link_social_twitter}}" target="_blank" rel="noreferrer noopener" aria-label="Follow us on Twitter"><i class="fa fa-twitter"></i></a>
+							<div class="tooltip">Twitter</div>
+						</li>
+						{%- endif-%}
+						{%- if settings.link_social_instagram != ''-%}
+						<li class="social-media_item social-media_item--instagram">
+							<a href="{{settings.link_social_instagram}}" target="_blank" rel="noreferrer noopener" aria-label="Follow us on Instagram"><i class="fa fa-instagram"></i></a>
+							<div class="tooltip">Instagram</div>
+						</li>
+						{%- endif-%}
+					</ul>
+				</div>
+				{%- endif -%}
+			</div>
+		</div>
+	</div>
+</footer>

@@ -1,0 +1,85 @@
+<div class="layoutPage-about-three wrapper-page-content mb-5">
+	{%- if settings.about03_banner_show -%}
+	<section class="section-about03-breadcrumb section-parallax">
+		<div class="headtitle-block">
+			<div class="container"><h2>{{page.title}}</h2></div>
+			{%include 'breadcrumb'%}
+		</div> 	
+	</section>
+	{%-endif-%}
+	{%-if settings.about-information_show-%}
+	<section class="section-about03-overall">
+		<div class="container">
+			<div class="row widgetRow">
+				<div class="widget-about col-lg-6 col-md-6 col-12">
+					<div class="groupAbout-title">
+						{%-if settings.about03_title_text1 !=''-%}
+						<h2 class="title-big">{{settings.about03_title_text1}}</h2>
+						{%-endif-%}
+						{%-if settings.about03_title_text2 !=''-%}
+						<p class="title-des">{{settings.about03_title_text2}}</p>
+						{%-endif-%}
+					</div>
+					<div class="widget-about__des typeList-style">
+						<p>{{pages[settings.about03_content_page].content}}</p>
+					</div>
+				</div>
+				<div class="about-slide owl-carousel col-lg-6 col-md-6 col-12">
+					{%- for i in (1..3) -%}
+					{%- capture slide_show -%}about_slide_{{i}}_show{%- endcapture -%}
+					{%- capture slide_image -%}about_slide_{{i}}_img.jpg{%- endcapture -%}
+					{%- capture slide_image_alt -%}about_slide_{{i}}_alt{%- endcapture -%}
+					{%- capture slide_link -%}about_slide_{{i}}_link{%- endcapture -%}
+					{%- if settings[slide_show] -%}
+					<div class="wrapper-item">
+						<div class="slide-image">
+							<picture>
+								<img class="owl-lazy" alt="{{ settings[slide_image_alt] }}" data-src="{{ slide_image | asset_url }}" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="/>
+							</picture>
+						</div>
+					</div>
+					{%-endif-%}
+					{%-endfor-%}
+				</div>
+			</div>
+		</div>
+	</section>
+	{%-endif-%}
+	{%-if settings.about03_infor_show-%}
+	<section class="section-about03-information">
+		<div class="container">
+			<div class="row flex-container-information justify-content-center">
+				{%- for i in (1..3) -%}		
+				{%- capture aboutInfor_show -%}about03_services_{{i}}_show{%- endcapture -%}
+				{%- capture aboutInfor_icon -%}about03_services_{{i}}_img.jpg{%- endcapture -%}
+				{%- capture aboutInfor_text -%}about03_services_{{i}}_text{%- endcapture -%}
+				{%- capture aboutInfor_desc -%}about03_services_{{i}}_desc{%- endcapture -%}
+				{%- capture aboutInfor_number -%}about03_services_{{i}}_number{%- endcapture -%}
+				{%- if settings[aboutInfor_show] -%}
+				<div class="col-lg-4 col-md-4 col-12 box-item">
+					<div class="about-item text-center aspect-ratio">
+						<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+								 class="lazyload" data-src="{{ aboutInfor_icon | asset_url }}" alt="{{ settings[aboutInfor_text] }}"/>
+						<span class="number">0</span>
+						<h3>{{ settings[aboutInfor_text] }}</h3>
+						<p>{{ settings[aboutInfor_desc] }}</p>
+					</div>
+				</div>
+				{%- endif -%}
+				{%- endfor -%}
+			</div>
+		</div>
+	</section>
+	{%-endif-%}
+	{%-if settings.about03_banner_img_show-%}
+	<section class="section-about03-banner">
+		<div class="container">
+			<div class="about-banner text-center effect">
+				<img class="lazyload" data-src="{{ 'about03_team_1_img.jpg' | asset_url  }}" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="
+						 alt="{{ settings.about03_team_1_alt }}"/>
+			</div>
+		</div>
+	</section>
+	{%-endif-%}
+</div>
+

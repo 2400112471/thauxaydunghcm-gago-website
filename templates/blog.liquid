@@ -1,0 +1,91 @@
+<div id="blog">
+	<section class="section-parallax section-breadcrumb">
+		<div class="headtitle-block">
+			<div class="container"><h2>{{blog.title}}</h2></div>
+			{%include 'breadcrumb'%}
+		</div> 	
+	</section>
+	{%- paginate blog.articles by settings.pagination_blog_limit -%}
+	<div class="wrapper-content-blogs">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-8 col-12">
+					<div class="content-list-blog">
+						<div class="row list-article-content blog-posts">
+							{%- if blog.articles.size > 0 -%}
+							{%- for article in blog.articles limit: settings.pagination_blog_limit -%}
+							{%- assign no_image = false -%}
+							{%- if article.image -%}
+							{%- assign imageUrl = article.image.src -%}
+							{%- else -%}
+							{%- assign imageUrl = '' -%}
+							{%- if article.excerpt contains 'src=' -%}
+							{%- assign imageExcerptNotNull = true -%}
+							{%- else -%}
+							{%- assign imageExcerptNotNull = false -%}
+							{%- endif -%}
+							{%- if article.content contains 'src=' -%}
+							{%- assign imageContentNotNull = true -%}
+							{%- else -%}
+							{%- assign imageContentNotNull = false -%}
+							{%- endif -%}
+							{%- if imageExcerptNotNull -%}
+							{%- assign arrayUrl = article.excerpt | split : 'src="' -%}
+							{%- else -%}
+							{%- if imageContentNotNull -%}
+							{%- assign arrayUrl = article.content | split : 'src="' -%}
+							{%- endif -%}
+							{%- endif -%}
+							{%- if imageExcerptNotNull == false and imageContentNotNull == false -%}
+							{%- assign imageUrl = '//theme.hstatic.net/1000300454/1000391697/14/blog_no_image.jpg' -%}
+							{%- else -%}
+							{%- assign imageUrl = arrayUrl[1] | split : '"' -%}
+							{%- if imageUrl contains '//hstatic' -%}
+							{%- assign imageUrl = imageUrl.first | product_img_url : 'large' -%}
+							{%- else -%}
+							{%- assign imageUrl = imageUrl.first -%}
+							{%- endif -%}
+							{%- endif -%}
+							{%- endif -%}
+							<article class="col-lg-6 col-md-6 col-12 article" itemscope itemtype="https://schema.org/Recipe">
+								<div class="article-inner">
+									{%- if no_image == false -%}
+									<div class="article_image">
+										<a href="{{ article.url}}" class="blog-post-thumbnail aspect-ratio image-resize" title="{{ article.title | strip_html | escape }}" rel="nofollow" aria-label="{{ article.title | strip_html | escape}}">
+											<img src="{{ imageUrl | product_img_url : 'large'}}" alt="{{ article.title | strip_html | escape }}">
+										</a>
+									</div>
+									{%- endif -%}
+									<div class="article_detail">
+										<div class="blog-post-meta">   
+											<span class="author vcard" itemprop="author">Người viết: {{article.author}}</span>
+											<span class="date" itemprop="datePublished" >                
+												<time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: '%d.%m.%Y' }}</time>
+											</span>
+										</div>
+										<h3 class="blog-post-title mt-2 mb-2" itemprop="name">
+											<a href="{{ article.url}}" title="{{ article.title | strip_html | escape }}" class="link">{{ article.title }}</a>
+										</h3>
+										<p class="blog-post-content" itemprop="description">{{ article.content | strip_html | truncatewords:25 }}</p>
+										<div class="button_content_box">
+											<a href="{{article.url}}" class="btn-box black"><span>Đọc thêm</span><em></em></a>
+										</div>
+									</div>
+								</div>
+							</article>
+							{%- endfor -%}
+							{%- else -%} 
+							<p class="col-12 no-post m-0 p-0">Chưa có bài viết nào trong mục này</p>
+							{%- endif -%}
+						</div>
+						{%- include 'pagination-default' -%}		
+					</div>
+				</div>
+				<div class="col-lg-4 col-12">
+					{%- include 'siderbar-blog'-%}
+				</div>
+			</div>
+		</div>
+	</div>
+	{%- endpaginate -%}
+</div>

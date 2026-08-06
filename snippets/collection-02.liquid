@@ -1,0 +1,64 @@
+<div id="collection" class="layout-collectionPage mb-5 collection-temp2">
+	{%- paginate collection.products by settings.pagination_limit -%}
+	{%- if settings.show_collection_image -%}
+	<div class="collection-banner-header text-center">
+		{%- if collection.image != blank -%}
+		<img src="{{collection.image.src}}" alt="{{collection.title}}">
+		{%- else -%}
+		<img src="{{'banner_image_collection.jpg' | asset_url}}" alt="{{collection.title}}">
+		{%- endif -%}
+		<div class="headtitle-block">
+			<div class="container-fluid"><h1>{%- if collection.handle == 'all' -%}Tất cả sản phẩm{%- else -%}{{collection.title}}{%- endif -%}</h1></div>
+			{%include 'breadcrumb'%}
+		</div> 
+	</div>
+	{%- endif -%}
+	<div class="wrapper-mainCollection mt-4">
+		<div class="container">
+			<div class="collection-heading-page mb-4">
+				<div class="heading-page-content text-center">
+					{%-if settings.collection_title1 != ''-%}<h2>{{settings.collection_title1}}</h2>{%-endif-%}
+					{%-if settings.collection_title2 != ''-%}<h3>{{settings.collection_title2}}</h3>{%-endif-%}
+					{%-if settings.collection_desc != ''-%}
+					<p>{{settings.collection_desc}}</p>
+					{%-endif-%}
+				</div>
+			</div>
+			<div class="row flex-lg-nowrap collection-content-page">
+				<div class="col-12 collection-content-list_product">
+					<div class="collection-list-product">
+						<div id="loader"></div>
+						<div id="collection-body">
+							<div class="wrapper-list-collection">
+								<div class="row product-list-filter">
+									{%- if collection.products.size == 0 -%}
+									<div class="col-12 product-noloop"><div class="collection-alert-no"><p>Chưa có sản phẩm nào trong danh mục này</p></div></div>
+									{%- else -%}
+									{%- for product in collection.products -%}
+									<div class="col-6 col-md-4 col-lg-4 product-loop">
+										{%- include 'product-loop-collection' with collection.handle  -%}
+									</div>
+									{%- endfor -%}	
+									{%- endif -%}
+								</div>
+								{%- if collection.products.size > 0 -%}
+								<div class="row collection-pagination pagination-filter justify-content-center">
+									<div class="col-12">
+										{%- include 'pagination-default' -%}
+									</div>
+								</div>
+								{%- endif -%}
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<input type="text" class="d-none" id="coll-handle" value="{% if collection.handle == 'all' %}(collectionid:product>=0){% else %}(collectionid:product={{collection.id}}){% endif %}" />
+	</div>
+	{%- endpaginate -%}
+</div>
+
+
+
+

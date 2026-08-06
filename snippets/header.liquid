@@ -1,0 +1,7 @@
+{%- if settings.header_style_select == 'header-1'-%}
+{%- include 'header-1'-%}
+{%- elsif settings.header_style_select == 'header-2' -%}
+{%- include 'header-2'-%}
+{%- else -%}
+{%- include 'header-3'-%}
+{%- endif -%}
